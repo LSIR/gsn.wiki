@@ -1,5 +1,3 @@
-# About Us
-
 The Global Sensor Networks project (GSN) was started in November 2004 by Ali Salehi under supervision of Prof. Karl Aberer at LSIR Laboratory, at EPFL. The project evolved very quickly because of its promising features (e.g., sensor network deployment without programming) and currently there are several labs in EPFL and other universities using it as their platform for publishing/processing/sharing/etc. of the data received from their sensor networks.
 
 The project is currently backed by research and developement teams in EPFL (Prof. Karl Aberer with several postdocs, PhD students and undergraduates contributing to the project regularly. The complete list of the people involved and contributed to GSN (code, design, documentation, bug fix, virtual sensors, wrappers, web interface, etc.):
