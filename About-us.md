@@ -1,0 +1,30 @@
+# About Us
+
+The Global Sensor Networks project (GSN) was started in November 2004 by Ali Salehi under supervision of Prof. Karl Aberer at LSIR Laboratory, at EPFL. The project evolved very quickly because of its promising features (e.g., sensor network deployment without programming) and currently there are several labs in EPFL and other universities using it as their platform for publishing/processing/sharing/etc. of the data received from their sensor networks.
+
+The project is currently backed by research and developement teams in EPFL (Prof. Karl Aberer with several postdocs, PhD students and undergraduates contributing to the project regularly. The complete list of the people involved and contributed to GSN (code, design, documentation, bug fix, virtual sensors, wrappers, web interface, etc.):
+
+* Dr. Ali Salehi (Founder, Architect and Manager)
+* Dr. Sofiane Sarni (Architect and Manager)
+* Timothée Maret (Software Architect and Engineer, general architecture and implementation of GSN)
+* Prof. Karl Aberer (Project supervision, models and formal definitions in data processing and timing)
+* Prof. Manfred Hauswirth (Key improvements on design issues and applications)
+* Dr. Andreas Wombacher (CSV Wrapper, RRD Exporter, Wiki integration [Swiss Experiment], Semantics,etc).
+* Dr. Sebastian Michel (Meta data integration, Wiki integration)
+* Mehdi Riahi (Master, general architecture and implementation of GSN)
+* Lei Shu (PhD) (Multimedia wrappers, RSS wrapper)
+* Antonio Aguilari (PhD)
+* Arthur Oviedo
+* Ivo Dimitrov
+* Julien Eberle
+* Nicholas Dawes
+* Do Ngoc Hoan 
+
+Important: If you have any question which can be shared among other users, please send it to the mailing list. To join the mailing lists, refer to:, [gsn-users](http://sourceforge.net/mail/?group_id=158046) or [gsn-devel](http://sourceforge.net/mail/?group_id=158046). If your inquery doesn't fit any of our mailing lists, you can also contact us by email: gsn@epfl.ch For inquiries about GSN, mailing lists are strongly recommended.
+
+
+
+The GSN project itself is supported in part by Mobile Information and Communication Systems (NCCR-MICS), a center supported by the Swiss National Science Foundation under grant number 5005-67322 and by the Lion project supported by Science Foundation Ireland under grant no. SFI/02/CE1/I131.
+
+
+We thank JetBrains for supporting us with their Free IntelliJ IDEA Ultimate license for open source projects. 
