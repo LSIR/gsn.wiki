@@ -15,7 +15,7 @@ The project is currently backed by research and developement teams in EPFL (Prof
 * [Nicholas Dawes](http://www.slf.ch/ueber/mitarbeiter/homepages/dawes/index_EN) (Swiss Experiment Project Manager)
 * [Lei Shu](http://www.deri.ie/about/team/member/lei_shu/) (PhD candidate) (Multimedia wrappers, RSS wrapper)
 * [Antonio Aguilari](https://sourceforge.net/apps/trac/gsn/wiki/AboutUs) (PhD candidate)
-* Arthur Oviedo
+* [Arthur Oviedo](http://people.epfl.ch/arthur.oviedo?lang=fr)
 * Ivo Dimitrov
 * Do Ngoc Hoan 
 
