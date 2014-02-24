@@ -2,7 +2,7 @@
 You first need to install GSN. You can either install the binary distribution or build from the source code.
 Both methods are explained here: [[Download the Software]]
 
-#2. How to start GSN ==
+#2. How to start GSN
 Once GSN is installed, you can start it like this:
 
  * If you have installed the binary distribution, use the batch file (Windows) or shell script (Linux).
