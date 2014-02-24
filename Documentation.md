@@ -54,7 +54,10 @@ You will find here all sorts of useful documentation, but bear in mind that the 
 | --------------------- | ---------- | -------- |
 | Bridge | 	gsn.vsensor.BridgeVirtualSensor | 	GSN's default processing class. | 
 | SMA Data Cleaner 	gsn.vsensor.SMACleaner	A Sample Simple Moving Average Data Cleaner. |  | 
-Optional Processing Classes Of GSN 		
+
+### Optional Processing Classes Of GSN 
+| Name                  | Processing Class | Remarks |		
+| --------------------- | ---------- | -------- |
 | GPS Parser  | 	gsn.vsensor.GPSNMEAVS	 |  | 
 | Email 	 | gsn.vsensor.EmailVirtualSensor	 |  | 
 | SMS  | 	gsn.vsensor.SMSVirtualSensor	 |  | 
