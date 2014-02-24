@@ -79,7 +79,7 @@ sudo apt-get install subversion
 ```
 
 ## 3. Install and configure MySQL
-(adapted from [here](https://help.ubuntu.com/12.04/serverguide/mysql.html) and [there](http://www.debuntu.org/how-to-create-a-mysql-database-and-set-privileges-to-a-user/)
+(adapted from [here](https://help.ubuntu.com/12.04/serverguide/mysql.html) and [there](http://www.debuntu.org/how-to-create-a-mysql-database-and-set-privileges-to-a-user/))
 
 MySQL server is installed by default in Ubuntu 12.04 LTS. If you need to install it manually, run the following command from a terminal prompt:
 
