@@ -160,7 +160,7 @@ svn co http://gsn.svn.sourceforge.net/svnroot/gsn/trunk gsn
 
 ## 6. Configure GSN
 
-By default, GSN uses the [http://www.h2database.com/html/main.html H2 database engine] to store sensor data. In order to use MySQL, you need to change the parameters in the file **conf/gsn.xml**.
+By default, GSN uses the [H2](http://www.h2database.com/html/main.html) database engine to store sensor data. In order to use MySQL, you need to change the parameters in the file **conf/gsn.xml**.
 
 The H2 database is identified by this line:
 
@@ -184,7 +184,7 @@ In the line describing the MySQL connection, replace the user and password with 
 
 ## 7. Compiling and running GSN
 
-GSN can be controlled through the '''ant''' tool through tasks defined in the file 'build.xml'. The main ant tasks available are :
+GSN can be controlled through the **ant** tool through tasks defined in the file 'build.xml'. The main ant tasks available are :
 
  * **build** Compiles the GSN source code.
  * **gsn** Starts the GSN server.
