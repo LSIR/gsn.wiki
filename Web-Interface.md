@@ -544,7 +544,7 @@ This query supports the features listed below and the combination of them.
 This request allows downloading the value of a field given sensor name, fieldname and primary key. This request is useful for downloading binary data. Requests from /field are handled by gsn.http.FieldDownloadServlet servlet.
 
 **Example:** Requesting the plot of an R simpleplot
-  ``http://localhost:22001/field?vs=SIMPLEPLOT&field=GSN_PLOT&pk=10!!
+  ``http://localhost:22001/field?vs=SIMPLEPLOT&field=GSN_PLOT&pk=10``
 
 **Result:** binary object (image in this case) 
 
@@ -552,7 +552,7 @@ This request allows downloading the value of a field given sensor name, fieldnam
 
 ***
 ### /UPLOAD
-Allows uploading data to a virtual sensor, which supports uploads from web. Requests from /upload are handled by gsn.http.FieldUpload servlet.
+Allows uploading data to a virtual sensor, which supports uploads from web. Requests from ``/upload`` are handled by ``gsn.http.FieldUpload servlet``.
 
 ***
 ### /GRIDDATA
@@ -566,7 +566,7 @@ Parameters:
  * to: ending timestamp (format yyyy-MM-dd'T'HH:mm:ss)
 
 **Example:** 
-  http://localhost:22001/griddata?sensor=grid1&from=2013-10-01T00:00:00&to=2013-11-29T00:00:00
+  ``http://localhost:22001/griddata?sensor=grid1&from=2013-10-01T00:00:00&to=2013-11-29T00:00:00``
 
 **Result:**
 ```
