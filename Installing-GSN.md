@@ -51,16 +51,16 @@ The GSN code can also be installed to run and debug in the Eclipse environment.
  * Click "Ok" to confirm overwrite of non standard resources.
  * Wait for the files to be downloaded from the repository.
  * To add library files to the build path.
-  * Project -> Properties.
-  * In the Properties dialog select "Java Build Path".
-  * In the Java Build Path dialog, select the "Libraries" tab.
-  * On the Libraries tab, click on "Add jars . . . ".
-  * Add only the .jar files in the lib directory and its sub-folders ; do not add any LICENSE text files
+   * Project -> Properties.
+   * In the Properties dialog select "Java Build Path".
+   * In the Java Build Path dialog, select the "Libraries" tab.
+   * On the Libraries tab, click on "Add jars . . . ".
+   * Add only the .jar files in the lib directory and its sub-folders ; do not add any LICENSE text files
  * check whether there are any build errors, which prevent the java compiler from building GSN
-  * note: some errors are safe to ignore, but need compiler configuration changes (namely "Access restriction" errors)
-   * in the main menu select "Window" > "Preferences". a configuration popup should appear
-   * in the menu of the popup select "Java -> Compiler -> Errors/Warnings". you should see a list of possible warning/error levels for the java compiler
-   * in the list go to "Deprecated and restricted API -> Forbidden reference (access rules)" and change it to "Warning"
+   * note: some errors are safe to ignore, but need compiler configuration changes (namely "Access restriction" errors)
+     * in the main menu select "Window" > "Preferences". a configuration popup should appear
+     * in the menu of the popup select "Java -> Compiler -> Errors/Warnings". you should see a list of possible warning/error levels for the java compiler
+     * in the list go to "Deprecated and restricted API -> Forbidden reference (access rules)" and change it to "Warning"
 
 GSN is now ready to Run.
 
@@ -73,14 +73,14 @@ GSN is now ready to Run.
  * In the Classpath tab (opened on the center of the window) select Ant Home Entries, click on the Ant Home button and browse toward the directory that contains the files from the jakarta-ant archive (\apache-ant-1.7.x\bin).
  * Click on OK in the Browse window and again to exit the Preferences dialog.
 **Step 2:** Setting an Ant Build System for your GSN project.
- * Select the GSN project and on the Project menu click on properties tab.
- * On the Properties sheet for the project, select Builders on the left side and click on "New" and select "Ant Builder".
- * A "Builder Properties for . . . " window pops up which has several tabs.
- * Main Tab.
+* Select the GSN project and on the Project menu click on properties tab.
+* On the Properties sheet for the project, select Builders on the left side and click on "New" and select "Ant Builder".
+* A "Builder Properties for . . . " window pops up which has several tabs.
+* Main Tab.
   * For build file, click on Browse Workspace and select the build.xml file.
   * For base directory, click on the Browse Workspace and click on the project name which contains the gsn source code.
   * Leave the "Set an Input Handler" selected.
- * Targets Tab.
+* Targets Tab.
   * For After a Clean, click on Set Targets and select both Build and Bind.
   * Click on Ok.
   * Back in the Builders page.
