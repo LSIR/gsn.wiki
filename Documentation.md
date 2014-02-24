@@ -5,6 +5,7 @@ You will find here all sorts of useful documentation, but bear in mind that the 
 * A syntax reference for the [virtual sensor xml description file](https://github.com/LSIR/gsn/blob/documentations/book-of-gsn/chapters/ch-quickref/figures/vs-quick-ref.pdf?raw=true)
 * A reference on how to [PUSH data out of GSN](https://github.com/LSIR/gsn/blob/documentations/misc/gsn-datadistribution.pdf?raw=true); 
    * Addendum: an example on how to [push to mobile phones](push service), using the dedicated push service 
+* [[Installing GSN]]
 * [[Step-by-step installation]] of GSN on a Linux host (Ubuntu 12.04 LTS)
 
 ## Accessing data
@@ -86,4 +87,5 @@ You will find here all sorts of useful documentation, but bear in mind that the 
 | periodic-scriptlet | An example of how to implement a process which is executed periodically based on the scriptlet processor. |
 
 ## Advanced topics
+* [[Security in GSN]]
 * [[Client side processing]]
