@@ -3,11 +3,12 @@ The Global Sensor Networks project (GSN) was started in November 2004 by Ali Sal
 The project is currently backed by research and developement teams in EPFL (Prof. Karl Aberer with several postdocs, PhD students and undergraduates contributing to the project regularly. The complete list of the people involved and contributed to GSN (code, design, documentation, bug fix, virtual sensors, wrappers, web interface, etc.):
 
 * Dr. Ali Salehi (Founder, Architect and past Manager)
-* Dr. Sofiane Sarni (Architect and past Manager)
-* Timothée Maret (Software Architect and Engineer, general architecture and implementation of GSN)
-* Julien Eberle (Current Manager)
 * Prof. Karl Aberer (Project supervision, models and formal definitions in data processing and timing)
 * Prof. Manfred Hauswirth (Key improvements on design issues and applications)
+* Dr. Sofiane Sarni (Architect and past Manager)
+* Timothée Maret (Software Architect and Engineer, general architecture and implementation of GSN)
+* Julien Eberle (Current Manager, developer)
+* Dr. Jean-Paul Calbimonte (Developer)
 * Dr. Andreas Wombacher (CSV Wrapper, RRD Exporter, Wiki integration [Swiss Experiment], Semantics,etc).
 * Dr. Sebastian Michel (Meta data integration, Wiki integration)
 * Mehdi Riahi (Master, general architecture and implementation of GSN)
