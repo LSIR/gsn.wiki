@@ -44,10 +44,9 @@ sudo update-alternatives --config javaws
 ```
 
 **1.6.** Check the Java version:
-{{{
-#!sh	
+```sh	
 java -version
-}}}
+```
 
 You should get something like:
 
@@ -84,119 +83,106 @@ sudo apt-get install subversion
 
 MySQL server is installed by default in Ubuntu 12.04 LTS. If you need to install it manually, run the following command from a terminal prompt:
 
-{{{
-#!sh
+```sh
 sudo apt-get install mysql-server
-}}}
+```
 
 During the installation process you will be prompted to enter a password for the MySQL root user.
 
 Once the installation is complete, the MySQL server should be started automatically. You can run the following command from a terminal prompt to check whether the MySQL server is running:
 
-{{{
-#!sh
+```sh
 sudo netstat -tap | grep mysql
-}}}
+```
 
 When you run this command, you should see the following line or something similar:
 
-{{{
-#!sh
+```sh
 tcp        0      0 localhost:mysql         *:*                LISTEN      2556/mysqld
-}}}
+```
 
 If the server is not running correctly, you can type the following command to start it:
 
-{{{
-#!sh
+```sh
 sudo service mysql restart
-}}}
+```
 
 Then, you need to create a database for GSN. for this you need to login as root on your MySQL server.
 If MySQL was installed by default, you won't need a password:
 
-{{{
-#!sh
+```sh
 mysql -u root
-}}}
+```
 
 If a password is required, use the extra switch -p:
 
-{{{
-#!sh
+```sh
 mysql -u root -p
 Enter password:*******
-}}}
+```
 
 Now that you are logged in, you can create a database called 'gsn' (you can choose any other name):
 
-{{{
-#!sh
+```sh
 mysql> create database gsn;
 Query OK, 1 row affected (0.00 sec)
-}}}
+```
 
 We allow user 'gsn' to connect to the server from localhost using the password 'gsnpassword':
 
-{{{
-#!sh
+```sh
 mysql> grant usage on *.* to gsn@localhost identified by ‘gsnpassword’;
 Query OK, 0 rows affected (0.00 sec)
-}}}
+```
 
 And finally we grant all privileges on the 'gsn' database to this user:
 
-{{{
-#!sh
+```sh
 mysql> grant all privileges on gsn.* to gsn@localhost ;
 Query OK, 0 rows affected (0.00 sec)
-}}}
+```
 
-== 4. Install the ant tool ==
+## 4. Install the ant tool
 
 Apache [http://ant.apache.org/ ant] is a Java library and command-line tool whose mission is to drive processes described in build files as targets and extension points dependent upon each other.
 
-{{{
-#!sh
+```sh
 sudo apt-get install ant
-}}}
+```
 
-== 5. Download GSN from repository ==
+## 5. Download GSN from repository
 
 The following command will install the lastest release of GSN to the 'gsn' folder:
 
-{{{
-#!sh
+```sh
 svn co http://gsn.svn.sourceforge.net/svnroot/gsn/trunk gsn
-}}}
+```
 
-== 6. Configure GSN ==
+## 6. Configure GSN
 
-By default, GSN uses the [http://www.h2database.com/html/main.html H2 database engine] to store sensor data. In order to use MySQL, you need to change the parameters in the file '''conf/gsn.xml'''.
+By default, GSN uses the [http://www.h2database.com/html/main.html H2 database engine] to store sensor data. In order to use MySQL, you need to change the parameters in the file **conf/gsn.xml**.
 
 The H2 database is identified by this line:
 
-{{{
-#!xml
+```xml
 <storage user="sa" password="" driver="org.h2.Driver" url="jdbc:h2:file:MyFile"/>
-}}}
+```
 
 You have to comment the previous line and uncomment the one with MySQL, like this:
 
-{{{
-#!xml
+```xml
 <!-- <storage user="sa" password="" driver="org.h2.Driver" url="jdbc:h2:file:MyFile"/> -->
 <storage user="root" password="" driver="com.mysql.jdbc.Driver" url="jdbc:mysql://localhost/gsn" />
-}}}
+```
 
 In the line describing the MySQL connection, replace the user and password with the ones you created:
-{{{
-#!xml
+
+```xml
 <!-- <storage user="sa" password="" driver="org.h2.Driver" url="jdbc:h2:file:MyFile"/> -->
 <storage user="gsn" password="gsnpassword" driver="com.mysql.jdbc.Driver" url="jdbc:mysql://localhost/gsn" />
-}}}
+```
 
-== 7. Compiling and running GSN ==
+## 7. Compiling and running GSN
 
 GSN can be controlled through the '''ant''' tool through tasks defined in the file 'build.xml'. The main ant tasks available are :
 
@@ -211,37 +197,33 @@ GSN can be controlled through the '''ant''' tool through tasks defined in the fi
 
 To run any of the aforementioned ant tasks simply write:
 
-{{{
-#!sh
+```sh
 ant [task name]
-}}}
+```
 
 For example, to start gsn, run the following:
 
-{{{
-#!sh
+```sh
 ant gsn
-}}}
+```
 
 In order to stop gsn, run the following command:
 
-{{{
-#!sh
+```sh
 ant stop
-}}}
+```
 
 
-== 8. Deploy your first virtual sensors ==
+## 8. Deploy your first virtual sensors
 
 In order to deploy your first virtual sensor, you need to put a virtual sensor description file (in XML) in the 'virtual-sensors' folder.
 GSN comes with sample virtual sensor description files in the samples folder (virtual-sensors/samples).
 
 For example, you can deploy the 'memoryData' virtual sensor, which calulates the available memory by copying its description file to the appropriate folder. In GSN's main folder, run the following:
 
-{{{
-#!sh
+```sh
 cp virtual-sensors/samples/memoryDataVS.xml virtual-sensors
-}}}
+```
 
 GSN will detect the newly added virtual sensor, load it and deploy it.
 
