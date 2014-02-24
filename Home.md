@@ -9,6 +9,9 @@ Welcome to the gsn wiki!
 * [[About Us]] 
 * [[Contact]] 
 
+[Follow us on twitter](http://twitter.com/#!/GSN_LSIR)
+
+
 ## License
 
 GSN is licensed under the [GNU GPL license, version 2](http://www.gnu.org/licenses/gpl-2.0.html).
