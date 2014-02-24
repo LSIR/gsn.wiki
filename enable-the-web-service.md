@@ -15,14 +15,15 @@ in order to enable the web service interface you have to edit the config file fo
   * one is rather at the end of the file, starting and ending with the tag <servlet-mapping>
  * after closing and saving the file try to start GSN again and visiting above mentioned 
 
-= Using the web service =
+# Using the web service
+
 The web service interface uses SOAP 1.2 for invoking methods.
 You have to send a soap envelope with the parameters to the respective service address such as http://localhost:22001/services/listVirtualSensorNames .
 There are various existing libraries for easily creating your own web service clients. 
 
 For a detailed description of the possible web service calls use the [http://gsn.svn.sourceforge.net/viewvc/gsn/branches/documentations/misc/gsn-webservice-api.pdf reference for the standard GSN Web Service]
 
-= changing the standard web service =
+# changing the standard web service
 This paragraph is a short developer documentation. Usual GSN users can safely ignore it. 
 
 In order to change the standard web service
