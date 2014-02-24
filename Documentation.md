@@ -39,7 +39,7 @@ You will find here all sorts of useful documentation, but bear in mind that the 
 | [[GPSTest]] | 	gps-test | | 	
 | Swisspegel | 	swisspegel	| | 
 | STSPiezometer 	| stspiezometer	| | 
-| [[Replay | 	replay | 	The new local and remote wrappers have the replay built in.| 
+| [[Replay]] | 	replay | 	The new local and remote wrappers have the replay built in.| 
 | Toa5 | 	toa5 	| 
 | [[Grid data wrapper]] | 	grid | 	Grid data wrapper| 
 | [[Image file wrapper]] | 	imagefile | 	Image file wrapper | 
