@@ -4,11 +4,11 @@
 
 A REST http query service is offered, in order to access directly the dataset managed by GSN. The following http queries can be executed: 
 
-1. Retrieve all the virtual sensors to which the user has access (own VS, private VS belonging to other users, to which the user was granted access and public VS not managed by the Access Control). 
+\1. Retrieve all the virtual sensors to which the user has access (own VS, private VS belonging to other users, to which the user was granted access and public VS not managed by the Access Control). 
 
 ``http://localhost:22001/rest/sensors?username=john&password=john``
 
-2. Retrieve all the fields and their respective values in the time window (from, to), provided that the user has access to the given virtual sensor: 
+\2. Retrieve all the fields and their respective values in the time window (from, to), provided that the user has access to the given virtual sensor: 
 
 ``http://localhost:22001/rest/sensors/ivo2vs1?from=2013-05-30T08:30:04&to=2013-05-30T08:35:34&username=john2&password=john ``
 
