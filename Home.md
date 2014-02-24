@@ -9,12 +9,7 @@ Welcome to the gsn wiki!
 * [[About Us]] 
 * [[Contact]] 
 
-
-![CCES](images/gsn-usage_cces.jpg)
-
-
 [Follow us on twitter](http://twitter.com/#!/GSN_LSIR)
-
 
 ## License
 
