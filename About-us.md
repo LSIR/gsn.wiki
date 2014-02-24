@@ -13,7 +13,7 @@ The project is currently backed by research and developement teams in EPFL (Prof
 * Dr. [Sebastian Michel](http://lsirpeople.epfl.ch/smichel/) (Meta data integration, Wiki integration)
 * [Mehdi Riahi](http://personnes.epfl.ch/mehdi.riahi) (Master, general architecture and implementation of GSN)
 * [Lei Shu](http://www.deri.ie/about/team/member/lei_shu/) (PhD) (Multimedia wrappers, RSS wrapper)
-* Antonio Aguilari (PhD)
+* [Antonio Aguilari](https://sourceforge.net/apps/trac/gsn/wiki/AboutUs) (PhD candidate)
 * Arthur Oviedo
 * Ivo Dimitrov
 * Nicholas Dawes
