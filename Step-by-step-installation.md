@@ -144,7 +144,7 @@ Query OK, 0 rows affected (0.00 sec)
 
 ## 4. Install the ant tool
 
-Apache [http://ant.apache.org/ ant] is a Java library and command-line tool whose mission is to drive processes described in build files as targets and extension points dependent upon each other.
+Apache [Ant](http://ant.apache.org/) is a Java library and command-line tool whose mission is to drive processes described in build files as targets and extension points dependent upon each other.
 
 ```sh
 sudo apt-get install ant
@@ -186,14 +186,14 @@ In the line describing the MySQL connection, replace the user and password with 
 
 GSN can be controlled through the '''ant''' tool through tasks defined in the file 'build.xml'. The main ant tasks available are :
 
- * '''build''' Compiles the GSN source code.
- * '''gsn''' Starts the GSN server.
- * '''restart''' Stops any running GSN server and starts it again.
- * '''stop''' Stops the currently runing GSN server.
- * '''jar''' Creates a jar le from the source.
- * '''clean''' Removes the current built files and forces a rebuild.
- * '''cleandb''' Removes the redundant tables which are create for holding GSN’s internal states.
- * '''eval-queries''' Evaluate the GSN throughput by generating random /multidata queries. 
+ * **build** Compiles the GSN source code.
+ * **gsn** Starts the GSN server.
+ * **restart** Stops any running GSN server and starts it again.
+ * **stop** Stops the currently runing GSN server.
+ * **jar** Creates a jar le from the source.
+ * **clean** Removes the current built files and forces a rebuild.
+ * **cleandb** Removes the redundant tables which are create for holding GSN’s internal states.
+ * **eval-queries** Evaluate the GSN throughput by generating random /multidata queries. 
 
 To run any of the aforementioned ant tasks simply write:
 
