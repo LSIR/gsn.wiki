@@ -1,11 +1,5 @@
 This is a presentation of the web interface bundled with GSN. It can be used as a starting point for creating another one.
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
-
 In GSN we separated the look and feel of the web interface from the underlying processing components. This design enables other users to provide their own web interface over the GSN. In this section we describe both the current server side protocol and the currently available web interface which visualizes the data from the server. While the server side component is fixed with GSN, the client side web interface can be changed based on the users and applications.
 
 ## Server-Side protocol
@@ -316,11 +310,18 @@ This query supports the features listed below and the combination of them.
 
 #### General Options
 
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
 
-|  **Option** |  **Description** |  **Allowed Values** |  **Default** | 
-|  vs[``n``] | Virtual sensor. ``n`` specifies the number of the virtual sensor for later options, e.g. vs[``0``]=ts, vs[``1``]=rh | ``All`` or the name of the vs | mandatory | 
-| field[``n``] | Parameter name. ``n`` must match the ``n`` in the vs option | ``All`` or the names of the parameters (comma separated) | mandatory | 
-| time_format | The format of the time stamp| ``unix, iso``| unix | 
+
+|  **Option**     |  **Description** |  **Allowed Values** |  **Default** | 
+| --------------- | ---------------- | ------------------- | ------------ |
+|  vs[``n``]      | Virtual sensor. ``n`` specifies the number of the virtual sensor for later options, e.g. vs[``0``]=ts, vs[``1``]=rh | ``All`` or the name of the vs | mandatory | 
+| field[``n``]    | Parameter name. ``n`` must match the ``n`` in the vs option | ``All`` or the names of the parameters (comma separated) | mandatory | 
+| time_format     | The format of the time stamp| ``unix, iso``| unix | 
 | download_format | The format of the download| ``csv, xml, pdf``| csv | 
 
 **Example:** Getting all the data from the memorymonitorvs
