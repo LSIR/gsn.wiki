@@ -556,9 +556,9 @@ Allows uploading data to a virtual sensor, which supports uploads from web. Requ
 
 ***
 ### /GRIDDATA
-Allows downloading grid data saved in GSN using the [grid-wrapper grid] data wrapper.
+Allows downloading grid data saved in GSN using the [[Grid Wrapper].
 
-[griddata Detailed description]
+[[griddata description]]
 
 Parameters:
  * sensor: virtual sensor name
