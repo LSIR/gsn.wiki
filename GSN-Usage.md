@@ -7,6 +7,7 @@ An example GSN deployment is shown below:
 # Example GSN Deployments
 
 * [PermaSense](http://data.permasense.ch)
+* [OpenSense](http://data.opensense.ethz.ch)
 * [SLF-hosted data server](http://montblanc.slf.ch)
 * [SensorLab, Jozef Stefan Institute]([http://gsn.ijs.si)
 
