@@ -36,4 +36,4 @@ The GSN project itself is/was supported in part by the following projects:
 * The [OSPER](http://www.slf.ch/ueber/organisation/schnee_permafrost/projekte/OSPER/index_EN) project (follow up of Swiss Experiment)
 * The [OpenSense](http://opensense.epfl.ch) project
 
-We thank [JetBrains](http://www.jetbrains.com/) for supporting us with their free [IntelliJ IDEA Ultimate](http://www.jetbrains.com/idea/) and [PyCharm](http://www.jetbrains.com/pycharm/) licenses for open source projects. 
+We thank [JetBrains](http://www.jetbrains.com/) for supporting us with their free [IntelliJ IDEA Ultimate](http://www.jetbrains.com/idea/) and [PyCharm Professional Edition](http://www.jetbrains.com/pycharm/) licenses for open source projects. 
