@@ -20,7 +20,7 @@ An incomplete list of people who are/were involved and who have contributed to G
 * [Lei Shu](http://www.deri.ie/about/team/member/lei_shu/) (PhD candidate) (Multimedia wrappers, RSS wrapper)
 * [Antonio Aguilari](https://sourceforge.net/apps/trac/gsn/wiki/AboutUs) (PhD candidate)
 * Dr. Athanasios Papaioannou (Access control)
-* Dr. Hoyoung Jeung (Data integration)
+* Dr. [Hoyoung Jeung](http://www.linkedin.com/pub/hoyoung-jeung/37/bbb/a80) (Data integration)
 * [Arthur Oviedo](http://people.epfl.ch/arthur.oviedo?lang=fr)
 * Ivo Dimitrov (Improvements to the access control, HBase integration)
 * Alexandru Arion (data cleaning models)
