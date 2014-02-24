@@ -536,7 +536,7 @@ This query supports the features listed below and the combination of them.
 #### Extended Options for the pdf download format
 | **Option**  | **Description** | **Allowed Values** |  **Default** | 
 | ----------- | --------------- | ------------------ | ------------ |
-| reportclass | The name of the compiled Jasper report class. | ``report-default`` | report-default | 
+| reportclass | The name of the compiled Jasper report class. | report-default | report-default | 
 
 
 ***
