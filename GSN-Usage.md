@@ -18,3 +18,4 @@ An example GSN deployment is shown below:
 * Health monitoring: [DERI](http://www.deri.ie)
 * Telemetry in Industrial Environment: [EDF R&D](http://research.edf.com/research-and-innovation-44204.html)
 * Internet of things: [OpenIoT](http://openiot.eu)
+* Ubiquitous infrastructure of a city: [panOulu WSN, Oulu, Finland](http://www.ubioulu.fi/en/node/97)
