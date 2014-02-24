@@ -12,4 +12,4 @@ Once GSN is installed, you can start it like this:
 To load a virtual sensor into GSN, you need to mode its description file (.xml) into the virtual-sensors directory.
 This directory contains a set of samples that can be used. 
 
-You can start by loading the **MultiFormatTemperatureHandler ** virtual sensor (virtual-sensors/samples/multiFormatSample.xml). This virtual sensor generates random values without the need of an actual physical sensor.
+You can start by loading the **MultiFormatTemperatureHandler** virtual sensor (virtual-sensors/samples/multiFormatSample.xml). This virtual sensor generates random values without the need of an actual physical sensor.
