@@ -1,16 +1,15 @@
 # Installing GSN from Source
 
 If you wish to run the most recent version of GSN, then you will need to
-run the source code version which is available from the SVN repository at [http://gsn.svn.sourceforge.net/viewvc/gsn/].
+run the source code version which is available from the GitHub repository.
 
 ## To run from a command line
  * Download the Jakarta apache ant version 1.7.x or higher.
  * Add the full pathname to the ANT HOME/bin folder to your PATH
  * Ensure you have the latest version Sun JDK installed.
- * Download and install TortoiseSVN (for Windows) or !SmartSvn (OS independent) or a command line SVN client.
- * Check out the GSN source code from link - https://gsn.svn.sourceforge.net/svnroot/gsn
- * If you are using a command line svn client, use the command 
-      svn co !http://gsn.svn.sourceforge.net/svnroot/gsn/trunk gsn
+ * Download and install Git 
+ * If you are using a command line git client, use the following command to clone the repository locally
+      git clone git@github.com:LSIR/gsn.git
 
 The following ant tasks are available in the build.xml file:
  * **gsn** Starts the GSN server.
@@ -25,14 +24,14 @@ To run any of the aforementioned ant tasks simply write:
 ant task name.
 ```
 
-This will generate a very verbose output. Don't worry if the text goes too fast: all the information is stored in a log file (logs/gsn.log) that you can view with your favorite text editor. You can configure the log level by editing the file conf/log4j.properties. There are several log levels, from DEBUG (maximum logging) to WARN (minimum logging, maximum performance). If you want to reduce the log verbosity open conf/log4j.properties and find the line that starts with 
+This will generate a very verbose output. Don't worry if the text goes too fast: all the information is stored in a log file ``logs/gsn.log`` that you can view with your favorite text editor. You can configure the log level by editing the file ``conf/log4j.properties``. There are several log levels, from DEBUG (maximum logging) to WARN (minimum logging, maximum performance). If you want to reduce the log verbosity open conf/log4j.properties and find the line that starts with 
 ```
 log4j.rootLogger=...
 ```
 
 And change the value to one of the DEBUG, INFO or WARN levels.
 
-=# Installing to Run and debug GSN in Eclipse
+## Installing to Run and debug GSN in Eclipse
 The GSN code can also be installed to run and debug in the Eclipse environment.
  * Download and install Eclipse SDK.
  * Start Eclipse.
@@ -93,18 +92,18 @@ GSN is now ready to Run.
 ### Trying it out
  * Build the project.
  * Set the gsn-controller-port parameter:
-  * Open build.xml, locate the gsn-controller-port value and copy it to the clipboard.
-  * Open the Run dialog (Run -> Open Run Dialog . . . ).
-  * In the target Run Configuration (eg. Main)
-   * Go to the "Arguments" tab
-   * Paste or type the gsn-controller-port value from build.xml
-   * Click "Close"
-  * Click on the Run button on the toolbar
-  * The GNS application should display "GSN Starting . . . " in the console
-  * Open a web browser and browse to http://localhost:22001 and verify that the GSN server is working.
-  * Stop the running GSN using the ant Stop task
-  * Insert a breakpoint in the first line of the Main class
-  * Start the application from the "Debug" button on the Eclipse toolbar
-  * GSN should start in the Eclipse Debug perspective and pause at the breakpoint
+   * Open build.xml, locate the gsn-controller-port value and copy it to the clipboard.
+   * Open the Run dialog (Run -> Open Run Dialog . . . ).
+   * In the target Run Configuration (eg. Main)
+     * Go to the "Arguments" tab
+     * Paste or type the gsn-controller-port value from build.xml
+     * Click "Close"
+   * Click on the Run button on the toolbar
+   * The GNS application should display "GSN Starting . . . " in the console
+   * Open a web browser and browse to http://localhost:22001 and verify that the GSN server is working.
+   * Stop the running GSN using the ant Stop task
+   * Insert a breakpoint in the first line of the Main class
+   * Start the application from the "Debug" button on the Eclipse toolbar
+   * GSN should start in the Eclipse Debug perspective and pause at the breakpoint
 
 Now you can debug your virtual sensors in eclipse, try it by setting a break point on a line in the main file.
