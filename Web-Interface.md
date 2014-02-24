@@ -534,8 +534,9 @@ This query supports the features listed below and the combination of them.
 ```
 
 #### Extended Options for the pdf download format
-| **Option**| **Description**| **Allowed Values**|  **Default**| 
-| reportclass| The name of the compiled Jasper report class.| ``report-default``| report-default| 
+| **Option**  | **Description** | **Allowed Values** |  **Default** | 
+| ----------- | --------------- | ------------------ | ------------ |
+| reportclass | The name of the compiled Jasper report class. | ``report-default`` | report-default | 
 
 
 ***
@@ -547,7 +548,7 @@ This request allows downloading the value of a field given sensor name, fieldnam
 
 **Result:** binary object (image in this case) 
 
-[[Image(R-SamplePlot.JPG)]]
+![chart](images/R-SamplePlot.JPG)
 
 ***
 ### /UPLOAD
