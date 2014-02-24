@@ -17,7 +17,7 @@ GSN supports some basic data modelling by providing a way to attach models to a 
   </processing-class>
 ```
 
-To be as generic as possible a model can be defined as a function inline formula, where the Xi and Yj are the domain of any field that can be contained in a ``StreamElement``. Therefore the query over models is implemented by passing a ``StreamElement`` containing the n fields of the query and returning the result in a new one.
+To be as generic as possible a model can be defined as a function ![formula](images/modelling.gif.latex.2.gif), where the Xi and Yj are the domain of any field that can be contained in a ``StreamElement``. Therefore the query over models is implemented by passing a ``StreamElement`` containing the n fields of the query and returning the result in a new one.
 
 To access a model and for making a query the easiest way is to get the corresponding modelling virtual sensor and asking for the given model. A web interface has also been defined and using the following url allows making query from outside of GSN.
 
