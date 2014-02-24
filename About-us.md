@@ -15,7 +15,7 @@ An incomplete list of people who are/were involved and who have contributed to G
 * Dr. [Jean-Paul Calbimonte](http://people.epfl.ch/jean-paul.calbimonte) (Developer)
 * Dr. [Andreas Wombacher](http://lsirpeople.epfl.ch/wombacher/index.html) (CSV Wrapper, RRD Exporter, Wiki integration [Swiss Experiment], Semantics,etc).
 * Dr. [Sebastian Michel](http://lsirpeople.epfl.ch/smichel/) (Meta data integration, Wiki integration)
-* [Mehdi Riahi](http://personnes.epfl.ch/mehdi.riahi) (Master, general architecture and implementation of GSN)
+* [Mehdi Riahi](http://personnes.epfl.ch/mehdi.riahi) (PhD student, general architecture and implementation of GSN)
 * [Nicholas Dawes](http://www.slf.ch/ueber/mitarbeiter/homepages/dawes/index_EN) (Swiss Experiment Project Manager)
 * [Lei Shu](http://www.deri.ie/about/team/member/lei_shu/) (PhD candidate) (Multimedia wrappers, RSS wrapper)
 * [Antonio Aguilari](https://sourceforge.net/apps/trac/gsn/wiki/AboutUs) (PhD candidate)
