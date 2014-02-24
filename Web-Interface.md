@@ -312,10 +312,10 @@ This query supports the features listed below and the combination of them.
 
 
 |  **Option** |  **Description** |  **Allowed Values** |  **Default** | 
-|  vs[``n``]| Virtual sensor. ``n`` specifies the number of the virtual sensor for later options, e.g. vs[``0``]=ts, vs[``1``]=rh| ``All`` or the name of the vs| mandatory| 
-| field[``n``]| Parameter name. ``n`` must match the ``n`` in the vs option| ``All`` or the names of the parameters (comma separated)| mandatory| 
-| time_format| The format of the time stamp| ``unix, iso``| unix| 
-| download_format| The format of the download| ``csv, xml, pdf``| csv| 
+|  vs[``n``] | Virtual sensor. ``n`` specifies the number of the virtual sensor for later options, e.g. vs[``0``]=ts, vs[``1``]=rh | ``All`` or the name of the vs | mandatory | 
+| field[``n``] | Parameter name. ``n`` must match the ``n`` in the vs option | ``All`` or the names of the parameters (comma separated) | mandatory | 
+| time_format | The format of the time stamp| ``unix, iso``| unix | 
+| download_format | The format of the download| ``csv, xml, pdf``| csv | 
 
 **Example:** Getting all the data from the memorymonitorvs
  ``http://localhost:22001/multidata?vs[0]=memorymonitorvs&field[0]=All``
