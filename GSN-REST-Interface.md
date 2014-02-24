@@ -304,7 +304,7 @@ NODATA_VALUE -9999.0
  * password (optional, for protected sensors)
 
 **Example:**
-http://localhost:22001/griddata?sensor=esri_grid_sample&from=2013-10-01T00:00:00&to=2013-11-29T00:00:00&xcell=1&ycell=1
+``http://localhost:22001/griddata?sensor=esri_grid_sample&from=2013-10-01T00:00:00&to=2013-11-29T00:00:00&xcell=1&ycell=1``
 
 **Result:**
 ```csv
