@@ -2,3 +2,4 @@ GSN serves as the primary streaming data database for the [ETH Center for Compet
 
 An example GSN deployment is shown below: 
 
+![CCES](images/gsn-usage_cces.jpg)
