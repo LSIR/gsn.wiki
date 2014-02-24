@@ -8,11 +8,11 @@ The project is currently backed by research and developement teams in EPFL (Prof
 * Dr. [Sofiane Sarni](http://people.epfl.ch/sofiane.sarni) (Architect, Lead Developer and past Project manager)
 * Timothée Maret (Software Architect and Engineer, general architecture and implementation of GSN)
 * Julien Eberle (Current Manager, developer)
-* Dr. Jean-Paul Calbimonte (Developer)
-* Dr. Andreas Wombacher (CSV Wrapper, RRD Exporter, Wiki integration [Swiss Experiment], Semantics,etc).
-* Dr. Sebastian Michel (Meta data integration, Wiki integration)
-* Mehdi Riahi (Master, general architecture and implementation of GSN)
-* Lei Shu (PhD) (Multimedia wrappers, RSS wrapper)
+* Dr. [Jean-Paul Calbimonte](http://people.epfl.ch/jean-paul.calbimonte) (Developer)
+* Dr. [Andreas Wombacher](http://lsirpeople.epfl.ch/wombacher/index.html) (CSV Wrapper, RRD Exporter, Wiki integration [Swiss Experiment], Semantics,etc).
+* Dr. [Sebastian Michel](http://lsirpeople.epfl.ch/smichel/) (Meta data integration, Wiki integration)
+* [Mehdi Riahi](http://personnes.epfl.ch/mehdi.riahi) (Master, general architecture and implementation of GSN)
+* [Lei Shu](http://www.deri.ie/about/team/member/lei_shu/) (PhD) (Multimedia wrappers, RSS wrapper)
 * Antonio Aguilari (PhD)
 * Arthur Oviedo
 * Ivo Dimitrov
