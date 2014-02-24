@@ -16,18 +16,16 @@ GSN requires Sun's JDK 1.6. It won't work with OpenJDK, which ships with Ubuntu.
 
 **1.2.** Make the file executable and run it in order to extract its content to the current folder:
 
-{{{
-#!sh 
+``sh 
 chmod +x jdk-6u37-linux-i586.bin
 ./jdk-6u37-linux-i586.bin
-}}}
+``
 
-'''1.3.''' Move extracted folder to this location:
+**1.3.** Move extracted folder to this location:
 
-{{{
-#!sh 
+``sh 
 sudo mv jdk1.6.0_37 /usr/lib/jvm/
-}}}
+``
 
 '''1.4.''' Install the new Java source in system: 
 
