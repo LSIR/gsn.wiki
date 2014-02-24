@@ -12,11 +12,11 @@ The project is currently backed by research and developement teams in EPFL (Prof
 * Dr. [Andreas Wombacher](http://lsirpeople.epfl.ch/wombacher/index.html) (CSV Wrapper, RRD Exporter, Wiki integration [Swiss Experiment], Semantics,etc).
 * Dr. [Sebastian Michel](http://lsirpeople.epfl.ch/smichel/) (Meta data integration, Wiki integration)
 * [Mehdi Riahi](http://personnes.epfl.ch/mehdi.riahi) (Master, general architecture and implementation of GSN)
-* [Lei Shu](http://www.deri.ie/about/team/member/lei_shu/) (PhD) (Multimedia wrappers, RSS wrapper)
+* [Nicholas Dawes](http://www.slf.ch/ueber/mitarbeiter/homepages/dawes/index_EN) (Swiss Experiment Project Manager)
+* [Lei Shu](http://www.deri.ie/about/team/member/lei_shu/) (PhD candidate) (Multimedia wrappers, RSS wrapper)
 * [Antonio Aguilari](https://sourceforge.net/apps/trac/gsn/wiki/AboutUs) (PhD candidate)
 * Arthur Oviedo
 * Ivo Dimitrov
-* Nicholas Dawes
 * Do Ngoc Hoan 
 
 Important: If you have any question which can be shared among other users, please send it to the mailing list. To join the mailing lists, refer to:, [gsn-users](http://sourceforge.net/mail/?group_id=158046) or [gsn-devel](http://sourceforge.net/mail/?group_id=158046). If your inquery doesn't fit any of our mailing lists, you can also contact us by email: gsn@epfl.ch For inquiries about GSN, mailing lists are strongly recommended.
