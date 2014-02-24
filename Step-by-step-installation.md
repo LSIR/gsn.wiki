@@ -51,40 +51,36 @@ java -version
 
 You should get something like:
 
-{{{
-#!sh
+```sh
 java version "1.6.0_37"
 Java(TM) SE Runtime Environment (build 1.6.0_37-b06)
 Java HotSpot(TM) Client VM (build 20.12-b01, mixed mode, sharing)
-}}}
+```
 
-'''1.7.''' Verify the symlinks all point to the new Java location:
+**1.7.** Verify the symlinks all point to the new Java location:
 
-{{{
-#!sh	
+```sh	
 ls -la /etc/alternatives/java*
-}}}
+```
 
 You should get something like:
 
-{{{
-#!sh
+```sh
 lrwxrwxrwx 1 root root 33 Dec  7 14:40 /etc/alternatives/java -> /usr/lib/jvm/jdk1.6.0_37/bin/java
 lrwxrwxrwx 1 root root 34 Dec  7 14:39 /etc/alternatives/javac -> /usr/lib/jvm/jdk1.6.0_37/bin/javac
 lrwxrwxrwx 1 root root 35 Dec  7 14:41 /etc/alternatives/javaws -> /usr/lib/jvm/jdk1.6.0_37/bin/javaws
-}}}
+```
 
-== 2. Install subversion ==
+## 2. Install subversion
 
 Subversion is needed if you want to download GSN from the SVN repository.
 
-{{{
-#!sh
+```sh
 sudo apt-get install subversion
-}}}
+```
 
-== 3. Install and configure MySQL ==
-(adapted from [https://help.ubuntu.com/12.04/serverguide/mysql.html here] and [http://www.debuntu.org/how-to-create-a-mysql-database-and-set-privileges-to-a-user/ here])
+## 3. Install and configure MySQL
+(adapted from [here](https://help.ubuntu.com/12.04/serverguide/mysql.html) and [there](http://www.debuntu.org/how-to-create-a-mysql-database-and-set-privileges-to-a-user/)
 
 MySQL server is installed by default in Ubuntu 12.04 LTS. If you need to install it manually, run the following command from a terminal prompt:
 
