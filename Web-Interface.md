@@ -108,7 +108,7 @@ This request is handled by the class gsn.vsensor.http.!OneShotQueryHandler. This
 ```
 
 
-###= REQUEST_ADDRESSING (http://localhost:22001/gsn?REQUEST=115&name=VirtualSensorName)=
+#### REQUEST_ADDRESSING (http://localhost:22001/gsn?REQUEST=115&name=VirtualSensorName)
 Given the name of the virtual sensor, it provides the addressing predicates associated with the virtual sensor. It is very similar to REQUEST_OUTPUT_FORMAT.
 
 Example output:
@@ -118,7 +118,7 @@ Example output:
 </virtual-sensor>
 ```
 
-###= REQUEST_ONE_SHOT_QUERY_WITH_ADDRESSING (http://localhost:22001/gsn?REQUEST=116&name=VirtualSensorName)= 
+#### REQUEST_ONE_SHOT_QUERY_WITH_ADDRESSING (http://localhost:22001/gsn?REQUEST=116&name=VirtualSensorName)
 
 This request is actually the combination of the REQUEST_ONE_SHOT_QUERY and REQUEST_ADDRESSING in one request. The parameters are the union of the specified types. 
 
@@ -308,7 +308,7 @@ This query supports the features listed below and the combination of them.
  * Aggregation of fields
  * Conditions on fields
 
-###= General Options=
+#### General Options
 
 ||**Option**||**Description**||**Allowed Values**|| **Default**||
 ||vs[''n'']||Virtual sensor. ''n'' specifies the number of the virtual sensor for later options, e.g. vs[''0'']=ts, vs[''1'']=rh||''All'' or the name of the vs||mandatory||
@@ -416,7 +416,7 @@ This query supports the features listed below and the combination of them.
 </result>
 ```
 
-###= Limit Options=
+#### Limit Options
 
 ||**Option**||**Description**||**Allowed Values**|| **Default**||
 ||nb||Enable (SPECIFIED) or Disable the count based limit||SPECIFIED, ALL||ALL||
@@ -451,7 +451,7 @@ This query supports the features listed below and the combination of them.
 ```
 
 
-###= Aggregation Options=
+#### Aggregation Options
 
 ||**Option**||**Description**||**Allowed Values**|| **Default**||
 ||agg_function||The aggregation function applied to the data||''-1'' = disabled, ''avg'' = average, ''max'' = maximum, ''min'' = minimum||disabled||
@@ -473,7 +473,7 @@ This query supports the features listed below and the combination of them.
 ```
 
 
-###= Condition on Fields=
+#### Condition on Fields
 
 ||**Option**||**Description**||**Allowed Values**|| **Default**||
 ||c_join[''n'']||The equivalent of the AND/OR selection box in the conditions section on the web interface. ''n'' should match the ''n'' in the vs option||''and, or, -1'' = disabled||disabled
@@ -529,7 +529,7 @@ This query supports the features listed below and the combination of them.
 ...
 ```
 
-###= Extended Options for the pdf download format=
+#### Extended Options for the pdf download format
 ||**Option**||**Description**||**Allowed Values**|| **Default**||
 ||reportclass||The name of the compiled Jasper report class.||''report-default''||report-default||
 
