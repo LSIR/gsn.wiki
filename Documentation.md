@@ -47,5 +47,37 @@ You will find here all sorts of useful documentation, but bear in mind that the 
 * An introduction on how to write a new wrapper
 * template-wrapper (Template Wrapper) 
 
+## Processing Classes
+### Core Processing Classes Of GSN 	
+	
+| Name                  | Processing Class | Remarks |
+| --------------------- | ---------- | -------- |
+| Bridge | 	gsn.vsensor.BridgeVirtualSensor | 	GSN's default processing class. | 
+| SMA Data Cleaner 	gsn.vsensor.SMACleaner	A Sample Simple Moving Average Data Cleaner. |  | 
+Optional Processing Classes Of GSN 		
+| GPS Parser  | 	gsn.vsensor.GPSNMEAVS	 |  | 
+| Email 	 | gsn.vsensor.EmailVirtualSensor	 |  | 
+| SMS  | 	gsn.vsensor.SMSVirtualSensor	 |  | 
+| Stream Exporter  | 	gsn.vsensor.StreamExporterVirtualSensor	 |  | 
+| VOIP  | 	gsn.vsensor.VoipVirtualSensor |  | 	
+| R 	 | gsn.vsensor.RVirtualSensor	 |  | 
+| Chart  | 	gsn.vsensor.ChartVirtualSensor	 |  | 
+| WebInteractive 	 | gsn.vsensor.WebInteractiveVirtualSensor	 |  | 
+| ScheduledBridge | 	gsn.vsensor.ScheduledBridgeVirtualSensor | 	Bridge VS with scheduled output
+| ScheduledStreamExporter | 	gsn.vsensor.ScheduledStreamExporterVirtualSensor | 	Stream Exporter with scheduled output | 
+| Scriptlet | 	gsn.processor.ScriptletProcessor | Define the Processing Class logic with a scriptlet in the configuration file
+| DataClean | gsn.vsensor.DataCleanVirtualSensor | 	Datacleaning processing class
+| GridRenderer | 	gsn.vsensor.GridRenderer	 | Grid renderer processing class
+| Modelling | 	gsn.vsensor.ModellingVirtualSensor | 	Attaching models to data-streams
+| GridModel | 	gsn.vsensor.GridModelVS	 | Build a grid from a model |   
+
+    An introduction on how to write a new processing class
+    template-virtual-sensor (Template Virtual Sensor) 
+
+Scriptlet Processor examples
+email-scriptlet 	An example of how to implement flexible email notification based on the scriptlet processor.
+twitter-scriptlet 	An example of how to implement twitter notification based on the scriptlet processor.
+periodic-scriptlet 	An example of how to implement a process which is executed periodically based on the scriptlet processor. 
+
 ## Advanced topics
 * [[Client side processing]]
