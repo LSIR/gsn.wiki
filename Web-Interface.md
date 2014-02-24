@@ -455,10 +455,11 @@ This query supports the features listed below and the combination of them.
 
 #### Aggregation Options
 
-| **Option**| **Description**| **Allowed Values**|  **Default**| 
-| agg_function| The aggregation function applied to the data| ``-1`` = disabled, ``avg`` = average, ``max`` = maximum, ``min`` = minimum| disabled| 
-| agg_period| The period over which the aggregation is to be performed| Value of aggregation period, ``-1`` = disabled.| disabled| 
-| agg_unit| A multiplier for the aggregation period| ``1`` = ms, ``1000`` = s, ``60000`` = min, ``3600000`` = hours, ``-1`` = disabled. Any value can be used.| disabled| 
+| **Option** | **Description** | **Allowed Values** |  **Default** | 
+| ---------- | --------------- | ------------------ | ------------ |
+| agg_function | The aggregation function applied to the data | __-1__ = disabled, __avg__ = average, __max__ = maximum, __min__ = minimum | disabled | 
+| agg_period | The period over which the aggregation is to be performed| Value of aggregation period, __-1__ = disabled.| disabled| 
+| agg_unit | A multiplier for the aggregation period | __1__ = ms, __1000__ = s, __60000__ = min, __3600000__ = hours, __-1__ = disabled. Any value can be used. | disabled| 
 
 **Example:** Aggregation
  ``http://localhost:22001/multidata?vs[0]=memorymonitorvs&field[0]=All&agg_function=avg&agg_unit=60000&agg_period=2``
