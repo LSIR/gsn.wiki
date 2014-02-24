@@ -88,4 +88,5 @@ You will find here all sorts of useful documentation, but bear in mind that the 
 
 ## Advanced topics
 * [[Security in GSN]]
+* [[Continuous Queries in GSN]]
 * [[Client side processing]]
