@@ -74,13 +74,14 @@ You will find here all sorts of useful documentation, but bear in mind that the 
 | Modelling | 	gsn.vsensor.ModellingVirtualSensor | 	Attaching models to data-streams
 | GridModel | 	gsn.vsensor.GridModelVS	 | Build a grid from a model |   
 
-    An introduction on how to write a new processing class
-    template-virtual-sensor (Template Virtual Sensor) 
+* An introduction on how to write a new processing class
+* template-virtual-sensor (Template Virtual Sensor) 
 
-Scriptlet Processor examples
-email-scriptlet 	An example of how to implement flexible email notification based on the scriptlet processor.
-twitter-scriptlet 	An example of how to implement twitter notification based on the scriptlet processor.
-periodic-scriptlet 	An example of how to implement a process which is executed periodically based on the scriptlet processor. 
+#### Scriptlet Processor examples
+
+| email-scriptlet | An example of how to implement flexible email notification based on the scriptlet processor. |
+| twitter-scriptlet | An example of how to implement twitter notification based on the scriptlet processor. |
+| periodic-scriptlet | An example of how to implement a process which is executed periodically based on the scriptlet processor. |
 
 ## Advanced topics
 * [[Client side processing]]
