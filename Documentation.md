@@ -25,14 +25,16 @@ You will find here all sorts of useful documentation, but bear in mind that the 
 | Memory-Usage |  	memory-usage 	 |  | 
 | system-time 	| system-time 	 |  | 
 
-### Optional Wrappers		
-| Direct Remote Push | 	remote-direct | 	Stateless Push for sporadically connected sensors
-| HTTP-Get | 	http-get 	
-| Serial 	| serial 	
-| UDP | 	udp | 	
-| USB-Cam | 	usb-cam 	| 
-| RSS-Feed | 	rss | 	
-| MultiFormat | 	multiformat| 	Custom protocol analyzing !| 
+### Optional Wrappers
+| Wrapper Name          | Wrapper Id |	Remarks |
+| --------------------- | ---------- | -------- |		
+| Direct Remote Push | 	remote-direct | 	Stateless Push for sporadically connected sensors | 
+| HTTP-Get | 	http-get 	 | 
+| Serial 	| serial 	 | 
+| UDP | 	udp | 	 | 
+| USB-Cam | 	usb-cam 	|  | 
+| RSS-Feed | 	rss | 	 | 
+| MultiFormat | 	multiformat | 	Custom protocol analyzing | 
 | GPSTest | 	gps-test | | 	
 | Swisspegel | 	swisspegel	| | 
 | STSPiezometer 	| stspiezometer	| | 
@@ -41,9 +43,9 @@ You will find here all sorts of useful documentation, but bear in mind that the 
 | Grid data wrapper | 	grid | 	Grid data wrapper| 
 | Image file wrapper | 	imagefile | 	Image file wrapper | 
 
-    Wrapper's life cycle (useful if you want to write a new wrapper for GSN) is described here.
-    An introduction on how to write a new wrapper
-    template-wrapper (Template Wrapper) 
+* Wrapper's life cycle (useful if you want to write a new wrapper for GSN) is described here.
+* An introduction on how to write a new wrapper
+* template-wrapper (Template Wrapper) 
 
 ## Advanced topics
 * [[Client side processing]]
