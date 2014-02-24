@@ -28,3 +28,6 @@ The GSN project itself is supported in part by Mobile Information and Communicat
 
 
 We thank JetBrains for supporting us with their Free IntelliJ IDEA Ultimate license for open source projects. 
+
+![Follow us](images/twitter-logo.gif)
+![CCES](images/gsn-usage_cces.jpg)
