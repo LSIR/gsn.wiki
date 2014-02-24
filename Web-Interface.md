@@ -310,19 +310,12 @@ This query supports the features listed below and the combination of them.
 
 #### General Options
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
-
-
 |  **Option**     |  **Description** |  **Allowed Values** |  **Default** | 
 | --------------- | ---------------- | ------------------- | ------------ |
-|  vs[``n``]      | Virtual sensor. ``n`` specifies the number of the virtual sensor for later options, e.g. vs[``0``]=ts, vs[``1``]=rh | ``All`` or the name of the vs | mandatory | 
-| field[``n``]    | Parameter name. ``n`` must match the ``n`` in the vs option | ``All`` or the names of the parameters (comma separated) | mandatory | 
-| time_format     | The format of the time stamp| ``unix, iso``| unix | 
-| download_format | The format of the download| ``csv, xml, pdf``| csv | 
+|  vs[__n__]      | Virtual sensor. __n__ specifies the number of the virtual sensor for later options, e.g. vs[__0__]=ts, vs[__1__]=rh | __All__ or the name of the vs | mandatory | 
+| field[__n__]    | Parameter name. __n__ must match the __n__ in the vs option | __All__ or the names of the parameters (comma separated) | mandatory | 
+| time_format     | The format of the time stamp| __unix, iso__| unix | 
+| download_format | The format of the download| __csv, xml, pdf__| csv | 
 
 **Example:** Getting all the data from the memorymonitorvs
  ``http://localhost:22001/multidata?vs[0]=memorymonitorvs&field[0]=All``
