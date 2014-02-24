@@ -310,11 +310,12 @@ This query supports the features listed below and the combination of them.
 
 #### General Options
 
-||**Option**||**Description**||**Allowed Values**|| **Default**||
-||vs[``n``]||Virtual sensor. ``n`` specifies the number of the virtual sensor for later options, e.g. vs[``0``]=ts, vs[``1``]=rh||``All`` or the name of the vs||mandatory||
-||field[``n``]||Parameter name. ``n`` must match the ``n`` in the vs option||``All`` or the names of the parameters (comma separated)||mandatory||
-||time_format||The format of the time stamp||``unix, iso``||unix||
-||download_format||The format of the download||``csv, xml, pdf``||csv||
+
+|**Option**|**Description**|**Allowed Values**| **Default**|
+|vs[``n``]|Virtual sensor. ``n`` specifies the number of the virtual sensor for later options, e.g. vs[``0``]=ts, vs[``1``]=rh|``All`` or the name of the vs|mandatory|
+|field[``n``]|Parameter name. ``n`` must match the ``n`` in the vs option|``All`` or the names of the parameters (comma separated)|mandatory|
+|time_format|The format of the time stamp|``unix, iso``|unix|
+|download_format|The format of the download|``csv, xml, pdf``|csv|
 
 **Example:** Getting all the data from the memorymonitorvs
  ``http://localhost:22001/multidata?vs[0]=memorymonitorvs&field[0]=All``
@@ -418,11 +419,11 @@ This query supports the features listed below and the combination of them.
 
 #### Limit Options
 
-||**Option**||**Description**||**Allowed Values**|| **Default**||
-||nb||Enable (SPECIFIED) or Disable the count based limit||SPECIFIED, ALL||ALL||
-||nb_value||The number of points (used where nb=SPECIFIED)||Number of points - this can be limited by the gsn instance||no default||
-||from||Start time of the query||dd/MM/yyyy+hh:mm:ss e.g. 01/06/2009+00:00:00||no default - if not entered, the number of points will be from the latest x points||
-||to||End time of the query||dd/MM/yyyy+hh:mm:ss e.g. 01/07/2009+00:00:00||no default - if not entered, the number of points will be from the latest x points||
+|**Option**|**Description**|**Allowed Values**| **Default**|
+|nb|Enable (SPECIFIED) or Disable the count based limit|SPECIFIED, ALL|ALL|
+|nb_value|The number of points (used where nb=SPECIFIED)|Number of points - this can be limited by the gsn instance|no default|
+|from|Start time of the query|dd/MM/yyyy+hh:mm:ss e.g. 01/06/2009+00:00:00|no default - if not entered, the number of points will be from the latest x points|
+|to|End time of the query|dd/MM/yyyy+hh:mm:ss e.g. 01/07/2009+00:00:00|no default - if not entered, the number of points will be from the latest x points|
 
 **Example:** Limiting the number of results (count based)
  ``http://localhost:22001/multidata?vs[0]=memorymonitorvs&field[0]=All&nb_value=1&nb=SPECIFIED``
@@ -453,10 +454,10 @@ This query supports the features listed below and the combination of them.
 
 #### Aggregation Options
 
-||**Option**||**Description**||**Allowed Values**|| **Default**||
-||agg_function||The aggregation function applied to the data||``-1`` = disabled, ``avg`` = average, ``max`` = maximum, ``min`` = minimum||disabled||
-||agg_period||The period over which the aggregation is to be performed||Value of aggregation period, ``-1`` = disabled.||disabled||
-||agg_unit||A multiplier for the aggregation period||``1`` = ms, ``1000`` = s, ``60000`` = min, ``3600000`` = hours, ``-1`` = disabled. Any value can be used.||disabled||
+|**Option**|**Description**|**Allowed Values**| **Default**|
+|agg_function|The aggregation function applied to the data|``-1`` = disabled, ``avg`` = average, ``max`` = maximum, ``min`` = minimum|disabled|
+|agg_period|The period over which the aggregation is to be performed|Value of aggregation period, ``-1`` = disabled.|disabled|
+|agg_unit|A multiplier for the aggregation period|``1`` = ms, ``1000`` = s, ``60000`` = min, ``3600000`` = hours, ``-1`` = disabled. Any value can be used.|disabled|
 
 **Example:** Aggregation
  ``http://localhost:22001/multidata?vs[0]=memorymonitorvs&field[0]=All&agg_function=avg&agg_unit=60000&agg_period=2``
@@ -475,12 +476,12 @@ This query supports the features listed below and the combination of them.
 
 #### Condition on Fields
 
-||**Option**||**Description**||**Allowed Values**|| **Default**||
-||c_join[``n``]||The equivalent of the AND/OR selection box in the conditions section on the web interface. ``n`` should match the ``n`` in the vs option||``and, or, -1`` = disabled||disabled
-||c_vs[``n``]||The virtual sensor to which the condition is to be applied (e.g. you can select wan 1(rh) where 0<wan2(ta)<20).  ``n`` should match the ``n`` in the vs option||``All`` or the name of the vs||All (not used if c_join=-1)||
-||c_field[``n``]||The parameter to which the condition is to be applied (e.g. you can select wan 1(rh) where 0<wan2(ta)<20).  ``n`` should match the ``n`` in the vs option||``All`` or the name of the parameter||All (not used if c_join=-1)||
-||c_min[``n``]||The minimum value of the condition to be met. ``n`` should match the ``n`` in the vs option||``-inf`` or the minimum value||All (not used if c_join=-1)||
-||c_max[``n``]||The maximum value of the condition to be met. ``n`` should match the ``n`` in the vs option||``-inf`` or the maximum value||All (not used if c_join=-1)||
+|**Option**|**Description**|**Allowed Values**| **Default**|
+|c_join[``n``]|The equivalent of the AND/OR selection box in the conditions section on the web interface. ``n`` should match the ``n`` in the vs option|``and, or, -1`` = disabled|disabled
+|c_vs[``n``]|The virtual sensor to which the condition is to be applied (e.g. you can select wan 1(rh) where 0<wan2(ta)<20).  ``n`` should match the ``n`` in the vs option|``All`` or the name of the vs|All (not used if c_join=-1)|
+|c_field[``n``]|The parameter to which the condition is to be applied (e.g. you can select wan 1(rh) where 0<wan2(ta)<20).  ``n`` should match the ``n`` in the vs option|``All`` or the name of the parameter|All (not used if c_join=-1)|
+|c_min[``n``]|The minimum value of the condition to be met. ``n`` should match the ``n`` in the vs option|``-inf`` or the minimum value|All (not used if c_join=-1)|
+|c_max[``n``]|The maximum value of the condition to be met. ``n`` should match the ``n`` in the vs option|``-inf`` or the maximum value|All (not used if c_join=-1)|
 
 **Example:** Conditions (max value on all fields)
  ``http://localhost:22001/multidata?vs[0]=memorymonitorvs&field[0]=heap&c_vs[0]=memorymonitorvs&c_field[0]=All&c_join[0]=and&c_min[0]=-inf&c_max[0]=80000000``
@@ -530,8 +531,8 @@ This query supports the features listed below and the combination of them.
 ```
 
 #### Extended Options for the pdf download format
-||**Option**||**Description**||**Allowed Values**|| **Default**||
-||reportclass||The name of the compiled Jasper report class.||``report-default``||report-default||
+|**Option**|**Description**|**Allowed Values**| **Default**|
+|reportclass|The name of the compiled Jasper report class.|``report-default``|report-default|
 
 
 ***
