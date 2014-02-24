@@ -666,11 +666,11 @@ NODATA_VALUE -9999.0
 ### /GEODATA
 This call allows making basic spatial queries using the open-source Java GIS toolkit JTS (Java Topology Suite) or PostGIS extension to Postgres. Result is returned as comma-separated values. It allows composing the tables corresponding to stations in columns or in rows.
 
- * For more details: [SpatialQueries Spatial Queries]
+ * For more details, see: [[Spatial Queries]]
 
 ***
 
 ### /MODELDATA
 This call allows making queries on models attached to modelling virtual sensors. Result is returned as xml values.
 
- * For more details: [modelling Modelling]
+ * For more details, see: [[Modelling]]
