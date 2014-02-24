@@ -188,7 +188,7 @@ NODATA_VALUE -9999.0
 13.0 5.0 1.0 -9999.0 
 ```
 
-== Get sub grid for a time interval ==
+## Get sub grid for a time interval
 **Parameters:**
  * sensor: virtual sensor name
  * from: starting timestamp (format yyyy-MM-dd'T'HH:mm:ss)
