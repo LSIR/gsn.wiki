@@ -1,16 +1,18 @@
-GSN Publications
+# GSN Publications
 
-    full text of the papers are available at EPFL's [Infoscience Directory](infoscience.epfl.ch).
+Full text of the papers are available at EPFL's [Infoscience Directory](infoscience.epfl.ch).
 
-2011
+# 2011
 
 Automated Model-driven Simulation and Visualization of Field Sensor Data
 T. G. Papaioannou, S. Sarni, K. Aberer, S. Simoni, M. Parlange, M. Bavay, and M. Lehning. In European Geosciences Union General Assembly 2011, Earth & Space Science Informatics, 2011.
-2010
+
+# 2010
 
 Effective Metadata Management in Federated Sensor Networks
 H. Jeung, S. Sarni, I. Paparrizos, S. Sathe, K. Aberer, N. Dawes, T.G. Papaioannou and M. Lehning, , Proceedings of The Third IEEE International Conference on Sensor Networks, Ubiquitous, and Trustworthy Computing, 2010.
-2009
+
+#2009
 
 Scalable Delivery of Stream Query Result
 Yongluan Zhou, Ali Salehi, Karl Aberer. 35th International Conference on Very Large Data Bases (VLDB 2009), Lyon, France.
@@ -45,10 +47,9 @@ Karl Aberer , Manfred Hauswirth , Ali Salehi, Very Large Data Bases (VLDB) Seoul
 Middleware support for the "Internet of Things"
 Karl Aberer , Manfred Hauswirth , Ali Salehi, 5. GI/ITG KuVS Fachgesprch "Drahtlose Sensornetze", Universitt Stuttgart, 2006.
 
-The Global Sensor Networks middleware for efficient and flexible deployment and interconnection of sensor networks
+**The Global Sensor Networks middleware for efficient and flexible deployment and interconnection of sensor networks**
 Karl Aberer , Manfred Hauswirth , Ali Salehi, Technical Report, LSIR-2006-006
 
-Global Sensor Networks
+**Global Sensor Networks**
 Karl Aberer , Manfred Hauswirth , Ali Salehi, Technical Report, LSIR-2006-001
 
-http://lsir-hydrosys01.epfl.ch/piwik/piwik.php?idsite=1&rec=1 
