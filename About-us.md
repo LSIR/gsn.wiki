@@ -24,6 +24,7 @@ An incomplete list of people who are/were involved and who have contributed to G
 * Dr. [Hoyoung Jeung](http://www.linkedin.com/pub/hoyoung-jeung/37/bbb/a80) (Data integration)
 * [Arthur Oviedo](http://people.epfl.ch/arthur.oviedo?lang=fr)
 * Ivo Dimitrov (Improvements to the access control, HBase integration)
+* Milos Stojanovic
 * Alexandru Arion (data cleaning models)
 * [Saket Sathe](http://saketsathe.net/) (ARMA GARCH models for data cleaning)
 * Do Ngoc Hoan (tinyGSN: mobile version of GSN)
