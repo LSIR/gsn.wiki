@@ -11,4 +11,4 @@ Welcome to the gsn wiki!
 License
 
 GSN is licensed under the [GNU GPL license, version 2](http://www.gnu.org/licenses/gpl-2.0.html).
-Basically, it grants you the rights to use, redistribute and modify GSN. However, if you want to redistribute a modified version of GSN, you must provide the complete source code of your modifications [*]. 
+Basically, it grants you the rights to use, redistribute and modify GSN. However, if you want to redistribute a modified version of GSN, you must provide the complete source code of your modifications. 
