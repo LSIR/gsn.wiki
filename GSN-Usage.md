@@ -12,7 +12,7 @@ An example GSN deployment is shown below:
 * [SensorLab, Jozef Stefan Institute]([http://gsn.ijs.si)
 
 # Domains of Use
-* Environmental Research & Monitoring: [Numerous projects in Swiss Experiment] (http://www.swiss-experiment.ch/index.php/Main:Home)
+* Environmental Research & Monitoring: Numerous projects in [Swiss Experiment](http://www.swiss-experiment.ch/index.php/Main:Home), [OpenSense](http://opensense.epfl.ch)
 * Geosciences: ([http://www.permasense.ch/ Permasense])
 * Hydrology: ([http://www.hydrosysonline.eu/ Hydrosys])
 * Health monitoring: ([http://www.deri.ie/ DERI])
