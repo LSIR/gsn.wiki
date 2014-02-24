@@ -10,3 +10,4 @@ You will find here all sorts of useful documentation, but bear in mind that the 
 ## Accessing data
 * A reference for the [standard GSN Web Service](https://github.com/LSIR/gsn/blob/documentations/misc/gsn-webservice-api.pdf?raw=true); also see how to [[enable the web service]]
 * [[GSN REST Interface]]
+* Server Side [[Web Interface]]
