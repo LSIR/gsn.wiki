@@ -11,7 +11,7 @@ Welcome to the gsn wiki!
 
 
 ![Follow us](images/twitter-logo.gif)
-
+![CCES](images/gsn-usage_cces.jpg)
 
 [Follow us on twitter](http://twitter.com/#!/GSN_LSIR)
 
