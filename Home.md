@@ -10,7 +10,7 @@ Welcome to the gsn wiki!
 * [[Contact]] 
 
 
-[Follow us on twitter](http://twitter.com/#!/GSN_LSIR)
+![Follow us](images/twitter-logo.gif)[Follow us on twitter](http://twitter.com/#!/GSN_LSIR)
 
 
 ## License
