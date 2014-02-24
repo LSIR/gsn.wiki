@@ -26,7 +26,7 @@ Has the following informations:
  * For each valid virtual sensor
  * Virtual Sensor name, description and the timestamp of the most recently produced stream element. 
  * The list of the addressing predicates (category=”predicate”)
- * The list of the output fields,their types and their most recent value. The value of the field is only included in the output if it can be easily converted to String format. If the type of a field is binary (e.g., a JPEG image), as the value, the controller returns a URL pointing to the /field(gsn.web.!FieldDownloadServlet) to retrive the actual binary data.
+ * The list of the output fields,their types and their most recent value. The value of the field is only included in the output if it can be easily converted to String format. If the type of a field is binary (e.g., a JPEG image), as the value, the controller returns a URL pointing to the ``/field`` [gsn.http.FieldDownloadServlet](https://github.com/LSIR/gsn/blob/master/src/gsn/http/FieldDownloadServlet.java) to retrive the actual binary data.
 
 **Example output:**
 
