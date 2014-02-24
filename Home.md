@@ -1,3 +1,9 @@
 Welcome to the gsn wiki!
 
-![GSN](images/gsn-schema.jpg)
+* GSN in a nutshell 
+* Getting started 
+* Documentation 
+* Download the software 
+* Publications 
+* About Us 
+* Contact 
