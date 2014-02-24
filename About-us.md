@@ -25,5 +25,9 @@ Important: If you have any question which can be shared among other users, pleas
 The GSN project itself is/was supported in part by the following projects:
 * Mobile Information and Communication Systems (NCCR-MICS), a center supported by the Swiss National Science Foundation under grant number 5005-67322
 * Lion project supported by Science Foundation Ireland under grant no. SFI/02/CE1/I131.
+* The [Swiss Experiment](http://www.swiss-experiment.ch/start/index.html) Project
+* The EC FP7 [HYDROSYS](http://www.hydrosysonline.eu/) project (grant 224416, DG INFSO). 
+* The [OSPER](http://www.slf.ch/ueber/organisation/schnee_permafrost/projekte/OSPER/index_EN) project (follow up of Swiss Experiment)
+* The [OpenSense](http://opensense.epfl.ch) project
 
 We thank [JetBrains](http://www.jetbrains.com/) for supporting us with their free [IntelliJ IDEA Ultimate](http://www.jetbrains.com/idea/) and [PyCharm](http://www.jetbrains.com/pycharm/) licenses for open source projects. 
