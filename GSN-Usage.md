@@ -13,8 +13,8 @@ An example GSN deployment is shown below:
 
 # Domains of Use
 * Environmental Research & Monitoring: Numerous projects in [Swiss Experiment](http://www.swiss-experiment.ch/index.php/Main:Home), [OpenSense](http://opensense.epfl.ch)
-* Geosciences: ([http://www.permasense.ch/ Permasense])
-* Hydrology: ([http://www.hydrosysonline.eu/ Hydrosys])
-* Health monitoring: ([http://www.deri.ie/ DERI])
-* Telemetry in Industrial Environment: ([http://research.edf.com/research-and-innovation-44204.html EDF R&D])
+* Geosciences: [Permasense](http://www.permasense.ch)
+* Hydrology: [Hydrosys](http://www.hydrosysonline.eu)
+* Health monitoring: [DERI](http://www.deri.ie)
+* Telemetry in Industrial Environment: [EDF R&D](http://research.edf.com/research-and-innovation-44204.html)
 * Internet of things: [OpenIoT](http://openiot.eu)
