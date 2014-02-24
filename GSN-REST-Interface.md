@@ -4,19 +4,19 @@
 
 A REST http query service is offered, in order to access directly the dataset managed by GSN. The following http queries can be executed: 
 
-\1. Retrieve all the virtual sensors to which the user has access (own VS, private VS belonging to other users, to which the user was granted access and public VS not managed by the Access Control). 
+* Retrieve all the virtual sensors to which the user has access (own VS, private VS belonging to other users, to which the user was granted access and public VS not managed by the Access Control). 
 
 ``http://localhost:22001/rest/sensors?username=john&password=john``
 
-\2. Retrieve all the fields and their respective values in the time window (from, to), provided that the user has access to the given virtual sensor: 
+* Retrieve all the fields and their respective values in the time window (from, to), provided that the user has access to the given virtual sensor: 
 
 ``http://localhost:22001/rest/sensors/ivo2vs1?from=2013-05-30T08:30:04&to=2013-05-30T08:35:34&username=john2&password=john ``
 
-3. Retrieve the values for a given field in the time window (from, to), provided that the user has access to the given virtual sensor: 
+* Retrieve the values for a given field in the time window (from, to), provided that the user has access to the given virtual sensor: 
 
 ``http://localhost:22001/rest/sensors/johnvs2/heap?from=2013-05-30T08:49:04&to=2013-05-30T08:51:34&username=john&password=johnpass``
 
-, where http://localhost:22001 is the name of the site running GSN together with the associated port.
+where http://localhost:22001 is the name of the site running GSN together with the associated port.
 
 ### HTTP response codes
 
@@ -25,7 +25,8 @@ A REST http query service is offered, in order to access directly the dataset ma
 * If the request is unsuccessful, the HTTP code 203 is returned together with a .csv file describing the error that occurred on the first line. 
 
 (eg. no such user, no such VS, no access to the given VS, unknown request, ...) 
-The affected files are inside the directory: " gsn/src/gsn/http/restapi " (RestServlet.java & GetRequestHandler.java) 
+
+The affected files are inside the directory: [src/gsn/http/restapi](https://github.com/LSIR/gsn/tree/master/src/gsn/http/restapi) ([RestServlet.java](https://github.com/LSIR/gsn/blob/master/src/gsn/http/restapi/RestServlet.java) and [GetRequestHandler.java](https://github.com/LSIR/gsn/blob/master/src/gsn/http/restapi/GetRequestHandler.java)) 
 
 Examples 
 
