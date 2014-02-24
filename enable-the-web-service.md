@@ -2,17 +2,17 @@
 
 In some occurrences the GSN the web service interface might be disabled by default. You can easily check this by
  * installing and starting GSN by [wiki:install-gsn source] or [wiki:installer binary]
- * visit http://localhost:22001 to check whether GSN is running (given that the GSN port was not changed)
- * visit http://localhost:22001/services/GSNWebService?wsdl where the WSDL should be published
+ * visit ``http://localhost:22001`` to check whether GSN is running (given that the GSN port was not changed)
+ * visit ``http://localhost:22001/services/GSNWebService?wsdl`` where the WSDL should be published
   * if an XML (the web service definition) is displayed, all is fine and the web service is running
   * if you get a 404 error instead, the web service needs to be enabled
 
 in order to enable the web service interface you have to edit the config file for it
  * if still running, stop gsn
- * open the config file at webapp/WEB-INF/web.xml
- * there are 2 areas to uncomment (you can uncomment by removing the comment tags which are <!-- and --> )
-  * one is almost at the beginning of the file, starting and ending with the tag <servlet>
-  * one is rather at the end of the file, starting and ending with the tag <servlet-mapping>
+ * open the config file at ``webapp/WEB-INF/web.xml``
+ * there are 2 areas to uncomment (you can uncomment by removing the comment tags which are ``<!-- and -->`` )
+  * one is almost at the beginning of the file, starting and ending with the tag ``<servlet>``
+  * one is rather at the end of the file, starting and ending with the tag ``<servlet-mapping>``
  * after closing and saving the file try to start GSN again and visiting above mentioned 
 
 # Using the web service
