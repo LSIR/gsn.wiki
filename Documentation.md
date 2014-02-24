@@ -12,18 +12,20 @@ You will find here all sorts of useful documentation, but bear in mind that the 
 * [[GSN REST Interface]]
 * Server Side [[Web Interface]]
 
-## Wrapper Related Documentations
-| Core Wrappers Of GSN 	|       |
-| --------------------- | ----- |
-| Wrapper Name 	Wrapper Id	Remarks
-| LocalWrapperV2 	local 	
-| RemoteWrapperV2 	remote-rest 	Restful Streaming
-| RemoteWrapperPushV2 	remote 	Push-based Streaming
-| TinyOS 	tinyos-mig 	
-| CSV-Wrapper 	csv	
-| Memory-Usage 	memory-usage 	
-| system-time 	| system-time 	
-| Optional Wrappers | | 		
+## Wrappers
+### Core Wrappers Of GSN
+
+| Wrapper Name          | Wrapper Id |	Remarks |
+| --------------------- | ---------- | -------- |
+| LocalWrapperV2 	 | local |  	
+| RemoteWrapperV2 	 | remote-rest 	 | Restful Streaming | 
+| RemoteWrapperPushV2  | 	remote 	 | Push-based Streaming | 
+| TinyOS  | 	tinyos-mig 	 |  | 
+| CSV-Wrapper  | 	csv | 	 | 
+| Memory-Usage |  	memory-usage 	 |  | 
+| system-time 	| system-time 	 |  | 
+
+### Optional Wrappers		
 | Direct Remote Push | 	remote-direct | 	Stateless Push for sporadically connected sensors
 | HTTP-Get | 	http-get 	
 | Serial 	| serial 	
