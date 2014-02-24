@@ -89,5 +89,8 @@ You will find here all sorts of useful documentation, but bear in mind that the 
 ## Advanced topics
 * [[Security in GSN]]
 * [[Continuous Queries in GSN]]
+* [[Configure GSN for performances]]
+* [[Configure GSN Storage]]
+* [[Configuring the SensorScope listener]]
 * [Building and querying models in GSN](Modelling)
 * [[Client side processing]]
