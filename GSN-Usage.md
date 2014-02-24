@@ -3,3 +3,10 @@ GSN serves as the primary streaming data database for the [ETH Center for Compet
 An example GSN deployment is shown below: 
 
 ![CCES](images/gsn-usage_cces.jpg)
+
+# Example GSN Deployments
+
+* [PermaSense](http://data.permasense.ch)
+* [SLF-hosted data server](http://montblanc.slf.ch)
+* [SensorLab, Jozef Stefan Institute]([http://gsn.ijs.si)
+
