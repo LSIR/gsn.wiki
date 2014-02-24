@@ -314,8 +314,8 @@ This query supports the features listed below and the combination of them.
 | --------------- | ---------------- | ------------------- | ------------ |
 |  vs[__n__]      | Virtual sensor. __n__ specifies the number of the virtual sensor for later options, e.g. vs[__0__]=ts, vs[__1__]=rh | __All__ or the name of the vs | mandatory | 
 | field[__n__]    | Parameter name. __n__ must match the __n__ in the vs option | __All__ or the names of the parameters (comma separated) | mandatory | 
-| time_format     | The format of the time stamp| __unix, iso__| unix | 
-| download_format | The format of the download| __csv, xml, pdf__| csv | 
+| time_format     | The format of the time stamp| __unix, iso__ | unix | 
+| download_format | The format of the download| __csv, xml, pdf__ | csv | 
 
 **Example:** Getting all the data from the memorymonitorvs
  ``http://localhost:22001/multidata?vs[0]=memorymonitorvs&field[0]=All``
@@ -478,12 +478,13 @@ This query supports the features listed below and the combination of them.
 
 #### Condition on Fields
 
-| **Option**| **Description**| **Allowed Values**|  **Default**| 
-| c_join[``n``]| The equivalent of the AND/OR selection box in the conditions section on the web interface. ``n`` should match the ``n`` in the vs option| ``and, or, -1`` = disabled| disabled
-| c_vs[``n``]| The virtual sensor to which the condition is to be applied (e.g. you can select wan 1(rh) where 0<wan2(ta)<20).  ``n`` should match the ``n`` in the vs option| ``All`` or the name of the vs| All (not used if c_join=-1)| 
-| c_field[``n``]| The parameter to which the condition is to be applied (e.g. you can select wan 1(rh) where 0<wan2(ta)<20).  ``n`` should match the ``n`` in the vs option| ``All`` or the name of the parameter| All (not used if c_join=-1)| 
-| c_min[``n``]| The minimum value of the condition to be met. ``n`` should match the ``n`` in the vs option| ``-inf`` or the minimum value| All (not used if c_join=-1)| 
-| c_max[``n``]| The maximum value of the condition to be met. ``n`` should match the ``n`` in the vs option| ``-inf`` or the maximum value| All (not used if c_join=-1)| 
+| **Option** | **Description** | **Allowed Values** |  **Default** |
+| ---------- | --------------- | ------------------ | ------------ |
+| c_join[__n__] | The equivalent of the AND/OR selection box in the conditions section on the web interface. __n__ should match the __n__ in the vs option | __and, or, -1__ = disabled| disabled
+| c_vs[__n__] | The virtual sensor to which the condition is to be applied (e.g. you can select wan 1(rh) where 0<wan2(ta)<20).  __n__ should match the __n__ in the vs option| __All__ or the name of the vs| All (not used if c_join=-1) | 
+| c_field[__n__] | The parameter to which the condition is to be applied (e.g. you can select wan 1(rh) where 0<wan2(ta)<20).  __n__ should match the __n__ in the vs option| __All__ or the name of the parameter| All (not used if c_join=-1) | 
+| c_min[__n__] | The minimum value of the condition to be met. __n__ should match the __n__ in the vs option | __-inf__ or the minimum value| All (not used if c_join=-1)| 
+| c_max[__n__] | The maximum value of the condition to be met. __n__ should match the __n__ in the vs option | __-inf__ or the maximum value| All (not used if c_join=-1) | 
 
 **Example:** Conditions (max value on all fields)
  ``http://localhost:22001/multidata?vs[0]=memorymonitorvs&field[0]=heap&c_vs[0]=memorymonitorvs&c_field[0]=All&c_join[0]=and&c_min[0]=-inf&c_max[0]=80000000``
