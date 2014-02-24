@@ -74,3 +74,5 @@ public void SendURI(String suri)
             }
         }
 ```
+
+In this example, the data is provided by a virtual sensor output, but one may want to run continuous queries over a model output. If you have a [[ModellingVirtualSensor]] with a model Model attached to it, you can change the line defining the URI to this one: 
