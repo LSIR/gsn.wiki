@@ -22,12 +22,6 @@ The project is currently backed by research and developement teams in EPFL (Prof
 
 Important: If you have any question which can be shared among other users, please send it to the mailing list. To join the mailing lists, refer to:, [gsn-users](http://sourceforge.net/mail/?group_id=158046) or [gsn-devel](http://sourceforge.net/mail/?group_id=158046). If your inquery doesn't fit any of our mailing lists, you can also contact us by email: gsn@epfl.ch For inquiries about GSN, mailing lists are strongly recommended.
 
-
-
 The GSN project itself is supported in part by Mobile Information and Communication Systems (NCCR-MICS), a center supported by the Swiss National Science Foundation under grant number 5005-67322 and by the Lion project supported by Science Foundation Ireland under grant no. SFI/02/CE1/I131.
 
-
-We thank JetBrains for supporting us with their Free IntelliJ IDEA Ultimate license for open source projects. 
-
-![Follow us](images/twitter-logo.gif)
-![CCES](images/gsn-usage_cces.jpg)
+We thank [JetBrains](http://www.jetbrains.com/) for supporting us with their free [IntelliJ IDEA Ultimate](http://www.jetbrains.com/idea/) and [PyCharm](http://www.jetbrains.com/pycharm/) licenses for open source projects. 
