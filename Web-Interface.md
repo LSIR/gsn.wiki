@@ -135,7 +135,7 @@ Example output:
 You might ask why we need this request if we can get the same result by combining the 115 and 114 ? The answer is the performance, establishing the TCP connections are expensive.
 
 #### REQUEST_GML (http://localhost:22001/gsn?REQUEST=901&name= VirtualSensorName)
-This is similar to /gsn request (request for listing virtual sensors) but returns data in the standard GML format (Geography Markup Language). If a sensor name is provided through parameter name, it will provide data only for the specified sensor.
+This is similar to ``/gsn`` request (request for listing virtual sensors) but returns data in the standard GML format (Geography Markup Language). If a sensor name is provided through parameter name, it will provide data only for the specified sensor.
 
 Example output:
 ```xml
