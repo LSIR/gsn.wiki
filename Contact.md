@@ -6,10 +6,10 @@ For general GSN related issues (bugs,questions,concerns,suggestions,etc...) plea
 
 From time to time bugs may creap into GSN [in both the latest release and the trunk]. If you notice that your GSN installation acting strangely and think it might be a bug, please go through the following check list to report a bug.
 
-* Open conf/log4j.properties and make sure that it contains log4j.rootLogger=DEBUG,file.
+* Open ``conf/log4j.properties`` and make sure that it contains **log4j.rootLogger=DEBUG,file**.
 * Only keep the problematic virtual sensors and try to keep the number of running virtual sensors to a minimum.
 * Run the GSN long enough to (re)generate the problem.
-* Pack the conf/gsn.xml, logs/gsn.log and all the active virtual sensors into one zip file.
+* Pack the **conf/gsn.xml**, **logs/gsn.log** and all the active virtual sensors into one zip file.
 * Submit the bug report here. 
 
 **Note:** Before reporting a bug, make sure you remove all the confidential details (password, IP address, host name, etc) from the setup.
