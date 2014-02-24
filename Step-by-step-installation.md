@@ -8,7 +8,7 @@ This installation requires, in addition to Sun's JDK 1.6, the following Linux pa
  * Subversion
 
 ## 1. Install Sun's JDK 1.6
-(adapted from [http://www.jusuchyne.com/codingforme/2012/05/installing-oracle-java-jdk-6-or-7-on-ubuntu-12-04/ here])
+(adapted from [here](http://www.jusuchyne.com/codingforme/2012/05/installing-oracle-java-jdk-6-or-7-on-ubuntu-12-04/)
 
 GSN requires Sun's JDK 1.6. It won't work with OpenJDK, which ships with Ubuntu. It won't work neither with Sun's JDK 1.7 as some modules in GSN are not compatible with this new version.
 
