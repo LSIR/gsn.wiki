@@ -1,6 +1,6 @@
 #1. Installing GSN
 You first need to install GSN. You can either install the binary distribution or build from the source code.
-Both methods are explained here: [wiki:Download Download GSN]
+Both methods are explained here: [[Download GSN]]
 
 #2. How to start GSN ==
 Once GSN is installed, you can start it like this:
