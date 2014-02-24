@@ -7,7 +7,7 @@ GSN provides several HTTP request handlers that can be used to request data abou
 
 ***
 ### /GSN
-In GSN, the main requests are received by the the /gsn (gsn.http.!ControllerServlet). In GSN we provide several request handlers each of them implements the gsn.http.!RequestHandler interface. Each request from the clients has a REQUEST parameter (e.g., ``http://server/gsn?REQUEST=type``) where type is an integer. If there is no type specified, !ControllerServlet assumes type 0. Here are the list of the parameters and the Contant representing them.
+In GSN, the main requests are received by the the /gsn (gsn.http.ControllerServlet). In GSN we provide several request handlers each of them implements the gsn.http.RequestHandler interface. Each request from the clients has a REQUEST parameter (e.g., ``http://server/gsn?REQUEST=type``) where type is an integer. If there is no type specified, !ControllerServlet assumes type 0. Here are the list of the parameters and the Contant representing them.
 
  * 0,   REQUEST_LIST_VIRTUAL_SENSORS (default).
  * 113, REQUEST_OUTPUT_FORMAT.
@@ -26,7 +26,7 @@ Has the following informations:
  * For each valid virtual sensor
  * Virtual Sensor name, description and the timestamp of the most recently produced stream element. 
  * The list of the addressing predicates (category=”predicate”)
- * The list of the output fields,their types and their most recent value. The value of the field is only included in the output if it can be easily converted to String format. If the type of a field is binary (e.g., a JPEG image), as the value, the controller returns a URL pointing to the ``/field`` [gsn.http.FieldDownloadServlet](https://github.com/LSIR/gsn/blob/master/src/gsn/http/FieldDownloadServlet.java) to retrive the actual binary data.
+ * The list of the output fields,their types and their most recent value. The value of the field is only included in the output if it can be easily converted to String format. If the type of a field is binary (e.g., a JPEG image), as the value, the controller returns a URL pointing to the ``/field`` servlet [gsn.http.FieldDownloadServlet](https://github.com/LSIR/gsn/blob/master/src/gsn/http/FieldDownloadServlet.java) to retrive the actual binary data.
 
 **Example output:**
 
@@ -50,8 +50,8 @@ This request is handled by the class gsn.vsensor.http.!OneShotQueryHandler. This
  * fields: an array of the requested fields in the stream elements. If not present, * is used [optional]
  * window: the number last elements wanted (1 if not present) [optional] 
 
-**Example:** get latest three (3) values for sensor wan7
-  ''!http://localhost:22001/gsn?REQUEST=114&name=wan7&window=3''
+**Example:** get latest three (3) values for sensor **wan7**
+  ``http://localhost:22001/gsn?REQUEST=114&name=wan7&window=3``
 
 **result:**
 ```xml
@@ -82,7 +82,7 @@ This request is handled by the class gsn.vsensor.http.!OneShotQueryHandler. This
 ```
 
 **Example:** get latest value from sensor wan7 that satisfies the condition that relative_humidity >= 99
-  ''!http://localhost:22001/gsn?REQUEST=114&name=wan7&condition=relative_humidity%3E=99''
+  ``http://localhost:22001/gsn?REQUEST=114&name=wan7&condition=relative_humidity%3E=99``
 
 **Result:**
 ```xml
@@ -252,7 +252,7 @@ Finally, the virtual-sensor block is closed.
 
 ***
 ### /DATA
-Allows getting aggregated data from a sensor as CSV or XML. The /data requests are handled by gsn.http.!DataDownload servlet.
+Allows getting aggregated data from a sensor as CSV or XML. The /data requests are handled by gsn.http.DataDownload servlet.
 
 Parameters:
  * vsName, the name of the virtual sensor we need.
@@ -264,7 +264,7 @@ Parameters:
  * nb, gives the maximum number of elements to be outputed (most recent values first). If no number is given, all data is returned.
 
 **Example:** Getting 5 latest values for virtual sensor wan3, for the fields air_temperature and timed
- ''!http://localhost:22001/data?vsName=wan3&fields=air_temperature%20&fields=timed&nb=5''
+ ``http://localhost:22001/data?vsName=wan3&fields=air_temperature%20&fields=timed&nb=5``
 
 **Result:**
 ```xml
@@ -299,7 +299,7 @@ Parameters:
 ***
 ### /MULTIDATA
 This complex request allow downloading data from multiple virtual sensors and is the cornerstone to implement the data download part of the web UI.
-Requests from /multidata are handled by gsn.http.!MultiDataDownload servlet.
+Requests from ``/multidata`` are handled by [gsn.http.MultiDataDownload] servlet.
 This query supports the features listed below and the combination of them. 
 
  * Data selection per field/vs name
@@ -311,13 +311,13 @@ This query supports the features listed below and the combination of them.
 #### General Options
 
 ||**Option**||**Description**||**Allowed Values**|| **Default**||
-||vs[''n'']||Virtual sensor. ''n'' specifies the number of the virtual sensor for later options, e.g. vs[''0'']=ts, vs[''1'']=rh||''All'' or the name of the vs||mandatory||
-||field[''n'']||Parameter name. ''n'' must match the ''n'' in the vs option||''All'' or the names of the parameters (comma separated)||mandatory||
-||time_format||The format of the time stamp||''unix, iso''||unix||
-||download_format||The format of the download||''csv, xml, pdf''||csv||
+||vs[``n``]||Virtual sensor. ``n`` specifies the number of the virtual sensor for later options, e.g. vs[``0``]=ts, vs[``1``]=rh||``All`` or the name of the vs||mandatory||
+||field[``n``]||Parameter name. ``n`` must match the ``n`` in the vs option||``All`` or the names of the parameters (comma separated)||mandatory||
+||time_format||The format of the time stamp||``unix, iso``||unix||
+||download_format||The format of the download||``csv, xml, pdf``||csv||
 
 **Example:** Getting all the data from the memorymonitorvs
- ''http://localhost:22001/multidata?vs[0]=memorymonitorvs&field[0]=All''
+ ``http://localhost:22001/multidata?vs[0]=memorymonitorvs&field[0]=All``
 
 **Result:**
 ```
@@ -331,7 +331,7 @@ This query supports the features listed below and the combination of them.
 ```
 
 **Example:** Getting all the data from a subset of fields of the memorymonitorvs
- ''http://localhost:22001/multidata?vs[0]=memorymonitorvs&field[0]=heap,non_heap''
+ ``http://localhost:22001/multidata?vs[0]=memorymonitorvs&field[0]=heap,non_heap``
 
 **Result:**
 ```
@@ -346,7 +346,7 @@ This query supports the features listed below and the combination of them.
 ```
 
 **Example:** Getting all the data from the field heap of any virtual sensor
- ''!http://localhost:22001/multidata?vs[0]=All&field[0]=heap''
+ ``http://localhost:22001/multidata?vs[0]=All&field[0]=heap``
 
 **Result:**
 ```
@@ -366,7 +366,7 @@ This query supports the features listed below and the combination of them.
 ```
 
 **Example:** Getting from a set of virtual sensor / fields
- ''!http://localhost:22001/multidata?vs[0]=memorymonitorvs&field[0]=heap&vs[1]=memorymonitorvs2&field[1]=non_heap''
+ ``http://localhost:22001/multidata?vs[0]=memorymonitorvs&field[0]=heap&vs[1]=memorymonitorvs2&field[1]=non_heap``
 
 **Result:**
 ```
@@ -386,7 +386,7 @@ This query supports the features listed below and the combination of them.
 
 **Example:** Format options
 
-''!http://localhost:22001/multidata?vs[0]=memorymonitorvs&field[0]=All&download_format=xml&time_format=iso&download_mode=inline''
+``http://localhost:22001/multidata?vs[0]=memorymonitorvs&field[0]=All&download_format=xml&time_format=iso&download_mode=inline``
 
 **Result:**
 ```xml
@@ -425,7 +425,7 @@ This query supports the features listed below and the combination of them.
 ||to||End time of the query||dd/MM/yyyy+hh:mm:ss e.g. 01/07/2009+00:00:00||no default - if not entered, the number of points will be from the latest x points||
 
 **Example:** Limiting the number of results (count based)
- ''!http://localhost:22001/multidata?vs[0]=memorymonitorvs&field[0]=All&nb_value=1&nb=SPECIFIED''
+ ``http://localhost:22001/multidata?vs[0]=memorymonitorvs&field[0]=All&nb_value=1&nb=SPECIFIED``
 
 **Result:**
 ```
@@ -437,7 +437,7 @@ This query supports the features listed below and the combination of them.
 
 
 **Example:** Limiting the number of results (time based)
- ''http://localhost:22001/multidata?vs[0]=memorymonitorvs&field[0]=All&from=20/07/2010+10:52:00&to=20/07/2010+10:53:00''
+ ``http://localhost:22001/multidata?vs[0]=memorymonitorvs&field[0]=All&from=20/07/2010+10:52:00&to=20/07/2010+10:53:00``
 
 **Result:**
 ```
@@ -454,12 +454,12 @@ This query supports the features listed below and the combination of them.
 #### Aggregation Options
 
 ||**Option**||**Description**||**Allowed Values**|| **Default**||
-||agg_function||The aggregation function applied to the data||''-1'' = disabled, ''avg'' = average, ''max'' = maximum, ''min'' = minimum||disabled||
-||agg_period||The period over which the aggregation is to be performed||Value of aggregation period, ''-1'' = disabled.||disabled||
-||agg_unit||A multiplier for the aggregation period||''1'' = ms, ''1000'' = s, ''60000'' = min, ''3600000'' = hours, ''-1'' = disabled. Any value can be used.||disabled||
+||agg_function||The aggregation function applied to the data||``-1`` = disabled, ``avg`` = average, ``max`` = maximum, ``min`` = minimum||disabled||
+||agg_period||The period over which the aggregation is to be performed||Value of aggregation period, ``-1`` = disabled.||disabled||
+||agg_unit||A multiplier for the aggregation period||``1`` = ms, ``1000`` = s, ``60000`` = min, ``3600000`` = hours, ``-1`` = disabled. Any value can be used.||disabled||
 
 **Example:** Aggregation
- ''!http://localhost:22001/multidata?vs[0]=memorymonitorvs&field[0]=All&agg_function=avg&agg_unit=60000&agg_period=2''
+ ``http://localhost:22001/multidata?vs[0]=memorymonitorvs&field[0]=All&agg_function=avg&agg_unit=60000&agg_period=2``
 
 **Result:**
 ```
@@ -476,14 +476,14 @@ This query supports the features listed below and the combination of them.
 #### Condition on Fields
 
 ||**Option**||**Description**||**Allowed Values**|| **Default**||
-||c_join[''n'']||The equivalent of the AND/OR selection box in the conditions section on the web interface. ''n'' should match the ''n'' in the vs option||''and, or, -1'' = disabled||disabled
-||c_vs[''n'']||The virtual sensor to which the condition is to be applied (e.g. you can select wan 1(rh) where 0<wan2(ta)<20).  ''n'' should match the ''n'' in the vs option||''All'' or the name of the vs||All (not used if c_join=-1)||
-||c_field[''n'']||The parameter to which the condition is to be applied (e.g. you can select wan 1(rh) where 0<wan2(ta)<20).  ''n'' should match the ''n'' in the vs option||''All'' or the name of the parameter||All (not used if c_join=-1)||
-||c_min[''n'']||The minimum value of the condition to be met. ''n'' should match the ''n'' in the vs option||''-inf'' or the minimum value||All (not used if c_join=-1)||
-||c_max[''n'']||The maximum value of the condition to be met. ''n'' should match the ''n'' in the vs option||''-inf'' or the maximum value||All (not used if c_join=-1)||
+||c_join[``n``]||The equivalent of the AND/OR selection box in the conditions section on the web interface. ``n`` should match the ``n`` in the vs option||``and, or, -1`` = disabled||disabled
+||c_vs[``n``]||The virtual sensor to which the condition is to be applied (e.g. you can select wan 1(rh) where 0<wan2(ta)<20).  ``n`` should match the ``n`` in the vs option||``All`` or the name of the vs||All (not used if c_join=-1)||
+||c_field[``n``]||The parameter to which the condition is to be applied (e.g. you can select wan 1(rh) where 0<wan2(ta)<20).  ``n`` should match the ``n`` in the vs option||``All`` or the name of the parameter||All (not used if c_join=-1)||
+||c_min[``n``]||The minimum value of the condition to be met. ``n`` should match the ``n`` in the vs option||``-inf`` or the minimum value||All (not used if c_join=-1)||
+||c_max[``n``]||The maximum value of the condition to be met. ``n`` should match the ``n`` in the vs option||``-inf`` or the maximum value||All (not used if c_join=-1)||
 
 **Example:** Conditions (max value on all fields)
- ''!http://localhost:22001/multidata?vs[0]=memorymonitorvs&field[0]=heap&c_vs[0]=memorymonitorvs&c_field[0]=All&c_join[0]=and&c_min[0]=-inf&c_max[0]=80000000''
+ ``http://localhost:22001/multidata?vs[0]=memorymonitorvs&field[0]=heap&c_vs[0]=memorymonitorvs&c_field[0]=All&c_join[0]=and&c_min[0]=-inf&c_max[0]=80000000``
 
 **Result:**
 ```
@@ -497,7 +497,7 @@ This query supports the features listed below and the combination of them.
 ```
 
 **Example:** Conditions (min value on all fields)
- ''!http://localhost:22001/multidata?vs[0]=memorymonitorvs&field[0]=heap&c_vs[0]=memorymonitorvs&c_field[0]=All&c_join[0]=and&c_min[0]=80000000&c_max[0]=%2Binf''
+ ``http://localhost:22001/multidata?vs[0]=memorymonitorvs&field[0]=heap&c_vs[0]=memorymonitorvs&c_field[0]=All&c_join[0]=and&c_min[0]=80000000&c_max[0]=%2Binf``
 
 **Result:**
 ```
@@ -510,7 +510,7 @@ This query supports the features listed below and the combination of them.
 ```
 
 **Example:** Conditions (range of values)
- ''!http://lsir-hydrosys01:22007/multidata?vs[0]=All&field[0]=heap&c_vs[0]=memorymonitorvs&c_field[0]=All&c_join[0]=and&c_min[0]=50000000&c_max[0]=60000000''
+ ``http://lsir-hydrosys01:22007/multidata?vs[0]=All&field[0]=heap&c_vs[0]=memorymonitorvs&c_field[0]=All&c_join[0]=and&c_min[0]=50000000&c_max[0]=60000000``
 
 **Result:**
 ```
@@ -531,15 +531,15 @@ This query supports the features listed below and the combination of them.
 
 #### Extended Options for the pdf download format
 ||**Option**||**Description**||**Allowed Values**|| **Default**||
-||reportclass||The name of the compiled Jasper report class.||''report-default''||report-default||
+||reportclass||The name of the compiled Jasper report class.||``report-default``||report-default||
 
 
 ***
 ### /FIELD
-This request allows downloading the value of a field given sensor name, fieldname and primary key. This request is useful for downloading binary data. Requests from /field are handled by gsn.http.!FieldDownloadServlet servlet.
+This request allows downloading the value of a field given sensor name, fieldname and primary key. This request is useful for downloading binary data. Requests from /field are handled by gsn.http.FieldDownloadServlet servlet.
 
 **Example:** Requesting the plot of an R simpleplot
-  ''!http://localhost:22001/field?vs=SIMPLEPLOT&field=GSN_PLOT&pk=10!!
+  ``http://localhost:22001/field?vs=SIMPLEPLOT&field=GSN_PLOT&pk=10!!
 
 **Result:** binary object (image in this case) 
 
@@ -547,7 +547,7 @@ This request allows downloading the value of a field given sensor name, fieldnam
 
 ***
 ### /UPLOAD
-Allows uploading data to a virtual sensor, which supports uploads from web. Requests from /upload are handled by gsn.http.!FieldUpload servlet.
+Allows uploading data to a virtual sensor, which supports uploads from web. Requests from /upload are handled by gsn.http.FieldUpload servlet.
 
 ***
 ### /GRIDDATA
