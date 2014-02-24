@@ -79,7 +79,7 @@ You will find here all sorts of useful documentation, but bear in mind that the 
 
 #### Scriptlet Processor examples
 
-| Scriplet | Description |
+| Scriptlet | Description |
 | -------- | ----------- |
 | email-scriptlet | An example of how to implement flexible email notification based on the scriptlet processor. |
 | twitter-scriptlet | An example of how to implement twitter notification based on the scriptlet processor. |
