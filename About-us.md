@@ -18,8 +18,8 @@ An incomplete list of people who are/were involved and who have contributed to G
 * [Lei Shu](http://www.deri.ie/about/team/member/lei_shu/) (PhD candidate) (Multimedia wrappers, RSS wrapper)
 * [Antonio Aguilari](https://sourceforge.net/apps/trac/gsn/wiki/AboutUs) (PhD candidate)
 * [Arthur Oviedo](http://people.epfl.ch/arthur.oviedo?lang=fr)
-* Ivo Dimitrov
-* Do Ngoc Hoan 
+* Ivo Dimitrov (Improvements to the access control, HBase integration)
+* Do Ngoc Hoan (tinyGSN: mobile version of GSN)
 * Tonio Gsell (Permasense Branch, ETHZ)
 * [David Hasenfratz](http://people.ee.ethz.ch/~hdavid/gpEasy/) (Permasense Branch, ETHZ)
 
