@@ -7,7 +7,7 @@ GSN provides several HTTP request handlers that can be used to request data abou
 
 ***
 ### /GSN
-In GSN, the main requests are received by the the /gsn (gsn.http.!ControllerServlet). In GSN we provide several request handlers each of them implements the gsn.http.!RequestHandler interface. Each request from the clients has a REQUEST parameter (e.g., http://server/gsn?REQUEST=type) where type is an integer. If there is no type specified, !ControllerServlet assumes type 0. Here are the list of the parameters and the Contant representing them.
+In GSN, the main requests are received by the the /gsn (gsn.http.!ControllerServlet). In GSN we provide several request handlers each of them implements the gsn.http.!RequestHandler interface. Each request from the clients has a REQUEST parameter (e.g., ``http://server/gsn?REQUEST=type``) where type is an integer. If there is no type specified, !ControllerServlet assumes type 0. Here are the list of the parameters and the Contant representing them.
 
  * 0,   REQUEST_LIST_VIRTUAL_SENSORS (default).
  * 113, REQUEST_OUTPUT_FORMAT.
@@ -17,8 +17,8 @@ In GSN, the main requests are received by the the /gsn (gsn.http.!ControllerServ
  * 901, REQUEST_GML.
 
 The RequestHandler interface two methods:
- * isValid (!HttpServletRequest, !HttpServletResponse) verifying the validity of the request (presence and validity of the parameters) or responding by and error message if not. 
- * handle (!HttpServletRequest, !HttpServletResponse) which treat the request and send the response in XML format 
+ * ``isValid (HttpServletRequest, HttpServletResponse)`` verifying the validity of the request (presence and validity of the parameters) or responding by and error message if not. 
+ * ``handle (HttpServletRequest, HttpServletResponse)`` which treat the request and send the response in XML format 
 
 #### REQUEST_LIST_VIRTUAL_SENSORS (http://localhost:22001/gsn)
 Has the following informations: 
@@ -28,7 +28,7 @@ Has the following informations:
  * The list of the addressing predicates (category=”predicate”)
  * The list of the output fields,their types and their most recent value. The value of the field is only included in the output if it can be easily converted to String format. If the type of a field is binary (e.g., a JPEG image), as the value, the controller returns a URL pointing to the /field(gsn.web.!FieldDownloadServlet) to retrive the actual binary data.
 
-Example output:
+**Example output:**
 
 ```xml
 <gsn name="Container" author="EPFL" email="ali.salehi@epfl.ch" description="Not Provided">
@@ -662,7 +662,6 @@ NODATA_VALUE -9999.0
 This call allows making basic spatial queries using the open-source Java GIS toolkit JTS (Java Topology Suite) or PostGIS extension to Postgres. Result is returned as comma-separated values. It allows composing the tables corresponding to stations in columns or in rows.
 
  * For more details: [SpatialQueries Spatial Queries]
-
 
 ***
 
