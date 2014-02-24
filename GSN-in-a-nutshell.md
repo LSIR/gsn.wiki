@@ -17,3 +17,8 @@ Currently, each sensor network deployment has its own software system for gather
 GSN is designed to make the sensor network application development a pleasure. The applications based on GSN are hardware-independent making the sensor network changes invisible to the application, for instance you can change the underlying sensor network from the Mica2 nodes to the BTNodes (with compatible sensing boards) without ever touching a single line of code in the application.
 
 Now you have all the common sensor network requirements in one package plus the support for dozens of well known sensing hardware. Download GSN today and let us know about your experience. 
+
+# Licensing
+
+GSN is distributed, for the general public, under the [GNU General Public License (GPL) v2](http://www.gnu.org/licenses/gpl-2.0.html).
+In case GPL don't suit your needs, please contact us. 
