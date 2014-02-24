@@ -11,3 +11,10 @@ An example GSN deployment is shown below:
 * [SLF-hosted data server](http://montblanc.slf.ch)
 * [SensorLab, Jozef Stefan Institute]([http://gsn.ijs.si)
 
+# Domains of Use
+* Environmental Research & Monitoring: [Numerous projects in Swiss Experiment] (http://www.swiss-experiment.ch/index.php/Main:Home)
+* Geosciences: ([http://www.permasense.ch/ Permasense])
+* Hydrology: ([http://www.hydrosysonline.eu/ Hydrosys])
+* Health monitoring: ([http://www.deri.ie/ DERI])
+* Telemetry in Industrial Environment: ([http://research.edf.com/research-and-innovation-44204.html EDF R&D])
+* Internet of things: [OpenIoT](http://openiot.eu)
