@@ -6,15 +6,15 @@ A REST http query service is offered, in order to access directly the dataset ma
 
 1. Retrieve all the virtual sensors to which the user has access (own VS, private VS belonging to other users, to which the user was granted access and public VS not managed by the Access Control). 
 
-http://localhost:22001/rest/sensors?username=john&password=john 
+``http://localhost:22001/rest/sensors?username=john&password=john``
 
 2. Retrieve all the fields and their respective values in the time window (from, to), provided that the user has access to the given virtual sensor: 
 
-http://localhost:22001/rest/sensors/ivo2vs1?from=2013-05-30T08:30:04&to=2013-05-30T08:35:34&username=john2&password=john 
+``http://localhost:22001/rest/sensors/ivo2vs1?from=2013-05-30T08:30:04&to=2013-05-30T08:35:34&username=john2&password=john ``
 
 3. Retrieve the values for a given field in the time window (from, to), provided that the user has access to the given virtual sensor: 
 
-http://localhost:22001/rest/sensors/johnvs2/heap?from=2013-05-30T08:49:04&to=2013-05-30T08:51:34&username=john&password=johnpass 
+``http://localhost:22001/rest/sensors/johnvs2/heap?from=2013-05-30T08:49:04&to=2013-05-30T08:51:34&username=john&password=johnpass``
 
 , where http://localhost:22001 is the name of the site running GSN together with the associated port.
 
@@ -29,7 +29,7 @@ The affected files are inside the directory: " gsn/src/gsn/http/restapi " (RestS
 
 Examples 
 
-1. http://localhost:22001/rest/sensors?username=john&password=johnpass 
+1. ``http://localhost:22001/rest/sensors?username=john&password=johnpass ``
 
 ```
 ## is_public == 1 if the VS is publicly accessed and 0, otherwise 
@@ -42,7 +42,7 @@ ivovs3,0,0.0,-122.1419,37.5419,heap,double,non_heap,double,pending_finalization_
 ivovs6,0,0.0,-122.1419,37.5419,heap,double,non_heap,double,pending_finalization_count,double 
 ```
 
-2. http://localhost:22201/rest/sensors/ivovs3?from=2013-07-05T11:00:04&to=2013-07-05T23:55:34&size=10&john=ivo&password=johnpass 
+2. ``http://localhost:22201/rest/sensors/ivovs3?from=2013-07-05T11:00:04&to=2013-07-05T23:55:34&size=10&john=ivo&password=johnpass``
 
 Gets you the 10 newest elements in normal chronological order: 
 
@@ -60,7 +60,7 @@ Gets you the 10 newest elements in normal chronological order:
 1.2819688E7,1.893336E7,0.0,2013-07-05 16:09:40,1373033380426 
 ```
 
-3. http://localhost:22201/rest/sensors/ivovs3/heap?from=2013-07-05T11:00:04&to=2013-07-05T23:55:34&username=john&password=johnpass 
+3. ``http://localhost:22201/rest/sensors/ivovs3/heap?from=2013-07-05T11:00:04&to=2013-07-05T23:55:34&username=john&password=johnpass``
 
 The above query just returns the values associated with a particular field of a sensor: 
 
@@ -73,7 +73,7 @@ The above query just returns the values associated with a particular field of a 
 
 ## Grid sensors
 
-For downloading grid data saved in GSN using the [wiki:grid-wrapper grid] data wrapper.
+For downloading grid data saved in GSN using the [[grid data wrapper]].
 
 ## Get grids for a time interval
 
@@ -85,7 +85,7 @@ For downloading grid data saved in GSN using the [wiki:grid-wrapper grid] data w
  * password (optional, for protected sensors)
 
 **Example:** 
-  http://localhost:22001/griddata?sensor=esri_grid_sample&from=2013-10-01T00:00:00&to=2013-11-29T00:00:00
+``http://localhost:22001/griddata?sensor=esri_grid_sample&from=2013-10-01T00:00:00&to=2013-11-29T00:00:00``
 
 **Result:**
 ```
@@ -201,7 +201,7 @@ NODATA_VALUE -9999.0
  * password (optional, for protected sensors)
 
 **Example:**
-http://localhost:22001/griddata?sensor=esri_grid_sample&from=2013-10-01T00:00:00&to=2013-11-29T00:00:00&xmin=0&ymin=0&xmax=3&ymax=3
+``http://localhost:22001/griddata?sensor=esri_grid_sample&from=2013-10-01T00:00:00&to=2013-11-29T00:00:00&xmin=0&ymin=0&xmax=3&ymax=3``
 
 
 **Result:**
@@ -289,10 +289,9 @@ NODATA_VALUE -9999.0
 -9999.0 25.0 100.0 36.0 
 3.0 8.0 35.0 10.0 
 32.0 42.0 50.0 6.0 
-
 ```
 
-== Get a cell as time series for a time interval ==
+## Get a cell as time series for a time interval
 
 **Parameters:**
  * sensor: virtual sensor name
@@ -307,9 +306,8 @@ NODATA_VALUE -9999.0
 http://localhost:22001/griddata?sensor=esri_grid_sample&from=2013-10-01T00:00:00&to=2013-11-29T00:00:00&xcell=1&ycell=1
 
 **Result:**
-```
-Filename : esri_grid_sample
-
+```csv
+#Filename : esri_grid_sample
 1385333993000, 120.0
 1385333994000, 2.0
 1385333998000, 22.0
