@@ -2,3 +2,7 @@ We provide a multiplatform [GSN Installer](https://github.com/LSIR/gsn/zipball/m
 
 ```sh
 git clone git@github.com:LSIR/gsn.git
+
+For browsing the source code, visit: https://github.com/LSIR/gsn
+
+For more information, please refer to the [[Documentation]] page.
