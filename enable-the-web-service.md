@@ -18,7 +18,7 @@ in order to enable the web service interface you have to edit the config file fo
 # Using the web service
 
 The web service interface uses SOAP 1.2 for invoking methods.
-You have to send a soap envelope with the parameters to the respective service address such as http://localhost:22001/services/listVirtualSensorNames .
+You have to send a soap envelope with the parameters to the respective service address such as ``http://localhost:22001/services/listVirtualSensorNames``.
 There are various existing libraries for easily creating your own web service clients. 
 
 For a detailed description of the possible web service calls use the [standard GSN Web Service](https://github.com/LSIR/gsn/blob/documentations/misc/gsn-webservice-api.pdf?raw=true) reference for the standard GSN Web Service]
@@ -27,10 +27,10 @@ For a detailed description of the possible web service calls use the [standard G
 This paragraph is a short developer documentation. Usual GSN users can safely ignore it. 
 
 In order to change the standard web service
- * change the WSDL at webservices/standard/META-INF/GSNWebService.wsdl to your needs
- * from the build.xml in the root directory run the ant task dev-ws-wsdl2java
- * from the build.xml in the root directory run the ant task dev-ws-package
- * the new ws package should have been generated at webservices/standard/GSNWebService.aar
- * copy the file GSNWebService.aar to webapp/WEB-INF/services/GSNWebService.aar
- * run gsn ; the new WSDL should be published at http://localhost:22001/services/GSNWebService?wsdl 
- * optional: you may run the ant task "clean" from standard/build.xml to clean the source tree from non-necessary files
+ * change the WSDL at ``webservices/standard/META-INF/GSNWebService.wsdl`` to your needs
+ * from the ``build.xml`` in the root directory run the ant task ``dev-ws-wsdl2java``
+ * from the ``build.xml`` in the root directory run the ant task ``dev-ws-package``
+ * the new ws package should have been generated at ``webservices/standard/GSNWebService.aar``
+ * copy the file ``GSNWebService.aar`` to ``webapp/WEB-INF/services/GSNWebService.aar``
+ * run GSN; the new WSDL should be published at ``http://localhost:22001/services/GSNWebService?wsdl`` 
+ * optional: you may run the ant task "clean" from ``standard/build.xml`` to clean the source tree from non-necessary files
