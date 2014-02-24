@@ -419,11 +419,12 @@ This query supports the features listed below and the combination of them.
 
 #### Limit Options
 
-| **Option**| **Description**| **Allowed Values**|  **Default**| 
-| nb| Enable (SPECIFIED) or Disable the count based limit| SPECIFIED, ALL| ALL| 
-| nb_value| The number of points (used where nb=SPECIFIED)| Number of points - this can be limited by the gsn instance| no default| 
-| from| Start time of the query| dd/MM/yyyy+hh:mm:ss e.g. 01/06/2009+00:00:00| no default - if not entered, the number of points will be from the latest x points| 
-| to| End time of the query| dd/MM/yyyy+hh:mm:ss e.g. 01/07/2009+00:00:00| no default - if not entered, the number of points will be from the latest x points| 
+| **Option** | **Description** | **Allowed Values** |  **Default** |
+| ---------- | --------------- | ------------------ | ------------ | 
+| nb         | Enable (SPECIFIED) or Disable the count based limit | SPECIFIED, ALL | ALL | 
+| nb_value | The number of points (used where nb=SPECIFIED) | Number of points - this can be limited by the gsn instance | no default | 
+| from | Start time of the query| dd/MM/yyyy+hh:mm:ss e.g. 01/06/2009+00:00:00 | no default - if not entered, the number of points will be from the latest x points | 
+| to | End time of the query| dd/MM/yyyy+hh:mm:ss e.g. 01/07/2009+00:00:00 | no default - if not entered, the number of points will be from the latest x points | 
 
 **Example:** Limiting the number of results (count based)
  ``http://localhost:22001/multidata?vs[0]=memorymonitorvs&field[0]=All&nb_value=1&nb=SPECIFIED``
