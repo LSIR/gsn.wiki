@@ -12,9 +12,9 @@ This installation requires, in addition to Sun's JDK 1.6, the following Linux pa
 
 GSN requires Sun's JDK 1.6. It won't work with OpenJDK, which ships with Ubuntu. It won't work neither with Sun's JDK 1.7 as some modules in GSN are not compatible with this new version.
 
-**1.1.** Download the binary file from  here [http://www.oracle.com/technetwork/java/javase/downloads/index.html]. If you have a 32-bit Ubuntu, take this file '''jdk-6u37-linux-i586.bin'''. On a 64-bit Ubuntu, you should use this one '''jdk-6u37-linux-x64.bin'''.
+**1.1.** Download the binary file from [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html). If you have a 32-bit Ubuntu, take this file ``jdk-6u37-linux-i586.bin``. On a 64-bit Ubuntu, you should use this one ``jdk-6u37-linux-x64.bin``.
 
-'''1.2.''' Make the file executable and run it in order to extract its content to the current folder:
+**1.2.** Make the file executable and run it in order to extract its content to the current folder:
 
 {{{
 #!sh 
