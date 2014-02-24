@@ -8,6 +8,8 @@ Full text of the papers are available at EPFL's [Infoscience Directory](infoscie
 T. G. Papaioannou, S. Sarni, K. Aberer, S. Simoni, M. Parlange, M. Bavay, and M. Lehning. In European Geosciences Union General Assembly 2011, Earth & Space Science Informatics, 2011.
 
 # 2010
+**Design and implementation of an efficient data stream processing system**
+A. Salehi, K. Aberer (Dir.). Design and implementation of an efficient data stream processing system. EPFL PhD Thesis, n° 4611
 
 **Effective Metadata Management in Federated Sensor Networks**
 H. Jeung, S. Sarni, I. Paparrizos, S. Sathe, K. Aberer, N. Dawes, T.G. Papaioannou and M. Lehning, , Proceedings of The Third IEEE International Conference on Sensor Networks, Ubiquitous, and Trustworthy Computing, 2010.
