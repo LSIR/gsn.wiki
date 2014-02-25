@@ -1,4 +1,3 @@
-## Periodic Scriptlet
 This example shows how to implement a process which is executed periodically based on the scriptlet processor ``gsn.processor.ScriptletProcessor``.
 Thanks to the script, we can detect a data source which fails at producing data by periodically checking the time between the last StreamElement
 produced and the current time.
