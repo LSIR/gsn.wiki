@@ -19,9 +19,9 @@
 
 | Wrapper Name          | Wrapper Id |	Remarks |
 | --------------------- | ---------- | -------- |
-| [[LocalWrapperV2]] 	 | local |  	
-| [[RemoteWrapperV2]] 	 | remote-rest 	 | Restful Streaming | 
-| [[RemoteWrapperPushV2]]  | 	remote 	 | Push-based Streaming | 
+| [Local-Wrapper](LocalWrapperV2) 	 | local |  	
+| [[RemoteWrapper V2]] 	 | remote-rest 	 | Restful Streaming | 
+| [[RemoteWrapperPush V2]]  | 	remote 	 | Push-based Streaming | 
 | [[TinyOS]]  | 	tinyos-mig 	 |  | 
 | [[CSV-Wrapper]]  | 	csv | 	 | 
 | [[Memory-Usage]] |  	memory-usage 	 |  | 
