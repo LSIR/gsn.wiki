@@ -62,13 +62,23 @@ Once GSN has been restarted, the web interface will show a new menu containing t
  * Notification of the User that their new account awaits activation.
 
 1. When a User creates an account (Access Rights Management -> Sign Up Form) the above two email notifications are sent:
-[[BR]][[BR]]
+
+ 
+ 
 ![image](images/SignUp.png)
-[[BR]][[BR]][[BR]][[BR]]
+
+ 
+ 
+ 
+ 
 2. After reviewing their notification the administrator can accept the new account by accessing the menu: "Access Rights Management -> Admin Only -> User Registration Waiting List". After the new account has been accepted, a notification is sent, informing the respective user about the activation and prompting them to login. 
-[[BR]][[BR]]
+
+ 
+ 
 ![image](images/UserRegistrationAdmin.png)
-[[BR]][[BR]]
+
+ 
+ 
 
  Addition of a New Virtual Sensor
  * The name of the uploaded file is automatically changed to the one specified by the user in the upload form.
@@ -76,19 +86,31 @@ Once GSN has been restarted, the web interface will show a new menu containing t
  * Notification is sent to the Administrator about the new Virtual Sensor.
 
 1. The user goes to "Access Rights Management -> User Account Management -> Virtual Sensor Registration Form" in order to upload a new Virtual Sensor. 
-[[BR]][[BR]]
+
+ 
+ 
 ![image](images/VSRegForm.png)
-[[BR]][[BR]]
+
+ 
+ 
 As it can be seen below, the uploaded file is renamed and stored inside the directory "/gsn/virtual-sensors/receivedVSFiles". However, it is not active yet.
-[[BR]][[BR]]
+
+ 
+ 
 ![image](images/FileUpload.png)
-[[BR]][[BR]]
+
+ 
+ 
 In addition, the initial name of the virtual sensor (<virtual-sensor name  =  "  MemoryMonitorVS3  " priority="11">) is renamed into (<virtual-sensor name="johnvs1" priority="11">).
 
 2. The administrator is sent a notification and s/he goes to "Access Rights Management -> Admin Only -> Virtual Sensor Registration Waiting List" in order to manage the request. The respective user receives a notification about the administrator's decision.
-[[BR]][[BR]]
+
+ 
+ 
 ![image](images/VSRegAdmin.png)
-[[BR]][[BR]]
+
+ 
+ 
 If the administrator decides to activate the sensor, the .xml sensor file is automatically copied inside the "gsn/virtual-sensors" directory and deployed. 
 
  Access Request to a Virtual Sensor
@@ -98,43 +120,74 @@ If the administrator decides to activate the sensor, the .xml sensor file is aut
  * The user is informed about the result of their request for a Virtual Sensor access.
 
 1. A user can express interest to access a Virtual Sensor by going to "Access Rights Management -> User Account Management -> Update Access Rights Form". The 'read' access right is defined as having access to a virtual sensor output stream and the 'write' refers to being able to modify the XML file describing a virtual sensor. When the user selects an access right and clicks "add" a notification is sent to the owner of this Virtual Sensor, so that they can manage this application. An additional notification is also sent to the administrator containing the relevant details.
-[[BR]][[BR]]
+
+ 
+ 
 ![image](images/VSAccess.png)
-[[BR]][[BR]]
+
+ 
+ 
 ![image](images/VSAccess2.png)
-[[BR]][[BR]]
+
+ 
+ 
 
 2. The owner can visit their page (Access Rights Management -> User Account Management -> Owner Waiting List) and handle the request. A notification regarding the owner's decision is sent to the the administrator in order to act accordingly. The owner can restrict the access to their Virtual Sensor until a defined date in the form Month/Day/Year (ie 3/25/13 for the 25 May, 2013). If using the Mozilla browser and the Date popup does not show up, please specify a date using the format Year/Month/Day. Furthermore, if the owner does not wish to apply a restriction, they can check the "Unlimited Access" checkbox. 
-[[BR]][[BR]]
+
+ 
+ 
 ![image](images/OwnerVSList.png)
-[[BR]][[BR]] 
+
+ 
+  
 
 3. The administrator can grant permission to a Virtual Sensor by visiting the menu (Access Rights Management -> Admin Only -> Users Updates Waiting List). The user receives the appropriate notification, depending on the decision of the Administrator. If the Administrator does not wait for the decision of the owner, it is possible that the user may have unlimited access to the desired Virtual Sensor.
-[[BR]][[BR]]
+
+ 
+ 
 ![image](images/VSAccessAdmin.png)
-[[BR]][[BR]] 
+
+ 
+  
 
 4. The user can see their available Virtual Sensors by visiting "Access Rights Management -> User Account Management -> Update Access Rights Form". There s/he can view the Virtual Sensors to which they have access, together with the respective time limitation in the format Year/Month/Day. When this time limitation expires, the user does not have access anymore to the particular sensor. The user is also notified when this event occurs, so that they can act accordingly. The owner of a Virtual Sensor has unlimited access to it.
-[[BR]][[BR]]
+
+ 
+ 
 ![image](images/UserVS.png)
-[[BR]][[BR]]
+
+ 
+ 
 
  Notification Configuration
 
-You should edit the file gsn/conf/emails.properties and populate it with the appropriate email details. A sample configuration for gmail is the following:[[BR]][[BR]]
-mail.smtp.from="POPULATE EMAIL"[[BR]]
-mail.smtp.password= "POPULATE PASS"[[BR]]
-mail.smtp.host=smtp.gmail.com[[BR]]
-mail.smtp.user="POPULATE EMAIL"[[BR]]
-mail.smtp.port=587[[BR]]
-mail.smtp.starttls.enable=true[[BR]]
-mail.smtp.auth=true[[BR]]
-mail.smtp.debug=true[[BR]][[BR]]
+You should edit the file gsn/conf/emails.properties and populate it with the appropriate email details. A sample configuration for gmail is the following:
+ 
+ 
+mail.smtp.from="POPULATE EMAIL"
+ 
+mail.smtp.password= "POPULATE PASS"
+ 
+mail.smtp.host=smtp.gmail.com
+ 
+mail.smtp.user="POPULATE EMAIL"
+ 
+mail.smtp.port=587
+ 
+mail.smtp.starttls.enable=true
+ 
+mail.smtp.auth=true
+ 
+mail.smtp.debug=true
+ 
+ 
 
 In addition, do not forget to change the default email address of your Admin account by going to: "Access Rights Management -> User Account Management -> Update Your User Details":
-[[BR]][[BR]]
-![image](images/AccountUpdate.png)
-[[BR]][[BR]]
 
-![image](images/http://lsir-hydrosys01.epfl.ch/piwik/piwik.php?idsite=1&rec=1)]]
-![image](images/http://sourceforge.net/apps/piwik/gsn/piwik.php?idsite=1)]]
+ 
+ 
+![image](images/AccountUpdate.png)
+
+ 
+ 
+
