@@ -75,7 +75,7 @@
 | [[Modelling]] | 	gsn.vsensor.ModellingVirtualSensor | 	Attaching models to data-streams
 | [[GridModel]] | 	gsn.vsensor.GridModelVS	 | Build a grid from a model |   
 
-* An introduction on [how to write a new processing class]
+* An introduction on [[how to write a new processing class]]
 * [[Template virtual sensor]] 
 
 #### Scriptlet Processor examples
