@@ -1,7 +1,4 @@
-== Security in GSN ==
-
 Regarding the security, GSN can run in the three following modes.
-
 
 | **Mode**| **SSL (HTTPS)**| **Description**| 
 | Open| Optional| The default mode. All the virtual sensors are available to any client| 
