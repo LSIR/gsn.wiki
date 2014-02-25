@@ -5,12 +5,12 @@ The new push based remote wrapper a rewritten version of the old remote wrapper 
 In order to use this wrapper, one needs to have both sides using the same code base (the same svn revision).
 
 Parameters:
- * '''query'''  This is a sql query sent to perform filtering at the source. This query can only contain one single table (no joins, self-joins, inner-selects) and basic filtering (no aggregation, group by, having, database specific key words. Notice that if you don't specify the TIMED field in your query (eg. select HEAP, NON_HEAP from memorymonitorvs) then the time assigned to the data will be the current time.
- * '''start-time''' The system starts downloading the historical data. Once the historical items delivered, the data producer sends the real time data as they get produced. In the case of restful version of remote wrapper, the connection will be kept alive. If the connection is lost, the local GSN retries to connect to the remote host every 3 seconds.
- * '''username''' Used if the remote host requires authentication before accepting requests.
- * '''password''' Used if the remote host requires authentication before accepting requests.
- * '''local-contact-point''' The address of the local GSN's streaming URL. the default value is http://MyIPAddress:MyPort/streaming/
- * '''remote-contact-point''' The address of the GSN's streaming URL. the default value is http://MachineNameOrIP:Port/streaming/ (The remote contact point may optionally be specified using host and port parameters)
+ * **query**  This is a sql query sent to perform filtering at the source. This query can only contain one single table (no joins, self-joins, inner-selects) and basic filtering (no aggregation, group by, having, database specific key words. Notice that if you don't specify the TIMED field in your query (eg. select HEAP, NON_HEAP from memorymonitorvs) then the time assigned to the data will be the current time.
+ * **start-time** The system starts downloading the historical data. Once the historical items delivered, the data producer sends the real time data as they get produced. In the case of restful version of remote wrapper, the connection will be kept alive. If the connection is lost, the local GSN retries to connect to the remote host every 3 seconds.
+ * **username** Used if the remote host requires authentication before accepting requests.
+ * **password** Used if the remote host requires authentication before accepting requests.
+ * **local-contact-point** The address of the local GSN's streaming URL. the default value is http://MyIPAddress:MyPort/streaming/
+ * **remote-contact-point** The address of the GSN's streaming URL. the default value is http://MachineNameOrIP:Port/streaming/ (The remote contact point may optionally be specified using host and port parameters)
 
 
 ```xml
@@ -24,7 +24,7 @@ Parameters:
 ```
 
 
-To test the push service in command line you need the '''netcat''' and the '''curl''' programs.
+To test the push service in command line you need the **netcat** and the **curl** programs.
 
 
 Open another terminal and run:
@@ -44,4 +44,4 @@ Now you should see the output structure in the terminal in which you ran the wge
 
 This push-based remote wrapper uses the protocol depicted in the following picture.
 
-![push remote wrapper](push-remote.png)
+![push remote wrapper](images/push-remote.png)
