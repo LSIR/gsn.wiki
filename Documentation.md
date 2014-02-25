@@ -9,7 +9,8 @@
 * [[Step-by-step installation]] of GSN on a Linux host (Ubuntu 12.04 LTS)
 
 ## Accessing data
-* A reference for the [standard GSN Web Service](https://github.com/LSIR/gsn/blob/documentations/misc/gsn-webservice-api.pdf?raw=true); also see how to [[enable the web service]]
+* A reference for the [standard GSN Web Service](https://github.com/LSIR/gsn/blob/documentations/misc/gsn-webservice-api.pdf?raw=true)
+   * also see how to [[enable the web service]]
 * [[GSN REST Interface]]
 * Server Side [[Web Interface]]
 
