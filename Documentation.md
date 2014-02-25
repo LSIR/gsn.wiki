@@ -18,13 +18,13 @@
 
 | Wrapper Name          | Wrapper Id |	Remarks |
 | --------------------- | ---------- | -------- |
-| LocalWrapperV2 	 | local |  	
-| RemoteWrapperV2 	 | remote-rest 	 | Restful Streaming | 
-| RemoteWrapperPushV2  | 	remote 	 | Push-based Streaming | 
-| TinyOS  | 	tinyos-mig 	 |  | 
-| CSV-Wrapper  | 	csv | 	 | 
-| Memory-Usage |  	memory-usage 	 |  | 
-| system-time 	| system-time 	 |  | 
+| [[LocalWrapperV2]] 	 | local |  	
+| [[RemoteWrapperV2]] 	 | remote-rest 	 | Restful Streaming | 
+| [[RemoteWrapperPushV2]]  | 	remote 	 | Push-based Streaming | 
+| [[TinyOS]]  | 	tinyos-mig 	 |  | 
+| [[CSV-Wrapper]]  | 	csv | 	 | 
+| [[Memory-Usage]] |  	memory-usage 	 |  | 
+| [[system-time]] 	| system-time 	 |  | 
 
 ### Optional Wrappers
 | Wrapper Name          | Wrapper Id |	Remarks |
@@ -53,27 +53,27 @@
 	
 | Name                  | Processing Class | Remarks |
 | --------------------- | ---------- | -------- |
-| Bridge | 	gsn.vsensor.BridgeVirtualSensor | 	GSN's default processing class. | 
-| SMA Data Cleaner 	| gsn.vsensor.SMACleaner | 	A Sample Simple Moving Average Data Cleaner. | 
+| Bridge]] | 	gsn.vsensor.BridgeVirtualSensor | 	GSN's default processing class. | 
+| SMA Data Cleaner]] 	| gsn.vsensor.SMACleaner | 	A Sample Simple Moving Average Data Cleaner. | 
 
 ### Optional Processing Classes Of GSN 
 | Name                  | Processing Class | Remarks |		
 | --------------------- | ---------- | -------- |
-| GPS Parser  | 	gsn.vsensor.GPSNMEAVS	 |  | 
-| Email 	 | gsn.vsensor.EmailVirtualSensor	 |  | 
-| SMS  | 	gsn.vsensor.SMSVirtualSensor	 |  | 
-| Stream Exporter  | 	gsn.vsensor.StreamExporterVirtualSensor	 |  | 
-| VOIP  | 	gsn.vsensor.VoipVirtualSensor |  | 	
-| R 	 | gsn.vsensor.RVirtualSensor	 |  | 
-| Chart  | 	gsn.vsensor.ChartVirtualSensor	 |  | 
-| WebInteractive 	 | gsn.vsensor.WebInteractiveVirtualSensor	 |  | 
-| ScheduledBridge | 	gsn.vsensor.ScheduledBridgeVirtualSensor | 	Bridge VS with scheduled output
-| ScheduledStreamExporter | 	gsn.vsensor.ScheduledStreamExporterVirtualSensor | 	Stream Exporter with scheduled output | 
-| Scriptlet | 	gsn.processor.ScriptletProcessor | Define the Processing Class logic with a scriptlet in the configuration file
-| DataClean | gsn.vsensor.DataCleanVirtualSensor | 	Datacleaning processing class
-| GridRenderer | 	gsn.vsensor.GridRenderer	 | Grid renderer processing class
-| Modelling | 	gsn.vsensor.ModellingVirtualSensor | 	Attaching models to data-streams
-| GridModel | 	gsn.vsensor.GridModelVS	 | Build a grid from a model |   
+| [[GPS Parser]]  | 	gsn.vsensor.GPSNMEAVS	 |  | 
+| [[Email]] 	 | gsn.vsensor.EmailVirtualSensor	 |  | 
+| [[SMS]]  | 	gsn.vsensor.SMSVirtualSensor	 |  | 
+| [[Stream Exporter]]  | 	gsn.vsensor.StreamExporterVirtualSensor	 |  | 
+| [[VOIP]]  | 	gsn.vsensor.VoipVirtualSensor |  | 	
+| [[R]] 	 | gsn.vsensor.RVirtualSensor	 |  | 
+| [[Chart]]  | 	gsn.vsensor.ChartVirtualSensor	 |  | 
+| [[WebInteractive]] 	 | gsn.vsensor.WebInteractiveVirtualSensor	 |  | 
+| [[ScheduledBridge]] | 	gsn.vsensor.ScheduledBridgeVirtualSensor | 	Bridge VS with scheduled output
+| [[ScheduledStreamExporter]] | 	gsn.vsensor.ScheduledStreamExporterVirtualSensor | 	Stream Exporter with scheduled output | 
+| [[Scriptlet]] | 	gsn.processor.ScriptletProcessor | Define the Processing Class logic with a scriptlet in the configuration file
+| [[DataClean]] | gsn.vsensor.DataCleanVirtualSensor | 	Datacleaning processing class
+| [[GridRenderer]] | 	gsn.vsensor.GridRenderer	 | Grid renderer processing class
+| [[Modelling]] | 	gsn.vsensor.ModellingVirtualSensor | 	Attaching models to data-streams
+| [[GridModel]] | 	gsn.vsensor.GridModelVS	 | Build a grid from a model |   
 
 * An introduction on how to write a new processing class
 * template-virtual-sensor (Template Virtual Sensor) 
