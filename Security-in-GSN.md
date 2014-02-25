@@ -64,7 +64,7 @@ Once GSN has been restarted, the web interface will show a new menu containing t
  * Notification (email) of the Admin when a new account is created.
  * Notification of the User that their new account awaits activation.
 
-1. When a User creates an account (Access Rights Management -> Sign Up Form) the above two email notifications are sent:
+* When a User creates an account (Access Rights Management -> Sign Up Form) the above two email notifications are sent:
 
  
  
@@ -74,7 +74,7 @@ Once GSN has been restarted, the web interface will show a new menu containing t
  
  
  
-2. After reviewing their notification the administrator can accept the new account by accessing the menu: "Access Rights Management -> Admin Only -> User Registration Waiting List". After the new account has been accepted, a notification is sent, informing the respective user about the activation and prompting them to login. 
+* After reviewing their notification the administrator can accept the new account by accessing the menu: "Access Rights Management -> Admin Only -> User Registration Waiting List". After the new account has been accepted, a notification is sent, informing the respective user about the activation and prompting them to login. 
 
  
  
