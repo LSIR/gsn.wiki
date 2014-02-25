@@ -53,8 +53,8 @@
 	
 | Name                  | Processing Class | Remarks |
 | --------------------- | ---------- | -------- |
-| Bridge]] | 	gsn.vsensor.BridgeVirtualSensor | 	GSN's default processing class. | 
-| SMA Data Cleaner]] 	| gsn.vsensor.SMACleaner | 	A Sample Simple Moving Average Data Cleaner. | 
+| [[Bridge]] | 	gsn.vsensor.BridgeVirtualSensor | 	GSN's default processing class. | 
+| [[SMA Data Cleaner]] 	| gsn.vsensor.SMACleaner | 	A Sample Simple Moving Average Data Cleaner. | 
 
 ### Optional Processing Classes Of GSN 
 | Name                  | Processing Class | Remarks |		
