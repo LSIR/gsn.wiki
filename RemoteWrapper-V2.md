@@ -26,7 +26,7 @@ Example:
 
 Example output (command line):
 
-```xml
+```
   Note that, if you want to use command line tools, you need to have your URL encoded (see http://en.wikipedia.org/wiki/Percent-encoding)
   start-time: 2009-02-06T11:56:10.004+02:00
   query: select * from MemoryMonitorVS
@@ -39,7 +39,7 @@ Example output (command line):
  now issue
   
  ``curl http://server:port/streaming/select%20*%20from%20MemoryMonitorVS/2009-02-06T11%3A56%3A10.004%2B02%3A00``
- 
+
 ```
  A sample output:
 ```
