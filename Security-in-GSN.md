@@ -1,9 +1,10 @@
 Regarding the security, GSN can run in the three following modes.
 
-| **Mode**| **SSL (HTTPS)**| **Description**| 
-| Open| Optional| The default mode. All the virtual sensors are available to any client| 
-| HTTP Basic Authentication| Optional| All the virtual sensors are available to any authenticated client. The SSL support should be enabled.| 
-| Access Control| Mandatory| The administrator and the logged in users can access a set of individual sensors and groups of sensors.| 
+| **Mode** | **SSL (HTTPS)** | **Description** | 
+| -------- | --------------- | --------------- | 
+| Open| Optional | The default mode. All the virtual sensors are available to any client | 
+| HTTP Basic Authentication | Optional| All the virtual sensors are available to any authenticated client. The SSL support should be enabled.| 
+| Access Control | Mandatory | The administrator and the logged in users can access a set of individual sensors and groups of sensors.| 
 
 In order to get data out of GSN, whenever it is through the web interface, the rest wrappers or a web service, we are always using a
 servlet handled by the Jetty Container. The table below lists the differents PATH in GSN and how they are securised regarding the security mode.
