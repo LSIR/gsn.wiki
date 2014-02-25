@@ -2,14 +2,14 @@ The remote wrapper is used for communication between two different GSN instances
 
 The remote-streaming wrapper a the new wrapper which is design to have a persistent connection therefore addressing performance and firewall issues. Contrary to the push-wrapper which establishes a new connection to the remote host (can be expensive when the data rate is high), the streaming remote wrapper, establishes the connection to the remote host only once and keeps it alive during the whole life-cycle of the consumer thus reduceing the load on the system for high-data rate virtual sensors. As the connection is established from the client to the producer, this also resolves the firewall issue of having the client behind the NAT.
 
-In order to use this wrapper, one needs to have both sides using the same code base (the same svn revision). 
+In order to use this wrapper, one needs to have both sides using the same code base (the same revision). 
 
 Parameters:
- * '''query'''  This is a sql query sent to perform filtering at the source. This query can only contain one single table (no joins, self-joins, inner-selects) and basic filtering (no aggregation, group by, having, database specific key words. Notice that if you don't specify the TIMED field in your query (eg. select HEAP, NON_HEAP from memorymonitorvs) then the time assigned to the data will be the current time.
- * '''start-time''' The system starts downloading the historical data. Once the historical items delivered, the data producer sends the real time data as they get produced. In the case of restful version of remote wrapper, the connection will be kept alive. If the connection is lost, the local GSN reties to connect to the remote host every 3 seconds.
- * '''username''' Used if the remote host requires authentication before accepting requests.
- * '''password''' Used if the remote host requires authentication before accepting requests.
- * '''remote-contact-point''' The address of the GSN's streaming URL. the default value is http://MachineNameOrIP:Port/streaming/
+ * **query**  This is a sql query sent to perform filtering at the source. This query can only contain one single table (no joins, self-joins, inner-selects) and basic filtering (no aggregation, group by, having, database specific key words. Notice that if you don't specify the TIMED field in your query (eg. ``select HEAP, NON_HEAP from memorymonitorvs``) then the time assigned to the data will be the current time.
+ * **start-time** The system starts downloading the historical data. Once the historical items delivered, the data producer sends the real time data as they get produced. In the case of restful version of remote wrapper, the connection will be kept alive. If the connection is lost, the local GSN reties to connect to the remote host every 3 seconds.
+ * **username** Used if the remote host requires authentication before accepting requests.
+ * **password** Used if the remote host requires authentication before accepting requests.
+ * **remote-contact-point** The address of the GSN's streaming URL. the default value is ``http://MachineNameOrIP:Port/streaming/``
 
 Example:
 
@@ -26,24 +26,22 @@ Example:
 
 Example output (command line):
 
-```
-  Note that, if you want to use command line tools, you need to have your URL encoded (see http://en.wikipedia.org/wiki/Percent-encoding)
-  start-time: 2009-02-06T11:56:10.004+02:00
-  query: select * from MemoryMonitorVS
+Note that, if you want to use command line tools, you need to have your URL encoded (see http://en.wikipedia.org/wiki/Percent-encoding)
+* start-time: ``2009-02-06T11:56:10.004+02:00``
+* query: ``select * from MemoryMonitorVS``
 
-  query encoded: select%20*%20from%20MemoryMonitorVS (encoded through online tools like http://meyerweb.com/eric/tools/dencoder/)
-  start-time encoded: 2009-02-06T11%3A56%3A10.004%2B02%3A00 (encoded through online tools like http://meyerweb.com/eric/tools/dencoder/)
+*  query encoded: ``select%20*%20from%20MemoryMonitorVS`` (encoded through online tools like http://meyerweb.com/eric/tools/dencoder/)
+* start-time encoded: ``2009-02-06T11%3A56%3A10.004%2B02%3A00`` (encoded through online tools like http://meyerweb.com/eric/tools/dencoder/)
 
- final url: http://server:port/streaming/select%20*%20from%20MemoryMonitorVS/2009-02-06T11%3A56%3A10.004%2B02%3A00
+* final url: ``http://server:port/streaming/select%20*%20from%20MemoryMonitorVS/2009-02-06T11%3A56%3A10.004%2B02%3A00``
 
- now issue
+now, issue
   
  ``curl http://server:port/streaming/select%20*%20from%20MemoryMonitorVS/2009-02-06T11%3A56%3A10.004%2B02%3A00``
 
-```
- A sample output:
-```
-#!xml
+A sample output:
+
+```xml
  <strcture-array>
     <strcture>
       <description>Not Provided</description>
