@@ -12,7 +12,8 @@ Regarding the security, GSN can run in the three following modes.
 In order to get data out of GSN, whenever it is through the web interface, the rest wrappers or a web service, we are always using a
 servlet handled by the Jetty Container. The table below lists the differents PATH in GSN and how they are securised regarding the security mode.
 
-| **Path**| **Description**| **Open Mode**| **HTTP Basic Mode**| **Access Control Mode**| 
+| **Path** | **Description** | **Open Mode** | **HTTP Basic Mode** | **Access Control Mode** | 
+| -------------|  -------------| -------------| -------------| -------------|
 | /gsn, /field, /data, /multidata, /geodata| Basic GSN URLs| Open| HTTP Basic| Form| 
 | /streaming| Remote Wrapper Implementation| Open| HTTP Basic| HTTP Basic| 
 | /gsn/My*| Access Control web interface| Form| Form| Form| 
