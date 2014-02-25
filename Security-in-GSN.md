@@ -1,7 +1,4 @@
-== Security in GSN
-
 Regarding the security, GSN can run in the three following modes.
-
 
 | **Mode** | **SSL (HTTPS)**| **Description**| 
 | ---------|----------------|----------------|
@@ -22,7 +19,8 @@ servlet handled by the Jetty Container. The table below lists the differents PAT
 | /services/A3DWebService| Alpine3D Web Service| Open| HTTP Basic| HTTP Basic (No AC support)| 
 
 
-=== HTTP Basic Authentication Mode
+
+### HTTP Basic Authentication Mode
 
 GSN uses the Basic Access Authentication scheme for HTTP authentication. By default the authentication is not activated. To activate the authentication, you should edit ``conf/realm.properties`` and add one or more line like the following:
 ```
@@ -31,11 +29,13 @@ username:password,rolename
 
 The rolename you must provide is ``gsnuser``. Once you provided at least one such line in the ``conf/realm.properties`` and started GSN, the HTTP authentication is activated and everything under ``http://host:port/`` path is protected. Any access to the web interface needs a username/password that matches one of the lines you provided in the configuration file. Also, remote wrappers (Push and Rest) need to have the username/password predicates provided to them to be able to connect to the secured remote instance. 
 
-=== Access Control Mode
+
+### Access Control Mode
 
 Please note that this mode is not finalized and should not be used in production yet.
 
-==== Activation
+
+#### Activation
 
 The following operations have to be done in order to enable this mode
 
@@ -57,7 +57,8 @@ Once GSN has been restarted, the web interface will show a new menu containing t
   * username: ``Admin``
   * password: ``changeit``
 
-=== Additional Features
+
+### Additional Features
 
  Sign Up
  * Notification (email) of the Admin when a new account is created.
