@@ -82,9 +82,9 @@
 
 | Scriptlet | Description |
 | -------- | ----------- |
-| email-scriptlet | An example of how to implement flexible email notification based on the scriptlet processor. |
-| twitter-scriptlet | An example of how to implement twitter notification based on the scriptlet processor. |
-| periodic-scriptlet | An example of how to implement a process which is executed periodically based on the scriptlet processor. |
+| email-scriptlet]] | An example of how to implement flexible email notification based on the scriptlet processor. |
+| [[twitter-scriptlet]] | An example of how to implement twitter notification based on the scriptlet processor. |
+| [[periodic-scriptlet]] | An example of how to implement a process which is executed periodically based on the scriptlet processor. |
 
 ## Advanced topics
 * [[Security in GSN]]
