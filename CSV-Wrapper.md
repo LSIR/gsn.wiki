@@ -1,8 +1,8 @@
-= CSV wrapper =
+## CSV wrapper
 
 This wrapper is used for generating GSN's stream elements out of [http://en.wikipedia.org/wiki/Comma-separated_values CSV] files.
 
-= Parameters = 
+## Parameters 
  * **fields** Name of the fields in the comma separated form.
  * **formats** Defines the formats of each field in a comma separated form. Possible formats are ''string'' , ''numeric'' ,''timestamp'' and ''timestampl''. In the case of ''timestamp'' and ''timestampl'' the syntax is ''timestamp[l]([FORMATS http://joda-time.sourceforge.net/apidocs/org/joda/time/format/DateTimeFormat.html)''.  **Difference** between timestamp and timestampl is due to padding. For example, given a field format of ''HHmm'' and a data item of ''10'', the ''timestamp'' applies right-padding therefore parses ''10'' as ''1000'' therefore 10AM. The ''timestampl'' will apply left-padding therefore parses ''10'' as ''0010'' which is 10 minutes after mid-night.
  * **timezone** Default is the local-time zone. Can be set to the values specified in http://joda-time.sourceforge.net/timezones.html
@@ -15,7 +15,7 @@ This wrapper is used for generating GSN's stream elements out of [http://en.wiki
  * **skip-first-lines** Integer value showing how many lines the csv wrapper should skip from the data file before parsing it. It is useful whenever the data file has some headers and we want the csv wrapper to parse the data after the headers. Default value is ''0''.
  * **bad-values** Comma separated list of variable for which the wrapper will store ''null'' instead of the actual value. For instance if the **bad-values** is set to -9999, the CSV wrapper (while parsing the data file) sets all the fields containing -9999 into null.
 
-= Discussions = 
+## Discussions 
  
  * **Checkpoints** The content of the checkpoint files (or the files themselves) can be removed during the execution of the system. If one wants to add some values to the middle of the csv data file (e.g., out of order items), those values will be rejected as long as the previous checkpoint file is still available. Therefore, for inserting out of order values:
  * Stop the GSN
@@ -24,7 +24,7 @@ This wrapper is used for generating GSN's stream elements out of [http://en.wiki
     * Start GSN again.
     * Using this approach, one will see duplicate value exceptions which are caused by the sensor readings which aren't changed in the data file. These exceptions can be ignored safely but they can reduce the performance significantly. 
 
-= Example 1: timestamp in one column = 
+## Example 1: timestamp in one column 
 Data:
 
 ```
@@ -53,7 +53,7 @@ Data:
 </address>
 ```
 
-== Example 2: timestamp scattered in different columns  ==
+=## Example 2: timestamp scattered in different columns =
 Raw data:
 
 ```
@@ -90,7 +90,7 @@ GSN Configuration:
 </address>
 ```
 
-= Example 3: timestamp generated through a conversion formula = 
+## Example 3: timestamp generated through a conversion formula 
 Data:
 
 ```
@@ -130,6 +130,6 @@ GSN Configuration: note that this data, requires **count-based check points**
 </streams>
 ```
 
-= Useful Links =
+## Useful Links
  * Timezones: http://joda-time.sourceforge.net/timezones.html
  * Formatting: http://joda-time.sourceforge.net/apidocs/org/joda/time/format/DateTimeFormat.html
