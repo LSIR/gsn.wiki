@@ -9,14 +9,14 @@ This wrapper is used for generating GSN's stream elements out of [CSV](http://en
  * **check-point-directory** The path to store the checkpoint files. The default value is "./csv-check-points".
  * **use-counter-for-check-point** This boolean switch allows to use count-based checkpoints. The wrapper logs processed line counts instead of latest timestamp. The default value is "false".
  * **separator**  The separator, can be only a single character. The default value is ",".
- * **quote** String field's quote character. The default value is '"'.
+ * **quote** String field's quote character. The default value is **\"**.
  * **skip-first-lines** Integer value showing how many lines the csv wrapper should skip from the data file before parsing it. It is useful whenever the data file has some headers and we want the csv wrapper to parse the data after the headers. Default value is "0".
  * **bad-values** Comma separated list of variable for which the wrapper will store "null" instead of the actual value. For instance if the **bad-values** is set to -9999, the CSV wrapper (while parsing the data file) sets all the fields containing -9999 into null.
 
 ## Discussions 
  
  * **Checkpoints** The content of the checkpoint files (or the files themselves) can be removed during the execution of the system. If one wants to add some values to the middle of the csv data file (e.g., out of order items), those values will be rejected as long as the previous checkpoint file is still available. Therefore, for inserting out of order values:
- * Stop the GSN
+ * Stop the GSN server
     * Remove the corresponding checkpoint file(s).
     * Update the CSV data file.
     * Start GSN again.
