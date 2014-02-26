@@ -1,17 +1,15 @@
-## CSV wrapper
-
 This wrapper is used for generating GSN's stream elements out of [CSV](http://en.wikipedia.org/wiki/Comma-separated_values) files.
 
 ## Parameters 
  * **fields** Name of the fields in the comma separated form.
- * **formats** Defines the formats of each field in a comma separated form. Possible formats are "string" , "numeric" ,"timestamp" and "timestampl". In the case of "timestamp" and "timestampl" the syntax is "timestamp[l]([FORMATS http://joda-time.sourceforge.net/apidocs/org/joda/time/format/DateTimeFormat.html)".  **Difference** between timestamp and timestampl is due to padding. For example, given a field format of "HHmm" and a data item of "10", the "timestamp" applies right-padding therefore parses "10" as "1000" therefore 10AM. The "timestampl" will apply left-padding therefore parses "10" as "0010" which is 10 minutes after mid-night.
+ * **formats** Defines the formats of each field in a comma separated form. Possible formats are "string" , "numeric" ,"timestamp" and "timestampl". In the case of "timestamp" and "timestampl" the syntax is "timestamp[l] ([FORMATS http://joda-time.sourceforge.net/apidocs/org/joda/time/format/DateTimeFormat.html)".  **Difference** between timestamp and timestampl is due to padding. For example, given a field format of "HHmm" and a data item of "10", the "timestamp" applies right-padding therefore parses "10" as "1000" therefore 10AM. The "timestampl" will apply left-padding therefore parses "10" as "0010" which is 10 minutes after mid-night.
  * **timezone** Default is the local-time zone. Can be set to the values specified in http://joda-time.sourceforge.net/timezones.html
  * **file** The actual csv data file.
  * **sampling** Integer value showing how often to read the data file. The value is in milli-seconds(e.g., 10000 implies 10 seconds).
  * **check-point-directory** The path to store the checkpoint files. The default value is "./csv-check-points".
  * **use-counter-for-check-point** This boolean switch allows to use count-based checkpoints. The wrapper logs processed line counts instead of latest timestamp. The default value is "false".
  * **separator**  The separator, can be only a single character. The default value is ",".
- * **quote** String field's quote character. The default value is """.
+ * **quote** String field's quote character. The default value is '"'.
  * **skip-first-lines** Integer value showing how many lines the csv wrapper should skip from the data file before parsing it. It is useful whenever the data file has some headers and we want the csv wrapper to parse the data after the headers. Default value is "0".
  * **bad-values** Comma separated list of variable for which the wrapper will store "null" instead of the actual value. For instance if the **bad-values** is set to -9999, the CSV wrapper (while parsing the data file) sets all the fields containing -9999 into null.
 
