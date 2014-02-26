@@ -51,7 +51,7 @@ Data:
 </address>
 ```
 
-=## Example 2: timestamp scattered in different columns =
+## Example 2: timestamp scattered in different columns
 Raw data:
 
 ```
