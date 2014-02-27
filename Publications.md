@@ -39,11 +39,13 @@ Ali Salehi, Mehdi Riahi, Sebastian Michel, Karl Aberer. 10th International Confe
 
 **Environmental Monitoring 2.0. (Demonstration)**
 Sebastian Michel, Ali Salehi, Liqian Luo, Nicholas Dawes, Karl Aberer, et al. 25th International Conference on Data Engineering (ICDE 2009), March 29 - April 4, 2009, Shanghai, China.
-2008
+
+# 2008
 
 **Rethinking the Design of Distributed Stream Processing Systems**
 Y. Zhou, K. Aberer, A. Salehi, K.-L. Tan. The Fourth International Workshop on Networking Meets Databases (NetDB), co-located with IEEE ICDE 2008 in Cancun, Mexico, 2008.
-2007
+
+# 2007
 
 **Infrastructure for data processing in large-scale interconnected sensor networks**
 Karl Aberer , Manfred Hauswirth , Ali Salehi, Mobile Data Management (MDM), Germany, 2007.
@@ -53,7 +55,8 @@ Ali Salehi, Karl Aberer, European conference on Wireless Sensor Networks (EWSN),
 
 **Zero-programming Sensor Network Deployment**
 Karl Aberer , Manfred Hauswirth , Ali Salehi, Next Generation Service Platforms for Future Mobile Systems (SPMS), Japan, 2007.
-2006
+
+# 2006
 
 **A middleware for fast and flexible sensor network deployment**
 Karl Aberer , Manfred Hauswirth , Ali Salehi, Very Large Data Bases (VLDB) Seoul, Korea, 2006.
