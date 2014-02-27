@@ -1,6 +1,6 @@
 # GSN Publications
 
-Full text of the papers are available at EPFL's [Infoscience Directory](infoscience.epfl.ch).
+Full text of the papers are available at EPFL's [Infoscience Directory](http://infoscience.epfl.ch).
 
 # 2014
 
