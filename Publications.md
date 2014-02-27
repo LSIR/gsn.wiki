@@ -2,6 +2,18 @@
 
 Full text of the papers are available at EPFL's [Infoscience Directory](infoscience.epfl.ch).
 
+# 2014
+
+> to be completed
+
+# 2013
+
+> to be completed
+
+# 2012
+
+> to be completed
+
 # 2011
 
 **Automated Model-driven Simulation and Visualization of Field Sensor Data**
