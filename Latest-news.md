@@ -27,5 +27,5 @@ I wish him good luck and a lot of success and to all of you.
 
 If you have any questions, they are welcome.
 
-[Sofiane Sarni](https://github.com/sarni)
+[Sofiane Sarni](https://github.com/sarni)  
 p.p. Management of GSN
