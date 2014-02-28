@@ -2,7 +2,7 @@ Welcome to the gsn wiki!
 
 You can use the side menu to browse the topics.
 
-Latest news are posted [here](news).
+Latest news are posted [here](Latest news).
 
 [Follow us on twitter](http://twitter.com/#!/GSN_LSIR)
 
