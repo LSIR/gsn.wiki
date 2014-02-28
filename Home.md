@@ -4,6 +4,8 @@ You can use the side menu to browse the topics or check the [latest news](Latest
 
 [Follow us on twitter](http://twitter.com/#!/GSN_LSIR)
 
+![twitter](images/twitter-logo.gif)
+
 ## License
 
 GSN is licensed under the [GNU GPL license, version 2](http://www.gnu.org/licenses/gpl-2.0.html).
