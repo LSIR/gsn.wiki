@@ -2,7 +2,7 @@
 
 ## Basics
 * The [book of GSN](https://github.com/LSIR/gsn/blob/documentations/book-of-gsn/main.pdf?raw=true) (For understanding the fundamentals of GSN) 
-* [Ali Salehi's PhD Thesis](http://infoscience.epfl.ch/record/142936/files/EPFL_TH4611.pdf), 2010 (in particular Chapter 3 and Chapter 4) to understand internals of GSN and how window processing works in GSN
+* [Ali Salehi's PhD Thesis](http://infoscience.epfl.ch/record/142936/files/EPFL_TH4611.pdf), 2010 (in particular Chapters 1, 3 and 4) to understand GSN's philosophy, internals and how window processing works in GSN
 * A syntax reference for the [virtual sensor xml description file](https://github.com/LSIR/gsn/blob/documentations/book-of-gsn/chapters/ch-quickref/figures/vs-quick-ref.pdf?raw=true)
 * A reference on how to [PUSH data out of GSN](https://github.com/LSIR/gsn/blob/documentations/misc/gsn-datadistribution.pdf?raw=true); 
    * Addendum: an example on how to [push to mobile phones](push service), using the dedicated push service 
