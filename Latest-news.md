@@ -4,16 +4,16 @@ Dear Users and Developers,
 
 It is our pleasure to announce that we have completed the migration of GSN from SourceForge to Github.
 
-The new repository is now accessible here: https://github.com/LSIR/gsn
+The new repository is now accessible here: https://github.com/LSIR/gsn  
 We have correctly associated the user IDs for the users who claimed their commits.
 
-The documentation has been migrated to the new wiki:
+The documentation has been migrated to the new wiki:  
 https://github.com/LSIR/gsn/wiki (a few pages are still to be added)
 
-The issues are accessible here:
+The issues are accessible here:  
 https://github.com/LSIR/gsn/issues?state=open
 
-We have migrated the issues that are still relevant. 
+We have migrated the issues that are still relevant.   
 If you have any issues (bugs, features, questions) you want to complement, please add them there as the previous one on SourceForge will be closed.
 
 Regarding the mailing list, we are still using the one in SourceForge but a new one will be announced shortly.
