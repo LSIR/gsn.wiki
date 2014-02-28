@@ -8,5 +8,5 @@ Welcome to the gsn wiki!
 * [[GSN usage]]
 * [[Publications]] 
 * [[About Us]] 
-* [[Contact]] 
+* [[Contact]]   
 [Follow us on twitter](http://twitter.com/#!/GSN_LSIR)
