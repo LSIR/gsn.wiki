@@ -21,11 +21,11 @@ We wanted to keep the same one for the time of transition.
 
 From today, only the GitHub repository will be updated. The previous repository will be frozen and kept as a reference.
 
-I also take the opportunity to announce that GSN will have a new manager: M. Julien Eberle.
+I also take the opportunity to announce that GSN will have a new manager: [M. Julien Eberle](https://github.com/ebiiii).
 From now on, he will take the lead for the project. 
 I wish him good luck and a lot of success and to all of you.
 
 If you have any questions, they are welcome.
 
-Sofiane Sarni
+[Sofiane Sarni](https://github.com/sarni)
 p.p. Management of GSN
