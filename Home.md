@@ -2,8 +2,6 @@ Welcome to the gsn wiki!
 
 You can use the side menu to browse the topics or check the [latest news](Latest news).
 
-![logo](images/twitter-logo.gif)
-  
 [Follow us on twitter](http://twitter.com/#!/GSN_LSIR)
 
 ## License
