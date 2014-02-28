@@ -9,3 +9,4 @@ Welcome to the gsn wiki!
 * [[Publications]] 
 * [[About Us]] 
 * [[Contact]] 
+!(images/twitter-logo.jpg)[Follow us]
