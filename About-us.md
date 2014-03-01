@@ -41,7 +41,7 @@ The GSN project itself is/was supported in part by the following institutions/pr
 * [NCCR-MICS](http://www.mics.ch/), The Mobile Information and Communication Systems, a center supported by the [Swiss National Science Foundation](http://www.snf.ch) under grant number 5005-67322
 * Lion project, supported by Science Foundation Ireland under grant no. SFI/02/CE1/I131.
 * [Digital Enterprise Research Institute](http://www.deri.ie), Ireland
-* The [Swiss Experiment](http://www.swiss-experiment.ch/start/index.html) project, and initiative by the [Competence Centre Environment and Sustainability (CCES)](http://www.cces.ethz.ch/), piloted by the [WSL Institute for Snow and Avalanche Research (WSL/SLF )](http://www.slf.ch)
+* The [Swiss Experiment](http://www.swiss-experiment.ch/start/index.html) project, and initiative by the [Competence Centre Environment and Sustainability (CCES)](http://www.cces.ethz.ch/), piloted by the [WSL Institute for Snow and Avalanche Research (SLF)](http://www.slf.ch)
 * The [HYDROSYS](http://www.hydrosysonline.eu/) project (EC FP7 grant 224416, DG INFSO). 
 * The [OSPER](http://www.slf.ch/ueber/organisation/schnee_permafrost/projekte/OSPER/index_EN) project (follow up of Swiss Experiment)
 * The [OpenSense](http://opensense.epfl.ch) project
