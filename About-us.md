@@ -36,7 +36,7 @@ An incomplete list of people who are/were involved and who have contributed to G
 Important: If you have any question which can be shared among other users, please send it to the mailing list. To join the mailing lists, refer to:, [gsn-users](http://sourceforge.net/mail/?group_id=158046) or [gsn-devel](http://sourceforge.net/mail/?group_id=158046). If your inquery doesn't fit any of our mailing lists, you can also contact us by email: gsn@epfl.ch For inquiries about GSN, mailing lists are strongly recommended.
 
 # Support
-The GSN project itself is/was supported in part by the following projects:
+The GSN project itself is/was supported in part by the following institutions/projects:
 * [NCCR-MICS](http://www.mics.ch/), The Mobile Information and Communication Systems, a center supported by the Swiss National Science Foundation under grant number 5005-67322
 * Lion project supported by Science Foundation Ireland under grant no. SFI/02/CE1/I131.
 * The [Swiss Experiment](http://www.swiss-experiment.ch/start/index.html) Project
