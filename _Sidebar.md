@@ -4,6 +4,7 @@ Welcome to the gsn wiki!
 * [[Getting started]] 
 * [[Documentation]] 
 * [[Download the software]]
+* [[Get Involved]]
 * [[Latest news]]
 * [[GSN usage]]
 * [[Publications]] 
