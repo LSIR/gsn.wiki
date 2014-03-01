@@ -37,7 +37,7 @@ Important: If you have any question which can be shared among other users, pleas
 
 # Support
 The GSN project itself is/was supported in part by the following institutions/projects:
-* [Ecole Polytechnique Fédérale de Lausanne (EPFL)](http://www.epfl.ch),[Laboratory of Distributed Information Systemes (LSIR)](http://lsir.epfl.ch)
+* [Ecole Polytechnique Fédérale de Lausanne (EPFL)](http://www.epfl.ch), [Laboratory of Distributed Information Systemes (LSIR)](http://lsir.epfl.ch)
 * [NCCR-MICS](http://www.mics.ch/), The Mobile Information and Communication Systems, a center supported by the Swiss National Science Foundation under grant number 5005-67322
 * Lion project supported by Science Foundation Ireland under grant no. SFI/02/CE1/I131.
 * The [Swiss Experiment](http://www.swiss-experiment.ch/start/index.html) Project
@@ -48,4 +48,4 @@ The GSN project itself is/was supported in part by the following institutions/pr
 
 We thank [JetBrains](http://www.jetbrains.com/) for supporting us with their free [IntelliJ IDEA Ultimate](http://www.jetbrains.com/idea/) and [PyCharm Professional Edition](http://www.jetbrains.com/pycharm/) licenses for open source projects. 
 
-![EPFL](images/epfl_logo.gif)
+![EPFL](images/epfl_logo.gif) ![MICS](images/mics_logo.jpg)
