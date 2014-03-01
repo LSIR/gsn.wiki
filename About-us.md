@@ -46,3 +46,5 @@ The GSN project itself is/was supported in part by the following projects:
 * The [OpenIoT](http://openiot.eu) project
 
 We thank [JetBrains](http://www.jetbrains.com/) for supporting us with their free [IntelliJ IDEA Ultimate](http://www.jetbrains.com/idea/) and [PyCharm Professional Edition](http://www.jetbrains.com/pycharm/) licenses for open source projects. 
+
+![EPFL](images/epfl_logo.gif)
