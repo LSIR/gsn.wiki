@@ -49,4 +49,4 @@ The GSN project itself is/was supported in part by the following institutions/pr
 
 We thank [JetBrains](http://www.jetbrains.com/) for supporting us with their free [IntelliJ IDEA Ultimate](http://www.jetbrains.com/idea/) and [PyCharm Professional Edition](http://www.jetbrains.com/pycharm/) licenses for open source projects. 
 
-![EPFL](images/epfl_logo.png) ![MICS](images/mics_logo.jpg) ![SNF](images/fns_logo.jpg) ![SFI](images/sfi_logo.jpg) ![DERI](images/deri_ie_logo.gif) ![WSL](images/wsl_logo.gif) ![SLF](images/slf_logo.gif)
+![EPFL](images/epfl_logo.png) ![MICS](images/mics_logo.jpg) ![SNF](images/fns_logo.jpg) ![SFI](images/sfi_logo.jpg) ![DERI](images/deri_ie_logo.gif) ![SwissExp](images/swissex_logo.png) ![WSL](images/wsl_logo.gif) ![SLF](images/slf_logo.gif)
