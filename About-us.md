@@ -10,8 +10,8 @@ An incomplete list of people who are/were involved and who have contributed to G
 * Prof. [Karl Aberer](http://lsirpeople.epfl.ch/aberer) (Project supervision, models and formal definitions in data processing and timing)
 * Prof. [Manfred Hauswirth](http://www.manfredhauswirth.org/) (Key improvements on design issues and applications)
 * [Timothée Maret](https://github.com/tmaret) (Software Architect and Engineer, general architecture and implementation of GSN)
-* Dr. [Sofiane Sarni](http://people.epfl.ch/sofiane.sarni) (Architect, Lead Developer and past Project manager)
-* [Julien Eberle](http://people.epfl.ch/julien.eberle) (Current Manager, lead developer)
+* Dr. [Sofiane Sarni](http://people.epfl.ch/sofiane.sarni) (Architect, Lead Developer and past Project Manager)
+* [Julien Eberle](http://people.epfl.ch/julien.eberle) (Current Manager, Lead Developer)
 * Dr. [Jean-Paul Calbimonte](http://people.epfl.ch/jean-paul.calbimonte) (Developer)
 * Dr. [Andreas Wombacher](http://lsirpeople.epfl.ch/wombacher/index.html) (CSV Wrapper, RRD Exporter, Wiki integration [Swiss Experiment], Semantics,etc).
 * Dr. [Sebastian Michel](http://lsirpeople.epfl.ch/smichel/) (Meta data integration, Wiki integration)
