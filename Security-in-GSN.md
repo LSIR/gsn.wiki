@@ -41,7 +41,10 @@ The following operations have to be done in order to enable this mode
 
  * Disable the HTTP Basic authentication mode by commenting/removing all the users in the file ``conf/realm.properties``
  * Set the SMTP server used by AC to send emails to the users. A GMAIL account would suit. ``conf/emails.properties``
- * Configure SSL. The default configuration would suit for tests. ``conf/gsn.xml``
+ * Configure SSL. The default configuration would suit for tests. ``conf/gsn.xml``  
+     * Default certificates should work, but if you want to Create a X.509 certificate
+     * Keystor name: servertestkeystore
+     * certificate name: servertestcer, store password for keystore in keystore.properties
  * Set the following tag in the ``conf/gsn.xml`` file
 ```xml
 ...
