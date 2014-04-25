@@ -1,0 +1,3 @@
+# ZeroMQ Wrapper
+
+As a complement to the remote and local wrapper (and maybe replacement in a future release), this wrapper allows for publishing ``StreamElements`` that are produced by a virtual sensor to any subscriber, locally or remotely. It trades the reliability (if the receiving server is down, it won't be able to catch up what was generated during this time) with performances (see the full experiments[[]]). It behaves transparently with local and remote connection, using the inproc or tcp transports.
