@@ -1,6 +1,6 @@
 # ZeroMQ Wrapper
 
-As a complement to the remote and local wrapper (and maybe replacement in a future release), this wrapper allows for publishing ``StreamElements`` that are produced by a virtual sensor to any subscriber, locally or remotely. It trades the reliability (if the receiving server is down, it won't be able to catch up what was generated during this time) with performances (see the full experiments[[]]). It behaves transparently with local and remote connection, using the inproc or tcp transports. An internal proxy takes care of the external tcp connections and informing them about the data structure.
+As a complement to the remote and local wrapper (and maybe replacement in a future release), this wrapper allows for publishing ``StreamElements`` that are produced by a virtual sensor to any subscriber, locally or remotely. It trades the reliability (if the receiving server is down, it won't be able to catch up what was generated during this time) with performances (see the [full experiments](https://github.com/LSIR/gsn/blob/documentations/misc/zeromq_experiment.pdf?raw=true)). It behaves transparently with local and remote connection, using the inproc or tcp transports. An internal proxy takes care of the external tcp connections and informing them about the data structure.
 
 For example the following stream is defined to subscribe to the virtual sensor MemoryMonitorVS on the remote machine 192.168.1.101, using the ports 22022 for the data (optional) and 22023 for the metadata (optional).
 ```xml
