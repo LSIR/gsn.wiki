@@ -23,6 +23,7 @@
 | [Local-Wrapper](LocalWrapperV2) 	 | local |  	
 | [[RemoteWrapper V2]] 	 | remote-rest 	 | Restful Streaming | 
 | [[RemoteWrapperPush V2]]  | 	remote 	 | Push-based Streaming | 
+| [[ZeroMQWrapper]]    |  zeromq      | remote and local publish subscribe direct access to virtual sensors output |
 | [[TinyOS]]  | 	tinyos-mig 	 |  | 
 | [[CSV-Wrapper]]  | 	csv | 	 | 
 | [[Memory-Usage]] |  	memory-usage 	 |  | 
