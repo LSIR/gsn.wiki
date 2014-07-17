@@ -47,6 +47,11 @@ The GSN project itself is/was supported in part by the following institutions/pr
 * The [OpenSense](http://opensense.epfl.ch) project, an initiative of [Nano-Tera](http://www.nano-tera.ch/)
 * The [OpenIoT](http://openiot.eu) project
 
+YourKit supports GSN open source project with its full-featured Java Profiler.
+YourKit, LLC is the creator of innovative and intelligent tools for profiling Java and .NET applications. Take a look at YourKit's leading software products:
+[YourKit Java Profiler](http://www.yourkit.com/java/profiler/index.jsp) and [YourKit .NET Profiler](http://www.yourkit.com/.net/profiler/index.jsp).
+
+
 We thank [JetBrains](http://www.jetbrains.com/) for supporting us with their free [IntelliJ IDEA Ultimate](http://www.jetbrains.com/idea/) and [PyCharm Professional Edition](http://www.jetbrains.com/pycharm/) licenses for open source projects. 
 
 ![EPFL](images/epfl_logo.png) ![MICS](images/mics_logo.jpg) ![SNF](images/fns_logo.jpg) ![SFI](images/sfi_logo.jpg) ![DERI](images/deri_ie_logo.gif) ![SwissExp](images/swissex_logo.png) ![WSL](images/wsl_logo.gif) ![SLF](images/slf_logo.jpg) ![HydroSys](images/hydrosys_logo.jpg) ![FP7](images/fp7_logo.jpg) ![EC](images/eu_logo.jpg) ![Nano-Tera](images/nano_tera.gif) ![OpenIoT](images/openiot_logo.png) ![JetBrains](images/jetbrains_logo.png)
