@@ -11,45 +11,43 @@ First, we have to install R. R is available in several platforms, depending on y
 ### Rserve TCP/IP Server
 Rserve is a TCP/IP server which allows other programs to use invoke R from various languages without the need to initialize R or link against R library. Rserve can be downloaded from the following website: [http://www.rforge.net/Rserve](http://www.rforge.net/Rserve). Rserve is written in Java and it has bindings for other languages. Rserve comes as a R package, therefore, to install and run Rserve, the library and the package have to be invoked within R as follows:
 
-{{{
-#!sh
+```sh
 user@host\# R
 R version 2.6.2 (2008-02-08) 
 Copyright (C) 2008 The R Foundation for Statistical Computing 
 
 > library(Rserve) 
 > Rserve()
-}}}
+```
 
-This will load the Rserve library and start the Rserve TCP/IP server on the localhost. The default port is 6311. To read more about how to invoke R using Rserve, please refer to the Rserve documentation website: [http://www.rforge.net/Rserve].
+This will load the Rserve library and start the Rserve TCP/IP server on the localhost. The default port is 6311. To read more about how to invoke R using Rserve, please refer to the Rserve documentation website: [http://www.rforge.net/Rserve](http://www.rforge.net/Rserve).
 
 
 
-{{{
-#!xml
-<virtual-sensor name=""plot"" priority=""10"">
+```xml
+<virtual-sensor name="plot" priority="10">
   <processing-class>
     <class-name>gsn.vsensor.RVirtualSensor</class-name>
     <init-params>
-      <param name=""plot"">2D</param>
-      <param name=""device"">jpeg</param>
-      <param name=""operation"">x&lt;-rnorm(10);plot(x,$temperature$);</param>
+      <param name="plot">2D</param>
+      <param name="device">jpeg</param>
+      <param name="operation">x&lt;-rnorm(10);plot(x,$temperature$);</param>
     </init-params>
     <output-structure>
-      <field name=""plot"" type=""binary:image/jpeg""/>
+      <field name="plot" type="binary:image/jpeg"/>
     </output-structure>
   </processing-class>
   <description>Plots a graph using R.</description>
-  <life-cycle pool-size=""10""/> 
+  <life-cycle pool-size="10"/> 
   <addressing>
-    <predicate key=""""></predicate>  
+    <predicate key=""></predicate>  
   </addressing>
-  <storage history-size=""1h""/>
+  <storage history-size="1h"/>
   <streams>
-    <stream name=""input1"">
-    <source alias=""source1"" sampling-rate=""1"" storage-size=""1"">
-      <address wrapper=""multiformat"">
-        <predicate key=""rate"">2000</predicate>
+    <stream name="input1">
+    <source alias="source1" sampling-rate="1" storage-size="1">
+      <address wrapper="multiformat">
+        <predicate key="rate">2000</predicate>
       </address>
       <query>SELECT temperature, timed FROM wrapper WHERE packet_type=2</query>
     </source>
@@ -57,4 +55,4 @@ This will load the Rserve library and start the Rserve TCP/IP server on the loca
     </stream> 
   </streams>
 </virtual-sensor>
-}}}
+```
