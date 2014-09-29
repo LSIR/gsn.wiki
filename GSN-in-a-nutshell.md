@@ -20,5 +20,5 @@ Now you have all the common sensor network requirements in one package plus the 
 
 # Licensing
 
-GSN is distributed, for the general public, under the [GNU General Public License (GPL) version 2](http://www.gnu.org/licenses/gpl-2.0.html).
+GSN is distributed, for the general public, under the [GNU General Public License (GPL) version 3](http://www.gnu.org/licenses/gpl-3.0.html) (or later).
 In case GPL don't suit your needs, please contact us. 
