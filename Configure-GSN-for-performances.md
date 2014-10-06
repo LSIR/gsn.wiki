@@ -80,30 +80,29 @@ The parameters given to the experiment can be set in the build.xml file
 
 ###Example
 
-||'''Request'''||'''Tuples nb'''||'''tuple/s'''||
-||1||3125||53879||
-||1||6250||67934||
-||1||12500||66844||
-||1||25000||29585||
-||1||50000||20169||
-||1||100000||17206||
-||1||200000||16433||
-||2||3125||47712||
-||2||6250||59300||
-||2||12500||47984||
-||2||25000||23505||
-||2||50000||16835||
-||2||100000||16236||
-||2||200000||16208||
-||4||3125||33341||
-||4||6250||16277||
-||4||12500||12686||
-||4||25000||10265||
-||4||50000||10054||
-||4||100000||9548||
-||4||200000||9368||
-
-[[Image(queries-performance.png)]] 
+| Request | Tuples nb  | tuple/s |
+|-------:|----------:|-------:|
+| 1       | 3125 | 53879 |
+| 1| 6250 |67934 |
+| 1| 12500 |66844 |
+| 1| 25000 |29585 |
+| 1| 50000 |20169 |
+| 1| 100000 |17206 |
+| 1| 200000 |16433 |
+| 2| 3125 |47712 |
+| 2| 6250 |59300 |
+| 2| 12500 |47984 |
+| 2| 25000 |23505 |
+| 2| 50000 |16835 |
+| 2| 100000| 16236 |
+| 2| 200000| 16208 |
+| 4| 3125| 33341 |
+| 4| 6250| 16277 |
+| 4| 12500| 12686 |
+| 4| 25000| 10265 |
+| 4| 50000| 10054 |
+| 4| 100000| 9548 |
+| 4| 200000| 9368 |
 
 
 ##Data Insertion Performance
@@ -135,32 +134,32 @@ We use the following query to compute the total number of elements in the storag
 SELECT NOW(), table_schema, sum(table_rows) FROM information_schema.TABLES WHERE table_schema = 'timothee' AND table_name LIKE 'hist_imis_%' GROUP BY table_schema;
 
 
-||'''Max Memory'''||'''Pool Size'''||'''Storage DB'''||'''Sliding DB'''||'''Insertion rate''' [elt/s]||
-||128MB||8||MySQL||-||660||
-||128MB||8||MySQL||MySQL||635||
-||128MB||8||MySQL||H2||390||
-||128MB||16||MySQL||-||760||
-||128MB||16||MySQL||MySQL||730||
-||128MB||16||MySQL||H2||410||
-||256MB||8||MySQL||-||675||
-||256MB||8||MySQL||MySQL||640||
-||256MB||8||MySQL||H2||605||
-||512MB||8||MySQL||-||720||
-||512MB||8||MySQL||MySQL||690||
-||512MB||8||MySQL||H2||725||
-||512MB||16||MySQL||-||770||
-||512MB||16||MySQL||MySQL||730||
-||512MB||16||MySQL||H2||755||
-||2048MB||8||MySQL||-||710||
-||2048MB||8||MySQL||MySQL||640||
-||2048MB||8||MySQL||H2||830||
-||2048MB||16||MySQL||-||770||
-||2048MB||16||MySQL||MySQL||685||
-||2048MB||16||MySQL||H2||840||
+|Max Memory|Pool Size|Storage DB|Sliding DB|Insertion rate [elt/s]|
+|:----:|--:|:--:|:--:|---:|
+| 128MB| 8| MySQL| -| 660| 
+| 128MB| 8| MySQL| MySQL| 635| 
+| 128MB| 8| MySQL| H2| 390| 
+| 128MB| 16| MySQL| -| 760| 
+| 128MB| 16| MySQL| MySQL| 730| 
+| 128MB| 16| MySQL| H2| 410| 
+| 256MB| 8| MySQL| -| 675| 
+| 256MB| 8| MySQL| MySQL| 640| 
+| 256MB| 8| MySQL| H2| 605| 
+| 512MB| 8| MySQL| -| 720| 
+| 512MB| 8| MySQL| MySQL| 690| 
+| 512MB| 8| MySQL| H2| 725| 
+| 512MB| 16| MySQL| -| 770| 
+| 512MB| 16| MySQL| MySQL| 730| 
+| 512MB| 16| MySQL| H2| 755| 
+| 2048MB| 8| MySQL| -| 710| 
+| 2048MB| 8| MySQL| MySQL| 640| 
+| 2048MB| 8| MySQL| H2| 830| 
+| 2048MB| 16| MySQL| -| 770| 
+| 2048MB| 16| MySQL| MySQL| 685| 
+| 2048MB| 16| MySQL| H2| 840|
 
-[[Image(gsn-insertion-data-rate.png )]] 
 
 Observations
  
  * In-memory processing based on H2 needs a large amount of memory to outperform MySQL (> 512MB).
- * Splitted StorageManager overhead < 10%
+ * Split StorageManager overhead < 10%
