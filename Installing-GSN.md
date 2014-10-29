@@ -9,7 +9,7 @@ run the source code version which is available from the GitHub repository.
  * Ensure you have the latest version Sun JDK installed.
  * Download and install Git 
  * If you are using a command line git client, use the following command to clone the repository locally
-      git clone git@github.com:LSIR/gsn.git
+      `git clone git@github.com:LSIR/gsn.git`
 
 The following ant tasks are available in the build.xml file:
  * **gsn** Starts the GSN server.
@@ -35,12 +35,7 @@ And change the value to one of the DEBUG, INFO or WARN levels.
 The GSN code can also be installed to run and debug in the Eclipse environment.
  * Download and install Eclipse SDK.
  * Start Eclipse.
- * Download and install the Subclipse ([http://subclipse.tigris.org/install.html])
- * File -> Import -> Other -> Checkout Projects from SVN.
- * Check “Create a new repository location”.
- * Paste the repository location http://gsn.svn.sourceforge.net/svnroot/gsn
- * Select "trunk" and click "Next".
- * Select "Check out project configured using the New Projects Wizard" and click "Finish".
+ * Download the code from the git repository: `git clone git@github.com:LSIR/gsn.git`
  * In the New Projects Wizard select "Java Project" and click "Next".
  * In the New Java Projects Wizard.
  * Enter the project name, select "Create new project in workspace".
