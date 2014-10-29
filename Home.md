@@ -1,6 +1,6 @@
 Welcome to the **gsn** wiki!
 
-<img src="https://github.com/LSIR/gsn/blob/master/icons/GSN_green_high.png" alt="Drawing" style="width: 5pt;"/>
+<img src="https://github.com/LSIR/gsn/blob/master/icons/GSN_green_high.png" alt="Drawing" style="width:5px;"/>
 
 You can use the side menu to browse the topics or check the [latest news](Latest news).
 
