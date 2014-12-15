@@ -1,6 +1,6 @@
 # Spatial Queries
 
-The `/geodat`a web call allows making basic spatial queries for fixed stations. It uses the open-source Java GIS toolkit JTS (Java Topology Suite) or the PostGIS extension to Postgres. Result is returned as comma-separated values. It allows composing the tables corresponding to stations in columns or in rows. For moving stations, see [wiki:dynamicgeodata dynamic spatial queries].
+The `/geodat`a web call allows making basic spatial queries for fixed stations. It uses the open-source Java GIS toolkit JTS (Java Topology Suite) or the PostGIS extension to Postgres. Result is returned as comma-separated values. It allows composing the tables corresponding to stations in columns or in rows. For moving stations, see [[Dynamic Spatial Queries]].
 
 To select which engine to use for the spatial queries, you need to edit the file `conf/spatial.properties`.
 
