@@ -7,6 +7,9 @@ Full text of the papers are available at EPFL's [Infoscience Directory](http://i
 **XGSN: An Open-source Semantic Sensing Middleware for the Web of Things**
 J.-P. Calbimonte, S. Sarni, J. Eberle and K. Aberer. In 7th International Workshop on Semantic Sensor Networks, Riva del Garda, Trentino, Italy, October 19, 2014. 
 
+**Global Sensor Networks: an evolving middleware for sensor data stream processing**
+J. Eberle, J.-P. Calbimonte, S. Sarni, and K. Aberer. Presentation at the Global Fair and Workshop on Long-Term Observatories of Mountain Social-Ecological Systems, University of Nevada at Reno, USA, July 16-19, 2014.
+
 # 2013
 
 **Application of large-scale computing infrastructure for diverse environmental research applications using GC3Pie**
