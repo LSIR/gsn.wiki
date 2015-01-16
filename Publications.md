@@ -4,7 +4,8 @@ Full text of the papers are available at EPFL's [Infoscience Directory](http://i
 
 # 2014
 
-> to be completed
+**XGSN: An Open-source Semantic Sensing Middleware for the Web of Things**
+J.-P. Calbimonte, S. Sarni, J. Eberle and K. Aberer. In 7th International Workshop on Semantic Sensor Networks, Riva del Garda, Trentino, Italy, October 19, 2014. 
 
 # 2013
 
