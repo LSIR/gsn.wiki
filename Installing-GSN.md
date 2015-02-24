@@ -5,11 +5,12 @@ run the source code version which is available from the GitHub repository.
 
 ## To run from a command line
  * Download the Jakarta apache ant version 1.7.x or higher.
+ * Download and install [Apache Maven](http://maven.apache.org/download.cgi)
  * Add the full pathname to the ANT HOME/bin folder to your PATH
- * Ensure you have the latest version Sun JDK installed.
+ * Ensure you have the latest version of JDK installed.
  * Download and install Git 
  * If you are using a command line git client, use the following command to clone the repository locally
-      git clone git@github.com:LSIR/gsn.git
+      `git clone git@github.com:LSIR/gsn.git`
 
 The following ant tasks are available in the build.xml file:
  * **gsn** Starts the GSN server.
@@ -35,12 +36,7 @@ And change the value to one of the DEBUG, INFO or WARN levels.
 The GSN code can also be installed to run and debug in the Eclipse environment.
  * Download and install Eclipse SDK.
  * Start Eclipse.
- * Download and install the Subclipse ([http://subclipse.tigris.org/install.html])
- * File -> Import -> Other -> Checkout Projects from SVN.
- * Check “Create a new repository location”.
- * Paste the repository location http://gsn.svn.sourceforge.net/svnroot/gsn
- * Select "trunk" and click "Next".
- * Select "Check out project configured using the New Projects Wizard" and click "Finish".
+ * Download the code from the git repository: `git clone git@github.com:LSIR/gsn.git`
  * In the New Projects Wizard select "Java Project" and click "Next".
  * In the New Java Projects Wizard.
  * Enter the project name, select "Create new project in workspace".
@@ -61,6 +57,15 @@ The GSN code can also be installed to run and debug in the Eclipse environment.
      * in the main menu select "Window" > "Preferences". a configuration popup should appear
      * in the menu of the popup select "Java -> Compiler -> Errors/Warnings". you should see a list of possible warning/error levels for the java compiler
      * in the list go to "Deprecated and restricted API -> Forbidden reference (access rules)" and change it to "Warning"
+
+**Starting from version 1.1.7 GSN is using apache maven for managing the dependencies and libraries.**
+If you update from a previous version, you may need to install additional plugins and change the settings of the project: 
+ * You can install [M2Eclipse](http://eclipse.org/m2e/) 
+ * Right-click on your GSN project -> configure -> Convert to Maven project... 
+ * Right-click on your GSN project -> Build Path -> Configure build path...
+ * On the libraries tab, remove all references to the libraries that are marked in red.
+ * Press alt+F5 and update the maven libraries (it may take a while the first time) 
+ * If it still complains about missing libraries, check if they are in the lib folder and if needed add them to the build path
 
 GSN is now ready to Run.
 

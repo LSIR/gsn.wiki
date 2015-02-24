@@ -1,5 +1,7 @@
 # Step-by-step installation of GSN on a Linux host (Ubuntu 12.04 LTS)
 
+!!! Needs to be updated !!!
+
 The following steps illustrate how to install GSN on a Linux host with a MySQL database.
 This installation requires, in addition to Sun's JDK 1.6, the following Linux packages :
 

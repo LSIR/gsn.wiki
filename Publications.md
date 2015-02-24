@@ -4,15 +4,24 @@ Full text of the papers are available at EPFL's [Infoscience Directory](http://i
 
 # 2014
 
-> to be completed
+**XGSN: An Open-source Semantic Sensing Middleware for the Web of Things**
+J.-P. Calbimonte, S. Sarni, J. Eberle and K. Aberer. In 7th International Workshop on Semantic Sensor Networks, Riva del Garda, Trentino, Italy, October 19, 2014. 
+
+**Global Sensor Networks: an evolving middleware for sensor data stream processing**
+J. Eberle, J.-P. Calbimonte, S. Sarni, and K. Aberer. Presentation at the Global Fair and Workshop on Long-Term Observatories of Mountain Social-Ecological Systems, University of Nevada at Reno, USA, July 16-19, 2014.
 
 # 2013
 
-> to be completed
+**Application of large-scale computing infrastructure for diverse environmental research applications using GC3Pie**
+S. Maffioletti, N. Dawes, M. Bavay, S. Sarni, M. Lehning. In EGU General Assembly 2013, Vienna, Austria, 7-12 April, 2013
+
+**A model-based back-end for air quality data management**
+E. C. Un, J. Eberle, Y. Kim, K. Aberer. In Proceedings of the 2013 ACM conference on Pervasive and ubiquitous computing adjunct publication (UbiComp '13 Adjunct), Zurich, Switzerland, 08-12 09 2013 
 
 # 2012
 
-> to be completed
+**Social and Sensor Data Fusion in the Cloud**
+S. R. Yerva, J. Saltarin,H. Y. Jeung, K. Aberer. In 13th International Conference on Mobile Data Management, Bengaluru, India, July 23-26,2012
 
 # 2011
 

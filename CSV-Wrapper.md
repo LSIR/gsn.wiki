@@ -2,7 +2,7 @@ This wrapper is used for generating GSN's stream elements out of [CSV](http://en
 
 ## Parameters 
  * **fields** Name of the fields in the comma separated form.
- * **formats** Defines the formats of each field in a comma separated form. Possible formats are "string" , "numeric" ,"timestamp" and "timestampl". In the case of "timestamp" and "timestampl" the syntax is "timestamp[l]" (formats http://joda-time.sourceforge.net/apidocs/org/joda/time/format/DateTimeFormat.html).  **Difference** between timestamp and timestampl is due to padding. For example, given a field format of "HHmm" and a data item of "10", the "timestamp" applies right-padding therefore parses "10" as "1000" therefore 10AM. The "timestampl" will apply left-padding therefore parses "10" as "0010" which is 10 minutes after mid-night.
+ * **formats** Defines the formats of each field in a comma separated form. Possible formats are "string", "numeric", "bigint", "timestamp" and "timestampl". In the case of "timestamp" and "timestampl" the syntax is "timestamp[l]" (formats http://joda-time.sourceforge.net/apidocs/org/joda/time/format/DateTimeFormat.html).  **Difference** between timestamp and timestampl is due to padding. For example, given a field format of "HHmm" and a data item of "10", the "timestamp" applies right-padding therefore parses "10" as "1000" therefore 10AM. The "timestampl" will apply left-padding therefore parses "10" as "0010" which is 10 minutes after mid-night.
  * **timezone** Default is the local-time zone. Can be set to the values specified in http://joda-time.sourceforge.net/timezones.html
  * **file** The actual csv data file.
  * **sampling** Integer value showing how often to read the data file. The value is in milli-seconds(e.g., 10000 implies 10 seconds).
@@ -16,7 +16,7 @@ This wrapper is used for generating GSN's stream elements out of [CSV](http://en
 ## Discussions 
  
  * **Checkpoints** The content of the checkpoint files (or the files themselves) can be removed during the execution of the system. If one wants to add some values to the middle of the csv data file (e.g., out of order items), those values will be rejected as long as the previous checkpoint file is still available. Therefore, for inserting out of order values:
- * Stop the GSN server
+    * Stop the GSN server
     * Remove the corresponding checkpoint file(s).
     * Update the CSV data file.
     * Start GSN again.
