@@ -9,7 +9,7 @@ Once GSN is installed, you can start it like this:
  * If you have downloaded the source code, use the [ANT](http://ant.apache.org ANT) target: `ant gsn`
 
 #3. Loading your first virtual sensor
-To load a virtual sensor into GSN, you need to mode its description file (.xml) into the virtual-sensors directory.
+To load a virtual sensor into GSN, you need to move its description file (.xml) into the virtual-sensors directory.
 This directory contains a set of samples that can be used. 
 
 You can start by loading the [**MultiFormatTemperatureHandler**](
