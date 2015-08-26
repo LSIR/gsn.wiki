@@ -91,6 +91,7 @@
 
 ## Advanced topics
 * [[Security in GSN]]
+* [[Monitoring GSN performances]]
 * [[Continuous Queries in GSN]]
 * [[Configure GSN for performances]]
 * [[Configure GSN Storage]]
