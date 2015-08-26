@@ -1,0 +1,1 @@
+GSN exposes an interface for collecting statistics about its various internal parts. 
