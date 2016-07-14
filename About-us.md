@@ -33,7 +33,7 @@ An incomplete list of people who are/were involved and who have contributed to G
 * Tonio Gsell (Permasense Branch, ETHZ)
 * [David Hasenfratz](http://people.ee.ethz.ch/~hdavid/gpEasy/) (Permasense Branch, ETHZ)
 
-Important: If you have any question which can be shared among other users, please send it to the mailing list. To join the mailing lists, refer to:, [gsn-users](http://sourceforge.net/mail/?group_id=158046) or [gsn-devel](http://sourceforge.net/mail/?group_id=158046). If your inquery doesn't fit any of our mailing lists, you can also contact us by email: gsn@epfl.ch For inquiries about GSN, mailing lists are strongly recommended.
+Important: If you have any question which can be shared among other users, please use the github "issues" feature. If your inquiry really doesn't fit there, you can also contact us by email: gsn@epfl.ch.
 
 # Support
 The GSN project itself is/was supported in part by the following institutions/projects:
