@@ -1,12 +1,13 @@
 #1. Installing GSN
-You first need to install GSN. You can either install the binary distribution or build from the source code.
-Both methods are explained here: [[Download the Software]]
+You first need to install GSN. You can either install the binary distribution or the universal package or build from the source code.
+All methods are explained here: [[Download the Software]]
 
 #2. How to start GSN
 Once GSN is installed, you can start it like this:
 
- * If you have installed the binary distribution, use the batch file (Windows) or shell script (Linux).
- * If you have downloaded the source code, use the [ANT](http://ant.apache.org ANT) target: `ant gsn`
+ * If you have installed the binary package (Linux Debian), gsn automatically starts as a systemd service.
+ * If you have installed the universal package, use the batch file (Windows) or shell script (Linux).
+ * If you have downloaded the source code, use the [SBT](http://www.scala-sbt.org/ SBT) command. 
 
 #3. Loading your first virtual sensor
 To load a virtual sensor into GSN, you need to move its description file (.xml) into the virtual-sensors directory.
