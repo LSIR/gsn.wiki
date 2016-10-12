@@ -6,13 +6,14 @@ The next version of GSN, v2.0.0, is finally in the starting blocks and is now re
 
 Basically now GSN is split into 3 main modules (the Core, the Services, and the Web UI). They can each be deployed somehow independently and replicated for scaling needs. We will progressively update also the wiki to reflect the new architecture. For each of the modules, we will provide a debian package and a universal zip package. Please also have a look at the new requirements for deploying them.
 
-All java/scala modules are also available as jar from our repository (http://osper.epfl.ch:8081/artifactory/simple/gsn-release/gsn/) to be imported when you develop new wrappers or virtual-sensors. You don't need anymore to have locally the whole GSN source code. A tutorial will also be posted on the wiki soon.
+All java/scala modules are also available as jar from ~~our repository (http://osper.epfl.ch:8081/artifactory/simple/gsn-release/gsn/)~~ **the maven central repository (https://mvnrepository.com/artifact/ch.epfl.gsn)** to be imported when you develop new wrappers or virtual-sensors. You don't need anymore to have locally the whole GSN source code. A tutorial will also be posted on the wiki soon.
 
 I hope you will have fun with this new version!
 
 Best regards,
 Julien
 
+*edited 12.10.2016: osper repository is deprecated, all new artifacts are published on maven central.*
 
 ## February, 28th, 2014
 
