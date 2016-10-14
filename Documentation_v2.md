@@ -11,15 +11,15 @@
 ## Wrappers
 ### Core Wrappers Of GSN
 
-| Wrapper Name            | Wrapper Id   | Remarks                                               |
-| ----------------------- | ------------ | ----------------------------------------------------- |
-| Synchronous Wrapper 	  | zeromq-sync  | Reliable intra/inter GSN Core communication           |
-| Asynchronous Wrapper    | zeromq-async | Fast and efficient inter/intra GSN Core communication |
-| Remote REST API Wrapper | remote-rest  | Querying the GSN Services API of a remote instance    | 
-| Remote Push API Wrapper | remote-push  | Allowing the local GSN Services API to push data in   |
-| [[CSV-Wrapper]]         | csv          | Periodically probing a CSV file for changes           | 
-| [[Memory-Usage]]        | memory-usage | Querying the GSN-core memory footprint                | 
-| [[system-time]]         | system-time  |  | 
+| Wrapper Name               | Wrapper Id   | Remarks                                               |
+| ---------------------------| ------------ | ----------------------------------------------------- |
+| [[Synchronous Wrapper]]    | zeromq-sync  | Reliable intra/inter GSN Core communication           |
+| [[Asynchronous Wrapper]]   | zeromq-async | Fast and efficient inter/intra GSN Core communication |
+| [[Remote REST API Wrapper]]| remote-rest  | Querying the GSN Services API of a remote instance    | 
+| [[Remote Push API Wrapper]]| remote-push  | Allowing the local GSN Services API to push data in   |
+| [[CSV-Wrapper]]            | csv          | Periodically probing a CSV file for changes           | 
+| [[Memory-Usage]]           | memory-usage | Querying the GSN-core memory footprint                | 
+| [[system-time]]            | system-time  | Periodically generating an empty stream-element       | 
 
 ### Optional Wrappers
 | Wrapper Name          | Wrapper Id |	Remarks |
