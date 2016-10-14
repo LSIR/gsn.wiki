@@ -12,10 +12,6 @@ For example the following stream is defined to listen on the local port 22050 fo
 			<address wrapper="remote-api">
 				<predicate key="local_address">tcp://192.168.1.101/</predicate>
 				<predicate key="local_port">22050</predicate>
-				<predicate key="client_secret">the_client_secret</predicate>
-				<predicate key="vs_name">MemoryMonitorVS</predicate>
-				<predicate key="starting_time">1476455905000</predicate>
-				<predicate key="sampling">60000</predicate>
 			</address>
 			<output-structure>
 				<field name="temp" type="double" unit="degree Celsius"/>
