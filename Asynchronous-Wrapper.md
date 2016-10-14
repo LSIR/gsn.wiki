@@ -7,7 +7,7 @@ For example the following stream is defined to subscribe to the virtual sensor M
 <streams>
 	<stream name="input1">
 		<source alias="source1" sampling-rate="1" storage-size="1">
-			<address wrapper="zeromq">
+			<address wrapper="zeromq-async">
 				<predicate key="address">tcp://192.168.1.101</predicate>
 				<predicate key="data_port">22022</predicate>
 				<predicate key="meta_port">22023</predicate>
@@ -26,7 +26,7 @@ and this one is listening to the local virtual sensor MemoryMonitorVS:
 <streams>
 	<stream name="input1">
 		<source alias="source1" sampling-rate="1" storage-size="1">
-			<address wrapper="zeromq">
+			<address wrapper="zeromq-async">
 				<predicate key="address">inproc://stream/MemoryMonitorVS</predicate>
 				<predicate key="vsensor">MemoryMonitorVS</predicate>
 			</address>
