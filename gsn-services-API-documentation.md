@@ -1,4 +1,6 @@
-# Oauth2 
+This API was previously referred to as the API v3. 
+
+Values such as ::sensorid:: and ::fieldid:: are respectively the virtual sensor name and the field name. Possible output formats are "csv", "json", "xml", "shp" for Shapefile and "asc" for EsriAscii.
 
 | Method | Endpoint | Payload / Parameters | Description |
 |--------|----------|---------|-------------|
