@@ -6,7 +6,7 @@
 * A syntax reference for the [virtual sensor xml description file](https://github.com/LSIR/gsn/blob/documentations/book-of-gsn/chapters/ch-quickref/figures/vs-quick-ref.pdf?raw=true)
 
 ## Accessing data
-* (TODO: add the GSN Services doc here)
+* [[gsn-services API documentation]]
 
 ## Wrappers
 ### Core Wrappers Of GSN
