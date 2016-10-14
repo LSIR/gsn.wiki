@@ -6,13 +6,13 @@
 |GET |  /api/user   |         | Returns some infos about the user currently connected |
 |POST | /api/sensors/download  |     | Not implemented yet. |
 |GET  | /api/sensors 		|format, latestValues, timeFormat  | get the list of all available sensors and optionaly their latest values |       
-|GET  | /api/sensors/search         |  |    
-|GET  | /api/sensors/:sensorid/data    |  |
-|POST | /api/sensors/:sensorid/data    |  |
-|GET  | /api/sensors/:sensorid    |  |
-|GET  | /api/sensors/:sensorid/field/:fieldid |  |         
-|GET  | /api/sensors/:sensorid/field/:fieldid/process |  | 
-|GET  | /api/sensors/:sensorid/grid   |  |
-|GET  | /api/sensors/:sensorid/grid/timeseries |  |   
-|GET  | /api/sensors/:sensorid/stream    |  |
+|GET  | /api/sensors/search   | vsnames, size, fields, filter, from, to, timeFormat, format |    
+|GET  | /api/sensors/<sensorid>   | format, latestValues, timeFormat  |
+|GET  | /api/sensors/<sensorid>/data    | format, timeFormat, size, fields, filter, from, to, period, agg, aggPeriod  | Retrieve sensor data |
+|POST | /api/sensors/<sensorid>/data    | request body is a JSON encoded stream element  | Push data to GSN |
+|GET  | /api/sensors/<sensorid>/field/<fieldid> | format  | get the lastest value of a specific field        
+|GET  | /api/sensors/<sensorid>/field/<fieldid>/process |  size, from, to, timeFormat, op, params | 
+|GET  | /api/sensors/<sensorid>/grid   | size, fields, from, to, timeFormat, box, agg, format  |
+|GET  | /api/sensors/<sensorid>/grid/timeseries | size, fields, from, to, timeFormat, box, agg, format |   
+|GET  | /api/sensors/<sensorid>/stream    |  | Upgrade to a websocket for a real time stream of stream elements
 
