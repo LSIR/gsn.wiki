@@ -2,7 +2,7 @@ Welcome to the gsn wiki!
 
 * [[GSN in a nutshell]]
 * [[Getting started]] 
-* [[Documentation]] 
+* [[Documentation_GSNv1.x]] 
 * [[Documentation_v2]] 
 * [[Download the software]]
 * [[Get Involved]]
