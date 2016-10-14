@@ -14,8 +14,8 @@ For example the following stream is defined to poll every minutes the virtual se
 				<predicate key="client_id">the_client_id</predicate>
 				<predicate key="client_secret">the_client_secret</predicate>
 				<predicate key="vs_name">MemoryMonitorVS</predicate>
-                                <predicate key="starting_time">1476455905000</predicate>
-                                <predicate key="sampling">60000</predicate>
+				<predicate key="starting_time">1476455905000</predicate>
+				<predicate key="sampling">60000</predicate>
 			</address>
 			<query>select * from wrapper</query>
 		</source>
