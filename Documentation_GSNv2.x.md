@@ -23,7 +23,9 @@
 
 ### Optional Wrappers
 | Wrapper Name          | Wrapper Id |	Remarks |
-| --------------------- | ---------- | -------- |		
+| --------------------- | ---------- | -------- |	
+| [[MQTT]]             | mqtt         |   |
+| [[CoAP]]              | coap    | |	
 | [[HTTP-Get]] | 	http-get 	 | 
 | [[Serial]] 	| serial 	 | 
 | [[UDP]] | 	udp | 	 | 
