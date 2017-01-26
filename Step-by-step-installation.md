@@ -1,3 +1,9 @@
+# WARNING: this page is completely out-dated and should not be used anymore for installing GSN. Please refer to the readme file in the repository for further indications.
+
+
+***
+
+
 # Step-by-step installation of GSN on a Linux host (Ubuntu 12.04 LTS)
 
 !!! Needs to be updated !!!
