@@ -2,7 +2,7 @@ The Global Sensor Networks project (GSN) was started in November 2004 by [Ali Sa
 
 The project is currently backed by research and development teams in EPFL (Prof. Karl Aberer with several postdocs, engineers, PhD students and undergraduates contributing to the project regularly). 
 
-The project was successively manged by [Ali Salehi](http://ict1.csiro.au/staff/ali.salehi/), [Timothée Maret](https://github.com/tmaret) and [Sofiane Sarni](http://people.epfl.ch/sofiane.sarni). Currently, the project is managed by [Julien Eberle](http://people.epfl.ch/julien.eberle).
+The project was successively managed by [Ali Salehi](https://www.linkedin.com/in/alisalehi), [Timothée Maret](https://github.com/tmaret) and [Sofiane Sarni](http://people.epfl.ch/sofiane.sarni). Currently, the project is managed by [Julien Eberle](http://people.epfl.ch/julien.eberle).
 
 An incomplete list of people who are/were involved and who have contributed to GSN (code, design, documentation, bug fix, virtual sensors, wrappers, web interface, etc.) is given below:
 
