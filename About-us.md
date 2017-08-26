@@ -6,7 +6,7 @@ The project was successively managed by [Ali Salehi](https://www.linkedin.com/in
 
 An incomplete list of people who are/were involved and who have contributed to GSN (code, design, documentation, bug fix, virtual sensors, wrappers, web interface, etc.) is given below:
 
-* Dr. [Ali Salehi](https://www.linkedin.com/in/alisalehi) (Founder, Architect and past Project Manager)
+* Dr. [Ali Salehi](https://www.linkedin.com/in/alisalehi) (Founder, Architect)
 * Prof. [Karl Aberer](http://lsirpeople.epfl.ch/aberer) (Project supervision, models and formal definitions in data processing and timing)
 * Prof. [Manfred Hauswirth](http://www.manfredhauswirth.org/) (Key improvements on design issues and applications)
 * [Timothée Maret](https://github.com/tmaret) (Software Architect and Engineer, general architecture and implementation of GSN)
