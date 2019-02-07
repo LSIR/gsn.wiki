@@ -29,7 +29,7 @@ The mapping between the TinyOS types and the types to use in your virtual sensor
 | nx_int16_t     | short    | SMALLINT  |  16-bit signed           | 
 | nx_uint16_t    | int      | INTEGER   |    16-bit unsigned | 
 | nx_int32_t     | int      | INTEGER   |    32-bit signed   | 
-| nx_uint32_t    | ong      | BIGINT    |  32-bit unsigned         | 
+| nx_uint32_t    | long      | BIGINT    |  32-bit unsigned         | 
 | NOT SUPPORTED  | float    | DOUBLE    |  32-bit floating point number  | 
 | NOT SUPPORTED  | double   | DOUBLE    |    64-bit floating point number  | 
 
